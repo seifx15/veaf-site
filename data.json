@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T15:47:49+00:00",
+ "generated": "2026-11-29T15:48:49+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -4772,11 +4772,11 @@
     "insignia": "𓅪☆☆"
    },
    "rank_order": 9,
-   "active_days": 6,
-   "active_hours": 6.1,
+   "active_days": 7,
+   "active_hours": 6.2,
    "active_sorties": 17,
-   "active_ops": 7,
-   "last_active": "2026-11-26",
+   "active_ops": 8,
+   "last_active": "2026-11-29",
    "photo": "https://veaf-app.veaf-2ff4d6.workers.dev/photo/P_031fcc77ecae?v=1795571916",
    "patches": [],
    "squadron": "262 TFW",
@@ -5045,9 +5045,9 @@
     }
    ],
    "logbook": {
-    "hours": 6.1,
+    "hours": 6.2,
     "by_aircraft": {
-     "F-16C Viper": 6.1
+     "F-16C Viper": 6.2
     },
     "by_map": {
      "SinaiMap": 4.5,
