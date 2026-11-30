@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T22:27:21+00:00",
+ "generated": "2026-11-30T22:28:21+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -71,7 +71,7 @@
    },
    "rank_order": 1,
    "active_days": 12,
-   "active_hours": 8.7,
+   "active_hours": 8.9,
    "active_sorties": 17,
    "active_ops": 11,
    "last_active": "2026-11-30",
@@ -1024,12 +1024,12 @@
     }
    ],
    "logbook": {
-    "hours": 11.0,
+    "hours": 11.2,
     "by_aircraft": {
-     "F-16C Viper": 11.0
+     "F-16C Viper": 11.2
     },
     "by_map": {
-     "SinaiMap": 8.7,
+     "SinaiMap": 8.8,
      "?": 1.2,
      "Caucasus": 1.1
     },
@@ -1043,21 +1043,25 @@
     "traps": 0,
     "aar_fills": 1,
     "air_kills": 20,
-    "ground_kills": 8,
+    "ground_kills": 9,
     "deaths": 16,
     "ejections": 0,
-    "kd": 1.75,
+    "kd": 1.81,
     "weapons": {
      "AIM_120C": {
       "shots": 41,
       "hits": 17
+     },
+     "HYDRA_70_MK5": {
+      "shots": 38,
+      "hits": 5
      },
      "AIM_9": {
       "shots": 20,
       "hits": 1
      },
      "AGM_65D": {
-      "shots": 2,
+      "shots": 6,
       "hits": 2
      }
     },
@@ -1915,8 +1919,8 @@
    },
    "rank_order": 6,
    "active_days": 6,
-   "active_hours": 5.4,
-   "active_sorties": 21,
+   "active_hours": 5.3,
+   "active_sorties": 22,
    "active_ops": 7,
    "last_active": "2026-11-30",
    "photo": "",
@@ -2557,32 +2561,32 @@
     }
    ],
    "logbook": {
-    "hours": 5.4,
+    "hours": 5.3,
     "by_aircraft": {
-     "F-16C Viper": 5.1,
+     "F-16C Viper": 5.0,
      "F-15E Strike Eagle": 0.2
     },
     "by_map": {
-     "SinaiMap": 3.8,
+     "SinaiMap": 3.6,
      "?": 0.8,
      "Caucasus": 0.8
     },
     "flights": 23,
-    "sorties": 21,
+    "sorties": 22,
     "landings": 0,
     "landing_grades": {},
     "landing_avg": null,
     "traps": 0,
     "aar_fills": 0,
-    "air_kills": 5,
+    "air_kills": 6,
     "ground_kills": 1,
     "deaths": 14,
     "ejections": 0,
-    "kd": 0.43,
+    "kd": 0.5,
     "weapons": {
      "AIM_120C": {
-      "shots": 23,
-      "hits": 11
+      "shots": 24,
+      "hits": 12
      },
      "AGM_65D": {
       "shots": 1,
@@ -4781,7 +4785,7 @@
    },
    "rank_order": 9,
    "active_days": 8,
-   "active_hours": 6.8,
+   "active_hours": 7.0,
    "active_sorties": 20,
    "active_ops": 9,
    "last_active": "2026-11-30",
@@ -5069,12 +5073,12 @@
     }
    ],
    "logbook": {
-    "hours": 6.8,
+    "hours": 7.0,
     "by_aircraft": {
-     "F-16C Viper": 6.8
+     "F-16C Viper": 7.0
     },
     "by_map": {
-     "SinaiMap": 5.1,
+     "SinaiMap": 5.3,
      "Caucasus": 1.7
     },
     "flights": 21,
@@ -5088,22 +5092,22 @@
     "traps": 0,
     "aar_fills": 6,
     "air_kills": 2,
-    "ground_kills": 6,
+    "ground_kills": 11,
     "deaths": 6,
     "ejections": 0,
-    "kd": 1.33,
+    "kd": 2.17,
     "weapons": {
      "AIM_120C": {
       "shots": 22,
       "hits": 8
      },
+     "AGM_65D": {
+      "shots": 6,
+      "hits": 4
+     },
      "AGM_88": {
       "shots": 1,
       "hits": 0
-     },
-     "AGM_65D": {
-      "shots": 1,
-      "hits": 1
      }
     },
     "first": "2026-11-05",
@@ -8493,7 +8497,7 @@
    },
    "rank_order": 11,
    "active_days": 15,
-   "active_hours": 13.9,
+   "active_hours": 14.0,
    "active_sorties": 23,
    "active_ops": 13,
    "last_active": "2026-11-30",
@@ -8846,12 +8850,12 @@
     }
    ],
    "logbook": {
-    "hours": 13.9,
+    "hours": 14.0,
     "by_aircraft": {
-     "F/A-18C Hornet": 13.9
+     "F/A-18C Hornet": 14.0
     },
     "by_map": {
-     "SinaiMap": 9.4,
+     "SinaiMap": 9.5,
      "Caucasus": 3.6,
      "?": 0.9
     },
@@ -8865,22 +8869,26 @@
     "traps": 0,
     "aar_fills": 0,
     "air_kills": 2,
-    "ground_kills": 7,
+    "ground_kills": 8,
     "deaths": 12,
     "ejections": 0,
-    "kd": 0.75,
+    "kd": 0.83,
     "weapons": {
+     "GBU_32_V_2B": {
+      "shots": 4,
+      "hits": 4
+     },
      "AIM_120C": {
       "shots": 3,
       "hits": 3
      },
-     "GBU_32_V_2B": {
-      "shots": 3,
-      "hits": 2
-     },
      "AIM_9": {
       "shots": 2,
       "hits": 0
+     },
+     "AGM_65F": {
+      "shots": 2,
+      "hits": 2
      }
     },
     "first": "2026-11-04",
