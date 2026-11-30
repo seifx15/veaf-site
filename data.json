@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T17:31:51+00:00",
+ "generated": "2026-11-30T17:32:50+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -19675,7 +19675,6 @@
      "task": "TRAINING",
      "size": 4,
      "pilots": [
-      "Sword",
       "Omar",
       "[EAF] Maverick",
       "Pushmaster"
@@ -19689,7 +19688,6 @@
     }
    ],
    "signed": [
-    "Sword",
     "Omar",
     "[EAF] Maverick",
     "Pushmaster"
