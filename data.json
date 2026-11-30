@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T22:07:19+00:00",
+ "generated": "2026-11-30T22:08:19+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -71,7 +71,7 @@
    },
    "rank_order": 1,
    "active_days": 12,
-   "active_hours": 8.4,
+   "active_hours": 8.6,
    "active_sorties": 17,
    "active_ops": 11,
    "last_active": "2026-11-30",
@@ -1024,12 +1024,12 @@
     }
    ],
    "logbook": {
-    "hours": 10.7,
+    "hours": 10.8,
     "by_aircraft": {
-     "F-16C Viper": 10.7
+     "F-16C Viper": 10.8
     },
     "by_map": {
-     "SinaiMap": 8.3,
+     "SinaiMap": 8.5,
      "?": 1.2,
      "Caucasus": 1.1
     },
@@ -1911,7 +1911,7 @@
    },
    "rank_order": 6,
    "active_days": 6,
-   "active_hours": 5.0,
+   "active_hours": 5.1,
    "active_sorties": 21,
    "active_ops": 7,
    "last_active": "2026-11-30",
@@ -2553,13 +2553,13 @@
     }
    ],
    "logbook": {
-    "hours": 5.0,
+    "hours": 5.1,
     "by_aircraft": {
-     "F-16C Viper": 4.7,
+     "F-16C Viper": 4.8,
      "F-15E Strike Eagle": 0.2
     },
     "by_map": {
-     "SinaiMap": 3.3,
+     "SinaiMap": 3.5,
      "?": 0.8,
      "Caucasus": 0.8
     },
@@ -4773,7 +4773,7 @@
    },
    "rank_order": 9,
    "active_days": 8,
-   "active_hours": 6.5,
+   "active_hours": 6.6,
    "active_sorties": 20,
    "active_ops": 9,
    "last_active": "2026-11-30",
@@ -5061,12 +5061,12 @@
     }
    ],
    "logbook": {
-    "hours": 6.5,
+    "hours": 6.6,
     "by_aircraft": {
-     "F-16C Viper": 6.5
+     "F-16C Viper": 6.6
     },
     "by_map": {
-     "SinaiMap": 4.8,
+     "SinaiMap": 4.9,
      "Caucasus": 1.7
     },
     "flights": 21,
@@ -5598,7 +5598,7 @@
    },
    "rank_order": 9,
    "active_days": 12,
-   "active_hours": 11.2,
+   "active_hours": 11.4,
    "active_sorties": 33,
    "active_ops": 12,
    "last_active": "2026-11-30",
@@ -6026,12 +6026,12 @@
     }
    ],
    "logbook": {
-    "hours": 12.1,
+    "hours": 12.3,
     "by_aircraft": {
-     "F-16C Viper": 12.1
+     "F-16C Viper": 12.3
     },
     "by_map": {
-     "SinaiMap": 10.0,
+     "SinaiMap": 10.1,
      "Caucasus": 2.2
     },
     "flights": 55,
@@ -6056,6 +6056,10 @@
      },
      "AIM_9": {
       "shots": 30,
+      "hits": 0
+     },
+     "HYDRA_70_MK5": {
+      "shots": 1,
       "hits": 0
      },
      "AIM_9X": {
@@ -8477,7 +8481,7 @@
    },
    "rank_order": 11,
    "active_days": 15,
-   "active_hours": 13.0,
+   "active_hours": 13.2,
    "active_sorties": 23,
    "active_ops": 13,
    "last_active": "2026-11-30",
@@ -8830,12 +8834,12 @@
     }
    ],
    "logbook": {
-    "hours": 13.0,
+    "hours": 13.2,
     "by_aircraft": {
-     "F/A-18C Hornet": 13.0
+     "F/A-18C Hornet": 13.2
     },
     "by_map": {
-     "SinaiMap": 8.5,
+     "SinaiMap": 8.7,
      "Caucasus": 3.6,
      "?": 0.9
     },
