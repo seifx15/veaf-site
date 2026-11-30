@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T20:59:12+00:00",
+ "generated": "2026-11-30T21:00:12+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -19655,7 +19655,7 @@
   {
    "id": "op-208c69c5bb98",
    "op_id": "OP_208c69c5bb98",
-   "open": true,
+   "open": false,
    "kneeboard": [],
    "date": "2026-11-30",
    "name": "Surface Attack Tactics | Surface Attack Tactics",
