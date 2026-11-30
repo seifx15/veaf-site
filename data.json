@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T22:46:31+00:00",
+ "generated": "2026-11-30T22:47:33+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -8512,10 +8512,7 @@
    "former_element_patches": [],
    "former_squadron_patches": [],
    "joined": "2026-11-04",
-   "aircraft": [
-    "F/A-18C Hornet",
-    "Su-33"
-   ],
+   "aircraft": [],
    "bio": "",
    "missions": 13,
    "score": 730.0,
