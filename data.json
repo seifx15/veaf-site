@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T21:36:10+00:00",
+ "generated": "2026-11-30T21:37:10+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -7,10 +7,10 @@
  },
  "totals": {
   "pilots": 88,
-  "missions": 85,
-  "sorties": 276,
+  "missions": 86,
+  "sorties": 277,
   "qualifications": 51,
-  "hours": 218.9,
+  "hours": 219.2,
   "air_kills": 157,
   "ground_kills": 47
  },
@@ -4791,7 +4791,7 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 8,
+   "missions": 9,
    "score": 498.0,
    "average": 62.2,
    "best": 90.0,
@@ -4799,8 +4799,8 @@
    "ground_kills": 5,
    "friendly_kills": 0,
    "deaths": 8,
-   "hours": 6.1,
-   "last_flown": "2026-11-26",
+   "hours": 6.4,
+   "last_flown": "2026-11-29",
    "grades": {
     "D": 4,
     "F": 1,
@@ -4813,6 +4813,7 @@
     "AAR": 2,
     "STRAFE": 2,
     "SEAD": 2,
+    "TRAINING": 1,
     "A-A": 1,
     "BVR": 1,
     "BFM": 1,
@@ -4899,6 +4900,21 @@
     }
    ],
    "history": [
+    {
+     "op": "op-7dd672e41c89",
+     "date": "2026-11-29",
+     "name": "Maverick · Free flight · 15:47Z",
+     "types": [],
+     "training": true,
+     "score": null,
+     "grade": "-",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 16,
+     "highlight": ""
+    },
     {
      "op": "op-8ab1b43cc787",
      "date": "2026-11-26",
@@ -10890,6 +10906,44 @@
   }
  ],
  "operations": [
+  {
+   "id": "op-7dd672e41c89",
+   "date": "2026-11-29",
+   "name": "Maverick · Free flight · 15:47Z",
+   "kind": "automatic",
+   "types": [],
+   "personal": true,
+   "training": true,
+   "brief": "",
+   "narrative": "",
+   "lessons": [],
+   "card": {},
+   "teams": [],
+   "results": [
+    {
+     "callsign": "[EAF] Maverick",
+     "member": true,
+     "squadron": "262 TFW",
+     "score": null,
+     "grade": "-",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 16,
+     "highlights": [],
+     "improvements": [],
+     "note": ""
+    }
+   ],
+   "pilots": 1,
+   "average": null,
+   "air_kills": 0,
+   "ground_kills": 0,
+   "instructor": "Sword",
+   "patches": [],
+   "report": "reports/op-7dd672e41c89.html"
+  },
   {
    "id": "op-58f8dd349766",
    "date": "2026-11-27",
