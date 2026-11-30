@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T21:37:10+00:00",
+ "generated": "2026-11-30T21:38:10+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -71,7 +71,7 @@
    },
    "rank_order": 1,
    "active_days": 12,
-   "active_hours": 8.6,
+   "active_hours": 8.7,
    "active_sorties": 16,
    "active_ops": 11,
    "last_active": "2026-11-30",
@@ -2559,7 +2559,7 @@
      "F-15E Strike Eagle": 0.2
     },
     "by_map": {
-     "SinaiMap": 3.5,
+     "SinaiMap": 3.6,
      "?": 0.8,
      "Caucasus": 0.8
     },
@@ -5066,7 +5066,7 @@
      "F-16C Viper": 6.6
     },
     "by_map": {
-     "SinaiMap": 4.9,
+     "SinaiMap": 5.0,
      "Caucasus": 1.7
     },
     "flights": 21,
@@ -5597,11 +5597,11 @@
     "insignia": "𓅪☆☆"
    },
    "rank_order": 9,
-   "active_days": 11,
-   "active_hours": 11.1,
+   "active_days": 12,
+   "active_hours": 11.2,
    "active_sorties": 32,
-   "active_ops": 11,
-   "last_active": "2026-11-28",
+   "active_ops": 12,
+   "last_active": "2026-11-30",
    "photo": "",
    "patches": [],
    "squadron": "292 TFW \"EGYPT SNIPER\"",
@@ -6031,7 +6031,7 @@
      "F-16C Viper": 12.1
     },
     "by_map": {
-     "SinaiMap": 9.9,
+     "SinaiMap": 10.0,
      "Caucasus": 2.2
     },
     "flights": 55,
@@ -8476,11 +8476,11 @@
     "insignia": ""
    },
    "rank_order": 11,
-   "active_days": 14,
-   "active_hours": 12.5,
+   "active_days": 15,
+   "active_hours": 12.7,
    "active_sorties": 22,
-   "active_ops": 12,
-   "last_active": "2026-11-27",
+   "active_ops": 13,
+   "last_active": "2026-11-30",
    "photo": "",
    "patches": [],
    "squadron": "",
@@ -8830,16 +8830,16 @@
     }
    ],
    "logbook": {
-    "hours": 12.5,
+    "hours": 12.7,
     "by_aircraft": {
-     "F/A-18C Hornet": 12.5
+     "F/A-18C Hornet": 12.7
     },
     "by_map": {
-     "SinaiMap": 8.0,
+     "SinaiMap": 8.2,
      "Caucasus": 3.6,
      "?": 0.9
     },
-    "flights": 33,
+    "flights": 34,
     "sorties": 22,
     "landings": 1,
     "landing_grades": {
@@ -8864,7 +8864,7 @@
      }
     },
     "first": "2026-11-04",
-    "last": "2026-11-27"
+    "last": "2026-11-30"
    }
   },
   {
