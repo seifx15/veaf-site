@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T15:58:23+00:00",
+ "generated": "2026-12-01T15:59:21+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -7,12 +7,12 @@
  },
  "totals": {
   "pilots": 88,
-  "missions": 86,
-  "sorties": 277,
+  "missions": 87,
+  "sorties": 282,
   "qualifications": 51,
-  "hours": 219.2,
-  "air_kills": 157,
-  "ground_kills": 47
+  "hours": 223.4,
+  "air_kills": 159,
+  "ground_kills": 61
  },
  "pilots": [
   {
@@ -109,30 +109,30 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 46,
-   "score": 3233.0,
-   "average": 70.4,
+   "missions": 47,
+   "score": 3298.0,
+   "average": 70.3,
    "best": 100.0,
    "air_kills": 37,
-   "ground_kills": 16,
+   "ground_kills": 19,
    "friendly_kills": 0,
    "deaths": 12,
-   "hours": 38.6,
-   "last_flown": "2026-11-27",
+   "hours": 39.4,
+   "last_flown": "2026-11-30",
    "grades": {
-    "B": 11,
+    "B": 12,
     "A": 14,
     "C": 16,
     "D": 2,
     "F": 3
    },
    "mission_types": {
-    "SEAD": 15,
+    "SEAD": 16,
     "CCIP": 12,
-    "A-A": 10,
+    "A-A": 11,
+    "CAS": 6,
+    "FORMATION": 6,
     "BVR": 5,
-    "FORMATION": 5,
-    "CAS": 5,
     "STRAFE": 5,
     "TRAINING": 5,
     "BFM": 2,
@@ -163,29 +163,8 @@
      "qualified": true
     },
     {
-     "name": "1 V 2 ACM",
-     "type": "A-A",
-     "score": 7.8,
-     "max": 10,
-     "qualified": true
-    },
-    {
      "name": "Basic Fighter Maneuver (BFM)",
      "type": "BFM",
-     "score": 7.8,
-     "max": 10,
-     "qualified": true
-    },
-    {
-     "name": "Missile Kinematics",
-     "type": "A-A",
-     "score": 7.8,
-     "max": 10,
-     "qualified": true
-    },
-    {
-     "name": "Notching",
-     "type": "A-A",
      "score": 7.8,
      "max": 10,
      "qualified": true
@@ -198,9 +177,30 @@
      "qualified": true
     },
     {
+     "name": "1 V 2 ACM",
+     "type": "A-A",
+     "score": 6.5,
+     "max": 10,
+     "qualified": true
+    },
+    {
+     "name": "Missile Kinematics",
+     "type": "A-A",
+     "score": 6.5,
+     "max": 10,
+     "qualified": true
+    },
+    {
+     "name": "Notching",
+     "type": "A-A",
+     "score": 6.5,
+     "max": 10,
+     "qualified": true
+    },
+    {
      "name": "SEAD",
      "type": "SEAD",
-     "score": 7.2,
+     "score": 6.5,
      "max": 10,
      "qualified": true
     }
@@ -227,6 +227,26 @@
     }
    ],
    "history": [
+    {
+     "op": "op-20dcbbbeea3e",
+     "date": "2026-11-30",
+     "name": "9g flight (6) · Air-to-air + CAS + Formation · 21:17Z",
+     "types": [
+      "A-A",
+      "CAS",
+      "FORMATION",
+      "SEAD"
+     ],
+     "training": true,
+     "score": 65.0,
+     "grade": "B",
+     "air_kills": 0,
+     "ground_kills": 3,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 46,
+     "highlight": "Highest ground kill count this sortie: 3 CAS kills (Gepard, ZSU-57-2, M 818) with 2x AGM-65D direct hits at CPA 61–136 m and effective Hydra-70 employment (mean miss 43.7 m over 38 rockets); no fratricide."
+    },
     {
      "op": "op-58f8dd349766",
      "date": "2026-11-27",
@@ -1945,33 +1965,33 @@
     "F/A-18C Hornet"
    ],
    "bio": "",
-   "missions": 30,
-   "score": 2100.6,
-   "average": 69.8,
+   "missions": 31,
+   "score": 2155.6,
+   "average": 69.3,
    "best": 108.0,
-   "air_kills": 7,
-   "ground_kills": 1,
+   "air_kills": 8,
+   "ground_kills": 2,
    "friendly_kills": 0,
-   "deaths": 13,
-   "hours": 24.7,
-   "last_flown": "2026-11-26",
+   "deaths": 15,
+   "hours": 25.3,
+   "last_flown": "2026-11-30",
    "grades": {
-    "C": 9,
+    "C": 10,
     "A": 7,
     "F": 2,
     "D": 7,
     "B": 5
    },
    "mission_types": {
+    "A-A": 9,
     "TRAINING": 9,
-    "A-A": 8,
     "CCIP": 8,
-    "SEAD": 5,
+    "SEAD": 6,
+    "FORMATION": 3,
     "BVR": 3,
     "BFM": 3,
-    "FORMATION": 2,
+    "CAS": 2,
     "STRAFE": 2,
-    "CAS": 1,
     "STRIKE": 1
    },
    "skills": [
@@ -1997,13 +2017,6 @@
      "qualified": true
     },
     {
-     "name": "SEAD",
-     "type": "SEAD",
-     "score": 7.5,
-     "max": 10,
-     "qualified": true
-    },
-    {
      "name": "Tactical Turns / Formation",
      "type": "BFM",
      "score": 6.5,
@@ -2020,6 +2033,13 @@
     {
      "name": "Missile Kinematics",
      "type": "A-A",
+     "score": 5.5,
+     "max": 10,
+     "qualified": true
+    },
+    {
+     "name": "SEAD",
+     "type": "SEAD",
      "score": 5.5,
      "max": 10,
      "qualified": true
@@ -2055,6 +2075,26 @@
     }
    ],
    "history": [
+    {
+     "op": "op-20dcbbbeea3e",
+     "date": "2026-11-30",
+     "name": "9g flight (6) · Air-to-air + CAS + Formation · 21:17Z",
+     "types": [
+      "A-A",
+      "CAS",
+      "FORMATION",
+      "SEAD"
+     ],
+     "training": true,
+     "score": 55.0,
+     "grade": "C",
+     "air_kills": 1,
+     "ground_kills": 1,
+     "friendly_kills": 0,
+     "deaths": 2,
+     "minutes": 37,
+     "highlight": "Clean BVR kill: AIM-120C on LEAD_BANDIT_J11_1_1 at 14.0 nm (inside 15 nm full-credit band), Pk 100 %, CPA 67 m, TOF 27 s — textbook inside-parameters shot under real threat pressure with two missiles inbound."
+    },
     {
      "op": "op-8ab1b43cc787",
      "date": "2026-11-26",
@@ -4803,30 +4843,30 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 9,
-   "score": 498.0,
-   "average": 62.2,
+   "missions": 10,
+   "score": 570.0,
+   "average": 63.3,
    "best": 90.0,
-   "air_kills": 2,
-   "ground_kills": 5,
+   "air_kills": 3,
+   "ground_kills": 11,
    "friendly_kills": 0,
    "deaths": 8,
-   "hours": 6.4,
-   "last_flown": "2026-11-29",
+   "hours": 7.1,
+   "last_flown": "2026-11-30",
    "grades": {
+    "B": 3,
     "D": 4,
     "F": 1,
-    "B": 2,
     "A": 1
    },
    "mission_types": {
-    "FORMATION": 3,
-    "CAS": 3,
+    "CAS": 4,
+    "FORMATION": 4,
+    "SEAD": 3,
+    "A-A": 2,
     "AAR": 2,
     "STRAFE": 2,
-    "SEAD": 2,
     "TRAINING": 1,
-    "A-A": 1,
     "BVR": 1,
     "BFM": 1,
     "CCIP": 1
@@ -4854,6 +4894,34 @@
      "qualified": false
     },
     {
+     "name": "1 V 2 ACM",
+     "type": "A-A",
+     "score": 7.2,
+     "max": 10,
+     "qualified": false
+    },
+    {
+     "name": "Missile Kinematics",
+     "type": "A-A",
+     "score": 7.2,
+     "max": 10,
+     "qualified": false
+    },
+    {
+     "name": "Notching",
+     "type": "A-A",
+     "score": 7.2,
+     "max": 10,
+     "qualified": false
+    },
+    {
+     "name": "SEAD",
+     "type": "SEAD",
+     "score": 7.2,
+     "max": 10,
+     "qualified": false
+    },
+    {
      "name": "CCIP Tactical Pattern",
      "type": "CCIP",
      "score": 6.5,
@@ -4861,37 +4929,9 @@
      "qualified": false
     },
     {
-     "name": "1 V 2 ACM",
-     "type": "A-A",
-     "score": 5.4,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "Missile Kinematics",
-     "type": "A-A",
-     "score": 5.4,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "Notching",
-     "type": "A-A",
-     "score": 5.4,
-     "max": 10,
-     "qualified": false
-    },
-    {
      "name": "Basic Fighter Maneuver (BFM)",
      "type": "BFM",
      "score": 5.0,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "SEAD",
-     "type": "SEAD",
-     "score": 4.2,
      "max": 10,
      "qualified": false
     }
@@ -4909,9 +4949,35 @@
      "code": "SAT-1",
      "status": "in_progress",
      "instructors": []
+    },
+    {
+     "title": "Beyond Visual Range",
+     "code": "BVR-1",
+     "status": "ready",
+     "instructors": []
     }
    ],
    "history": [
+    {
+     "op": "op-20dcbbbeea3e",
+     "date": "2026-11-30",
+     "name": "9g flight (6) · Air-to-air + CAS + Formation · 21:17Z",
+     "types": [
+      "A-A",
+      "CAS",
+      "FORMATION",
+      "SEAD"
+     ],
+     "training": true,
+     "score": 72.0,
+     "grade": "B",
+     "air_kills": 1,
+     "ground_kills": 6,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 45,
+     "highlight": "Best weapons accuracy on the range: 6x AGM-65D released, mean miss 0.7 m, 4 direct hits — essentially surgical; 6 CAS kills with zero fratricide and only 17 s threat exposure."
+    },
     {
      "op": "op-7dd672e41c89",
      "date": "2026-11-29",
@@ -5639,58 +5705,37 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 18,
-   "score": 909.2,
-   "average": 53.5,
+   "missions": 19,
+   "score": 937.2,
+   "average": 52.1,
    "best": 80.0,
    "air_kills": 19,
    "ground_kills": 1,
    "friendly_kills": 0,
-   "deaths": 28,
-   "hours": 18.5,
-   "last_flown": "2026-11-27",
+   "deaths": 30,
+   "hours": 18.9,
+   "last_flown": "2026-11-30",
    "grades": {
+    "F": 4,
     "C": 4,
     "B": 2,
-    "F": 3,
     "D": 8
    },
    "mission_types": {
-    "A-A": 8,
+    "A-A": 9,
     "BVR": 7,
-    "SEAD": 5,
+    "SEAD": 6,
+    "CAS": 3,
+    "FORMATION": 3,
     "CCIP": 3,
     "STRAFE": 3,
     "AAR": 2,
-    "FORMATION": 2,
-    "CAS": 2,
     "BFM": 1
    },
    "skills": [
     {
-     "name": "1 V 2 ACM",
-     "type": "A-A",
-     "score": 6.5,
-     "max": 10,
-     "qualified": false
-    },
-    {
      "name": "Basic Fighter Maneuver (BFM)",
      "type": "BFM",
-     "score": 6.5,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "Missile Kinematics",
-     "type": "A-A",
-     "score": 6.5,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "Notching",
-     "type": "A-A",
      "score": 6.5,
      "max": 10,
      "qualified": false
@@ -5703,16 +5748,37 @@
      "qualified": false
     },
     {
-     "name": "SEAD",
-     "type": "SEAD",
-     "score": 5.0,
+     "name": "CCIP Tactical Pattern",
+     "type": "CCIP",
+     "score": 4.2,
      "max": 10,
      "qualified": false
     },
     {
-     "name": "CCIP Tactical Pattern",
-     "type": "CCIP",
-     "score": 4.2,
+     "name": "1 V 2 ACM",
+     "type": "A-A",
+     "score": 2.8,
+     "max": 10,
+     "qualified": false
+    },
+    {
+     "name": "Missile Kinematics",
+     "type": "A-A",
+     "score": 2.8,
+     "max": 10,
+     "qualified": false
+    },
+    {
+     "name": "Notching",
+     "type": "A-A",
+     "score": 2.8,
+     "max": 10,
+     "qualified": false
+    },
+    {
+     "name": "SEAD",
+     "type": "SEAD",
+     "score": 2.8,
      "max": 10,
      "qualified": false
     }
@@ -5720,6 +5786,26 @@
    "qualifications": 0,
    "courses": [],
    "history": [
+    {
+     "op": "op-20dcbbbeea3e",
+     "date": "2026-11-30",
+     "name": "9g flight (6) · Air-to-air + CAS + Formation · 21:17Z",
+     "types": [
+      "A-A",
+      "CAS",
+      "FORMATION",
+      "SEAD"
+     ],
+     "training": true,
+     "score": 28.0,
+     "grade": "F",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 2,
+     "minutes": 27,
+     "highlight": "Demonstrated basic A-A awareness on the second life: entered a notch for 92 s before transitioning to defending, changed stance twice — showed some recognition of the threat geometry."
+    },
     {
      "op": "op-58f8dd349766",
      "date": "2026-11-27",
@@ -8515,29 +8601,29 @@
    "joined": "2026-11-04",
    "aircraft": [],
    "bio": "",
-   "missions": 13,
-   "score": 730.0,
-   "average": 56.2,
+   "missions": 14,
+   "score": 788.0,
+   "average": 56.3,
    "best": 90.0,
    "air_kills": 0,
-   "ground_kills": 3,
+   "ground_kills": 7,
    "friendly_kills": 0,
    "deaths": 4,
-   "hours": 11.6,
-   "last_flown": "2026-11-25",
+   "hours": 13.3,
+   "last_flown": "2026-11-30",
    "grades": {
+    "C": 8,
     "B": 1,
-    "C": 7,
     "F": 3,
     "D": 1,
     "A": 1
    },
    "mission_types": {
-    "SEAD": 8,
+    "SEAD": 9,
+    "A-A": 5,
+    "CAS": 5,
+    "FORMATION": 5,
     "CCIP": 5,
-    "FORMATION": 4,
-    "CAS": 4,
-    "A-A": 4,
     "STRAFE": 3,
     "AAR": 1,
     "BFM": 1
@@ -8558,36 +8644,36 @@
      "qualified": false
     },
     {
-     "name": "SEAD",
-     "type": "SEAD",
-     "score": 6.2,
-     "max": 10,
-     "qualified": false
-    },
-    {
      "name": "1 V 2 ACM",
      "type": "A-A",
-     "score": 5.2,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "CCIP Tactical Pattern",
-     "type": "CCIP",
-     "score": 5.2,
+     "score": 5.8,
      "max": 10,
      "qualified": false
     },
     {
      "name": "Missile Kinematics",
      "type": "A-A",
-     "score": 5.2,
+     "score": 5.8,
      "max": 10,
      "qualified": false
     },
     {
      "name": "Notching",
      "type": "A-A",
+     "score": 5.8,
+     "max": 10,
+     "qualified": false
+    },
+    {
+     "name": "SEAD",
+     "type": "SEAD",
+     "score": 5.8,
+     "max": 10,
+     "qualified": false
+    },
+    {
+     "name": "CCIP Tactical Pattern",
+     "type": "CCIP",
      "score": 5.2,
      "max": 10,
      "qualified": false
@@ -8609,6 +8695,26 @@
     }
    ],
    "history": [
+    {
+     "op": "op-20dcbbbeea3e",
+     "date": "2026-11-30",
+     "name": "9g flight (6) · Air-to-air + CAS + Formation · 21:17Z",
+     "types": [
+      "A-A",
+      "CAS",
+      "FORMATION",
+      "SEAD"
+     ],
+     "training": true,
+     "score": 58.0,
+     "grade": "C",
+     "air_kills": 0,
+     "ground_kills": 4,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 105,
+     "highlight": "Best precision CAS of the flight: 4x GBU-32 and 2x AGM-65F all direct hits (mean miss 0.0 m), 4 ground kills including 3 Leopard/armor-class targets — 100 % weapon effectiveness with zero fratricide and minimum threat exposure (14 s)."
+    },
     {
      "op": "op-2c107a0c6515",
      "date": "2026-11-25",
@@ -10934,6 +11040,143 @@
   }
  ],
  "operations": [
+  {
+   "id": "op-20dcbbbeea3e",
+   "date": "2026-11-30",
+   "name": "9g flight (6) · Air-to-air + CAS + Formation · 21:17Z",
+   "kind": "automatic",
+   "types": [
+    "A-A",
+    "CAS",
+    "FORMATION",
+    "SEAD"
+   ],
+   "personal": true,
+   "training": true,
+   "brief": "",
+   "narrative": "EAF five-ship launched from Jiyanklis on a composite training sortie covering formation, CAS, and A-A, with [EAF] 9g | Sword acting as flight lead throughout. The formation leg exposed an immediate and persistent discipline gap: PushMaster held a respectable 72 % inside / 45 % perfect window (avg sep 1,037 ft, grade D), Omar was scored for only one rejoin but closed in 16 s, while Maverick averaged 1,640 ft separation over 1,330 scored seconds (grade F, 80 % outside) and XTC was essentially a singleton at 3,350 ft average with 97 % outside (grade F, score 4/200). The CAS attack on the Sinai camp was tactically effective for three pilots: Maverick posted a mean AGM-65D miss of 0.7 m across six shots and six kills with only 17 s threat exposure; XTC delivered four GBU-32s and two AGM-65Fs at 0.0 m mean miss for four kills and an early first kill at T+2,376 s; Sword contributed a Gepard, a ZSU-57-2 and an M 818 kill with competent mixed AGM/Hydra employment. PushMaster's first life ended at H+55 when a Gepard engaged at close range — a textbook case of pressing AAA without suppression. Omar's 20-rocket Hydra salvo produced zero kills at a mean miss of 114.6 m from 9,900 ft — the unguided weapon requires a dive delivery, not level flight from altitude — and he was subsequently hit by a Soldier Stinger he could have seen visually. In the A-A round, Maverick engaged LEAD_BANDIT_J11_1_2 at 16.5 nm for a Pk-100 splash (inside-parameters), defeated one P-27PE at 5,782 m CPA, and survived; PushMaster killed LEAD_BANDIT_J11_1_1 at 14.0 nm under heavy threat with two missiles inbound before being hit by the second; Omar was killed by J-11A without getting a shot away; Sword fired at 23.4 nm (beyond the zero-credit 25 nm band) and his missile arrived after the target was already down. Both bandits were killed (round win, red), one friendly lost. Landing quality was poor across the board: Sword graded F (1,728 fpm sink, AoA 8.2° vs 13°, overran by 101 m), XTC graded F with a 1,639 fpm hard landing short of the threshold, and Maverick graded C with an unstabilised approach. Server lag affected all pilots between 28 and 101 seconds — timing-sensitive faults in those windows are discounted accordingly.",
+   "lessons": [
+    "FORMATION IS NOT OPTIONAL: three of four wingmen spent the majority of their scored time more than 500 ft from lead. Formation flying is a prerequisite for every other tactic — lose the formation, lose mutual support, lose the shot geometry. Each wingman must be inside 500 ft for at least 70 % of scored time before the squadron considers this standard met.",
+    "UNGUIDED WEAPONS DEMAND DIVE DELIVERY: Omar's 114.6 m mean miss with Hydra-70s fired from level flight at 9,900 ft demonstrates the fundamental error. Dive to 15–30°, reduce slant range to 1.5–2.5 nm, pickle and pull — if you cannot see the target in the HUD, you are not set up. Zero kills from 21 rockets is an expensive lesson.",
+    "SUPPRESS AAA BEFORE PRESSING: PushMaster's death to a Gepard 55 minutes into the hop — after XTC had already killed two ZSU-57-2s — shows the package was not systematically clearing the AAA before ingress. Assign SEAD/DEAD roles explicitly: someone suppresses or kills every tracked AAA asset before the strikers press inside 3 nm. Know where the guns are before you go there."
+   ],
+   "card": {},
+   "teams": [],
+   "results": [
+    {
+     "callsign": "[EAF] Maverick",
+     "member": true,
+     "squadron": "262 TFW",
+     "score": 72.0,
+     "grade": "B",
+     "air_kills": 1,
+     "ground_kills": 6,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 45,
+     "highlights": [
+      "Best weapons accuracy on the range: 6x AGM-65D released, mean miss 0.7 m, 4 direct hits — essentially surgical; 6 CAS kills with zero fratricide and only 17 s threat exposure.",
+      "AIM-120C kill on LEAD_BANDIT_J11_1_2 at 16.5 nm (Pk 100 %) and successful defeat of one P-27PE at 5,782 m CPA — solid BVR performance under pressure."
+     ],
+     "improvements": [
+      "Formation discipline is a critical failure: score 22/200 (grade F), 80 % of scored time outside the 500 ft envelope, avgSep 1,640 ft, worst rejoin 340 s — Maverick was essentially a solo aircraft for most of the hop.",
+      "Landing needs work: AoA 9.7° vs 13° on-speed, speed SD 9.1 kt, sink 1,580 fpm below 500 ft — unstable approach, grade C is generous; must nail AoA and stabilise on glide before 500 ft."
+     ],
+     "note": "Outstanding CAS accuracy (0.7 m mean miss, 6 kills) and a clean BVR kill at 16.5 nm, but formation discipline is failing the flight — 80 % out of position is unacceptable."
+    },
+    {
+     "callsign": "Sword",
+     "member": true,
+     "squadron": "EFWS \"THE MASTERS\"",
+     "score": 65.0,
+     "grade": "B",
+     "air_kills": 0,
+     "ground_kills": 3,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 46,
+     "highlights": [
+      "Highest ground kill count this sortie: 3 CAS kills (Gepard, ZSU-57-2, M 818) with 2x AGM-65D direct hits at CPA 61–136 m and effective Hydra-70 employment (mean miss 43.7 m over 38 rockets); no fratricide.",
+      "Lead pilot for the entire flight — set up the CAS attack, controlled the A-A fight cadence and triggered the bandit spawn; solid tactical leadership throughout the sortie."
+     ],
+     "improvements": [
+      "BVR shot discipline: single AIM-120C launched at 23.4 nm (beyond the 25 nm zero-credit band) — target was already down mid-flight; that missile was wasted and earns a discipline penalty. Pk 0 %.",
+      "Landing grade F (score 45/100): late touchdown at 666 m, 1,728 fpm sink below 500 ft, AoA 8.2° vs 13° target, speed SD 8.8 kt — approach was not stable and the aircraft rolled out 101 m past runway end. Must clean up the approach profile."
+     ],
+     "note": "Effective flight lead and competent CAS employment, but an out-of-parameters BVR shot at 23.4 nm and an F-grade landing need to be fixed before the next hop."
+    },
+    {
+     "callsign": "[EAF] Taha",
+     "member": true,
+     "squadron": "",
+     "score": 58.0,
+     "grade": "C",
+     "air_kills": 0,
+     "ground_kills": 4,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 105,
+     "highlights": [
+      "Best precision CAS of the flight: 4x GBU-32 and 2x AGM-65F all direct hits (mean miss 0.0 m), 4 ground kills including 3 Leopard/armor-class targets — 100 % weapon effectiveness with zero fratricide and minimum threat exposure (14 s).",
+      "First kill of the sortie at T+2,376 s (Leopard-2, GBU-32 from 20,492 ft) — opened the target area effectively for the rest of the package."
+     ],
+     "improvements": [
+      "Formation: score 4/200, grade F — 97 % of scored time outside the 500 ft envelope, avgSep 3,350 ft, best streak only 16 s. This is the worst formation score in the flight. XTC was largely operating independently despite being formally assigned as a wingman. Must close to within 500 ft of reference and hold.",
+      "Landing grade F (score 12/100): hard landing 1,639 fpm (over 600 fpm limit), short of threshold (td -24 m), AoA 10.7° vs 8.1° on-speed, sink peak 2,062 fpm below 500 ft — this is a named safety item. 8 s taxi overspeed (peak 33 kt, limit 30 kt) also flagged. Must establish a stable approach and cross the threshold inside the zone."
+     ],
+     "note": "Perfect weapon accuracy (0.0 m mean miss) and 4 ground kills make XTC the best CAS performer today, but a formation score of 4/200 and a hard landing that bent the aircraft demand immediate correction."
+    },
+    {
+     "callsign": "Pushmaster",
+     "member": true,
+     "squadron": "262 TFW",
+     "score": 55.0,
+     "grade": "C",
+     "air_kills": 1,
+     "ground_kills": 1,
+     "friendly_kills": 0,
+     "deaths": 2,
+     "minutes": 37,
+     "highlights": [
+      "Clean BVR kill: AIM-120C on LEAD_BANDIT_J11_1_1 at 14.0 nm (inside 15 nm full-credit band), Pk 100 %, CPA 67 m, TOF 27 s — textbook inside-parameters shot under real threat pressure with two missiles inbound.",
+      "AGM-65D direct hit (miss 0.0 m) on a MANPAD — precision weapon employment at 5,434 ft AGL with 16 s threat exposure; also neutralised an SA-18 Igla MANPAD by gun pass."
+     ],
+     "improvements": [
+      "Killed by a Gepard AAA at H+55 on the first life: entered gun range of a Gepard with insufficient stand-off — classic CAS survivability failure. Engage AAA with Maverick before pressing, or use a loft profile to maintain separation.",
+      "Died in A-A on the second life despite killing one J-11A: 2 inbound missiles, 1 struck — defending stance was declared but the second missile hit. Only 3 s of cranking recorded; notching was used but CPA only 10,699 m. Needs more consistent defensive geometry. No landings recorded either sortie — zero landing data."
+     ],
+     "note": "Good BVR kill at 14 nm under fire and precise Maverick employment, but two deaths — one to unmasked AAA, one to an unsuppressed inbound missile — tell a survivability story that must improve."
+    },
+    {
+     "callsign": "Omar",
+     "member": true,
+     "squadron": "292 TFW \"EGYPT SNIPER\"",
+     "score": 28.0,
+     "grade": "F",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 2,
+     "minutes": 27,
+     "highlights": [
+      "Demonstrated basic A-A awareness on the second life: entered a notch for 92 s before transitioning to defending, changed stance twice — showed some recognition of the threat geometry.",
+      "Maintained reasonable speed discipline in taxi (peak 28.4 kt) and completed a full CAS employment sequence (20 Hydra-70 rockets released)."
+     ],
+     "improvements": [
+      "CAS effectiveness: 21 rockets fired, mean miss 114.6 m, zero kills — Hydras were released from level flight at 9,928 ft AGL (nearly vertical miss distance). Must dive to 15–30° and reduce slant range to target before release. Accuracy of 114 m average on unguided rockets is not combat effective.",
+      "Threat awareness failed on the first CAS life: a Soldier Stinger engaged from 0.5 nm and hit the aircraft — the MANPAD was within visual range. Killed by J-11A on the second life (A-A sortie) without firing a shot. Need to identify and engage or defeat closer threats before pressing and must carry the engagement through to weapon release in A-A."
+     ],
+     "note": "Zero kills across two lives, 114.6 m mean miss on unguided rockets, and two deaths to threats that could have been defeated — Omar needs focused remedial work on weapons delivery and threat awareness before returning to the weapons range."
+    }
+   ],
+   "pilots": 5,
+   "average": 55.6,
+   "air_kills": 2,
+   "ground_kills": 14,
+   "instructor": "Sword",
+   "patches": [],
+   "report": "reports/op-20dcbbbeea3e.html"
+  },
   {
    "id": "op-7dd672e41c89",
    "date": "2026-11-29",
