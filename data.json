@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T23:59:24+00:00",
+ "generated": "2026-12-01T00:00:24+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -19732,50 +19732,6 @@
   }
  ],
  "upcoming": [
-  {
-   "id": "op-208c69c5bb98",
-   "op_id": "OP_208c69c5bb98",
-   "open": false,
-   "kneeboard": [],
-   "date": "2026-11-30",
-   "name": "Surface Attack Tactics | Surface Attack Tactics",
-   "types": [
-    "STRIKE",
-    "CAS"
-   ],
-   "patches": [],
-   "brief": "",
-   "card": {
-    "mission_date": "2026-11-30",
-    "mission_time": "21:00"
-   },
-   "teams": [
-    {
-     "name": "Viper",
-     "task": "TRAINING",
-     "size": 4,
-     "pilots": [
-      "[EAF] Taha",
-      "Omar",
-      "[EAF] Maverick",
-      "Pushmaster"
-     ]
-    },
-    {
-     "name": "Cobra",
-     "task": "TRAINING",
-     "size": 4,
-     "pilots": []
-    }
-   ],
-   "signed": [
-    "Omar",
-    "[EAF] Maverick",
-    "Pushmaster",
-    "[EAF] Taha"
-   ],
-   "reserves": []
-  },
   {
    "id": "op-18d54cda8dcf",
    "op_id": "OP_18d54cda8dcf",
