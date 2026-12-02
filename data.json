@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T19:47:55+00:00",
+ "generated": "2026-12-02T19:48:55+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -7,11 +7,11 @@
  },
  "totals": {
   "pilots": 88,
-  "missions": 89,
-  "sorties": 284,
+  "missions": 90,
+  "sorties": 285,
   "qualifications": 51,
-  "hours": 224.3,
-  "air_kills": 170,
+  "hours": 225.0,
+  "air_kills": 172,
   "ground_kills": 61
  },
  "pilots": [
@@ -9657,23 +9657,23 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 5,
-   "score": 264.0,
-   "average": 52.8,
+   "missions": 6,
+   "score": 316.0,
+   "average": 52.7,
    "best": 70.0,
-   "air_kills": 11,
+   "air_kills": 13,
    "ground_kills": 3,
    "friendly_kills": 0,
-   "deaths": 4,
-   "hours": 3.2,
+   "deaths": 5,
+   "hours": 3.9,
    "last_flown": "2026-12-01",
    "grades": {
-    "C": 3,
+    "C": 4,
     "D": 2
    },
    "mission_types": {
-    "A-A": 2,
-    "SEAD": 2,
+    "A-A": 3,
+    "SEAD": 3,
     "BFM": 1,
     "AAR": 1,
     "FORMATION": 1,
@@ -9681,30 +9681,30 @@
    },
    "skills": [
     {
-     "name": "SEAD",
-     "type": "SEAD",
-     "score": 7.0,
-     "max": 10,
-     "qualified": false
-    },
-    {
      "name": "1 V 2 ACM",
      "type": "A-A",
-     "score": 6.8,
+     "score": 5.2,
      "max": 10,
      "qualified": false
     },
     {
      "name": "Missile Kinematics",
      "type": "A-A",
-     "score": 6.8,
+     "score": 5.2,
      "max": 10,
      "qualified": false
     },
     {
      "name": "Notching",
      "type": "A-A",
-     "score": 6.8,
+     "score": 5.2,
+     "max": 10,
+     "qualified": false
+    },
+    {
+     "name": "SEAD",
+     "type": "SEAD",
+     "score": 5.2,
      "max": 10,
      "qualified": false
     },
@@ -9742,6 +9742,24 @@
      "deaths": 4,
      "minutes": 40,
      "highlight": "Best kill efficiency in final slot (PVP_F16_BVR_R-1 / Round 15): 2 F-15ESE kills from 4 shots at 26.3–27.0 nm with CPA 7–231 m; simultaneously defeated 7 of 8 inbound missiles at avg CPA 5,607 m — best defensive performance of the sortie."
+    },
+    {
+     "op": "op-1bb4a7f59582",
+     "date": "2026-11-28",
+     "name": "gmbekhit · SEAD · 03:29Z",
+     "types": [
+      "SEAD",
+      "A-A"
+     ],
+     "training": true,
+     "score": 52.0,
+     "grade": "C",
+     "air_kills": 2,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 1,
+     "minutes": 41,
+     "highlight": "Defeated both SA-2 missiles fired at him (2/2, 100% defeat rate; CPAs 18,611 m and 19,072 m) while maintaining zero WEZ penetration — solid SEAD self-protection discipline on this occasion."
     },
     {
      "op": "op-55991fe99845",
@@ -11299,6 +11317,57 @@
    "instructor": "Sword",
    "patches": [],
    "report": "reports/op-7dd672e41c89.html"
+  },
+  {
+   "id": "op-1bb4a7f59582",
+   "date": "2026-11-28",
+   "name": "gmbekhit · SEAD · 03:29Z",
+   "kind": "automatic",
+   "types": [
+    "SEAD",
+    "A-A"
+   ],
+   "personal": true,
+   "training": true,
+   "brief": "",
+   "narrative": "gmbekhit launched from Sinai with a full SEAD load — 4× AGM-88C — against a known SA-2 (S-75M Volhov) site preset at maximum range, escorted by an SA-15. The opening phase showed genuine tactical awareness: he held outside the SA-2 WEZ (minimum CPA to site 24.8 nm, zero seconds inside the WEZ), and when the site fired two SA-2V755 missiles at approximately 05:15 Z, he successfully defeated both — CPAs of 18.6 km and 19.1 km confirm the missiles never got close. That is a clean self-protection outcome. However, the SEAD objective was never executed. With four HARMs aboard and a radar that was actively shooting at him, gmbekhit never pressed the trigger. The site survived intact, radar up, and the pilot departed the SEAD arena with a full weapons load — mission failure on the primary objective. Transitioning to the A-A arena, he picked up a BVR engagement against BANDIT_F16C_1 and splashed it at 05:53 Z; the first shot missed (CPA 179 m at 37.6 nm) but a kill was credited, suggesting a secondary hit or proximity effect. In the subsequent multi-group engagement (BANDIT_F16C_5), he was simultaneously handling 4 inbound AIM-120Cs while attempting to shoot. He launched two AMRAAMs at 33.1 nm and 32.2 nm — one splashed BANDIT_F16C_5_2 (CPA 232 m), one missed BANDIT_F16C_5_1 by 3,110 m. He was killed at 49:51:00 Z by an AIM-120C that had closed to 14.3 nm before he began his defensive pull — far too late, and 8.3 G sustained did not save him. The 5 ft AGL minimum altitude recorded in transit also requires explanation. No landing was made. The trend from his history (improving 44 → 70) is real, but tonight's mission reveals a disconnect between awareness and execution: he knew where the threat was, he survived its missiles, and then did nothing about it.",
+   "lessons": [
+    "HARM employment is mandatory when the radar is active and you are outside the WEZ: gmbekhit had 4× AGM-88C, a minimum site range of 24.8 nm, zero WEZ penetration, and an actively firing SA-2 — yet fired zero HARMs. That is four missed suppression shots against a threat that was shooting back. If you will not shoot in those conditions, you will never shoot.",
+    "BVR defensive timing: the final death was caused by allowing an AIM-120C to close to 14.3 nm before beginning a defensive manoeuvre. At 33,000 ft and 1,000 kt closure, 14 nm is kinematically marginal at best. Notch/crank must begin at the moment of detection (34+ nm in this case), not at 14 nm when the missile is already in its terminal phase.",
+    "The SA-15 escort lesson applies here even though it was not the killer tonight: an SA-2 site preset 'excellent' with an SA-15 escort means pressing to HARM release range requires awareness of the inner-ring point-defence threat. Defeating the SA-2 missiles at range is good — but the SA-15 would have engaged inside 12 nm. Layered threat planning must be briefed and executed before ingress, not improvised."
+   ],
+   "card": {},
+   "teams": [],
+   "results": [
+    {
+     "callsign": "Gmbekhit",
+     "member": true,
+     "squadron": "",
+     "score": 52.0,
+     "grade": "C",
+     "air_kills": 2,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 1,
+     "minutes": 41,
+     "highlights": [
+      "Defeated both SA-2 missiles fired at him (2/2, 100% defeat rate; CPAs 18,611 m and 19,072 m) while maintaining zero WEZ penetration — solid SEAD self-protection discipline on this occasion.",
+      "Scored 2 BVR air kills on F-16C bandits at 37.6 nm and 33.1 nm with AIM-120C, demonstrating consistent high-altitude engagement geometry (33,000–35,000 ft, 825–1,007 kt)."
+     ],
+     "improvements": [
+      "DIED in the final engagement: took 4 AIM-120Cs inbound (the last from 14.3 nm — well inside kinematic defeat range), pulled 8.3 G sustained, and was killed before his own missiles could land. Must defend BEFORE going defensive-kinematic-defeated — notch/crank earlier, do not press a 2v1 BVR engagement at 14 nm without defeat geometry set.",
+      "SEAD mission objective unachieved: carried 4× AGM-88C, departed with them, and returned with 0 shots fired. Minimum standoff to the SA-2 site was 24.8 nm — well within HARM employment range — yet zero ARMs were employed. The radar was never killed or suppressed."
+     ],
+     "note": "Survived the SA-2 with clean self-protection and scored two BVR kills, but failed to fire a single HARM against an active radar, then died at 14 nm in a defensive manoeuvre that started too late — solid awareness, weak execution."
+    }
+   ],
+   "pilots": 1,
+   "average": 52.0,
+   "air_kills": 2,
+   "ground_kills": 0,
+   "instructor": "Sword",
+   "patches": [],
+   "report": "reports/op-1bb4a7f59582.html"
   },
   {
    "id": "op-9c24c254d02d",
