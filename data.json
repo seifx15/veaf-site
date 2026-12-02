@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T19:40:54+00:00",
+ "generated": "2026-12-02T19:41:54+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -7,11 +7,11 @@
  },
  "totals": {
   "pilots": 88,
-  "missions": 88,
-  "sorties": 283,
+  "missions": 89,
+  "sorties": 284,
   "qualifications": 51,
-  "hours": 223.6,
-  "air_kills": 159,
+  "hours": 224.3,
+  "air_kills": 170,
   "ground_kills": 61
  },
  "pilots": [
@@ -9657,24 +9657,24 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 4,
-   "score": 196.0,
-   "average": 49.0,
+   "missions": 5,
+   "score": 264.0,
+   "average": 52.8,
    "best": 70.0,
-   "air_kills": 0,
+   "air_kills": 11,
    "ground_kills": 3,
    "friendly_kills": 0,
-   "deaths": 0,
-   "hours": 2.5,
-   "last_flown": "2026-11-26",
+   "deaths": 4,
+   "hours": 3.2,
+   "last_flown": "2026-12-01",
    "grades": {
-    "C": 2,
+    "C": 3,
     "D": 2
    },
    "mission_types": {
+    "A-A": 2,
     "SEAD": 2,
     "BFM": 1,
-    "A-A": 1,
     "AAR": 1,
     "FORMATION": 1,
     "CAS": 1
@@ -9690,27 +9690,27 @@
     {
      "name": "1 V 2 ACM",
      "type": "A-A",
-     "score": 3.2,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "Basic Fighter Maneuver (BFM)",
-     "type": "BFM",
-     "score": 3.2,
+     "score": 6.8,
      "max": 10,
      "qualified": false
     },
     {
      "name": "Missile Kinematics",
      "type": "A-A",
-     "score": 3.2,
+     "score": 6.8,
      "max": 10,
      "qualified": false
     },
     {
      "name": "Notching",
      "type": "A-A",
+     "score": 6.8,
+     "max": 10,
+     "qualified": false
+    },
+    {
+     "name": "Basic Fighter Maneuver (BFM)",
+     "type": "BFM",
      "score": 3.2,
      "max": 10,
      "qualified": false
@@ -9726,6 +9726,23 @@
    "qualifications": 0,
    "courses": [],
    "history": [
+    {
+     "op": "op-880b062864cf",
+     "date": "2026-12-01",
+     "name": "gmbekhit · Air-to-air · 00:31Z",
+     "types": [
+      "A-A"
+     ],
+     "training": true,
+     "score": 68.0,
+     "grade": "C",
+     "air_kills": 11,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 4,
+     "minutes": 40,
+     "highlight": "Best kill efficiency in final slot (PVP_F16_BVR_R-1 / Round 15): 2 F-15ESE kills from 4 shots at 26.3–27.0 nm with CPA 7–231 m; simultaneously defeated 7 of 8 inbound missiles at avg CPA 5,607 m — best defensive performance of the sortie."
+    },
     {
      "op": "op-55991fe99845",
      "date": "2026-11-26",
@@ -11058,6 +11075,56 @@
   }
  ],
  "operations": [
+  {
+   "id": "op-880b062864cf",
+   "date": "2026-12-01",
+   "name": "gmbekhit · Air-to-air · 00:31Z",
+   "kind": "automatic",
+   "types": [
+    "A-A"
+   ],
+   "personal": true,
+   "training": true,
+   "brief": "",
+   "narrative": "Gmbekhit flew a sustained BVR training sortie on the Sinai map, cycling through 8 tracker slots and 13 active A-A rounds spanning approximately 57 minutes of mission time. The session opened well: Round 1 produced a clean F-15E kill at 26.2 nm with a CPA of 325 m (scored as a splash by hit attribution despite the MISS outcome label — kill confirmed by killDetails), and Round 2 added an F-16C kill at 31.2 nm. However, both opening shots were launched beyond 25 nm, earning zero kill credit under the range-discipline rubric and generating discipline penalties — a pattern that would repeat throughout the sortie. The pilot demonstrated a consistent tactical fingerprint: climb to high altitude (avg 23,000–30,000 ft), go hot, fire at first radar lock regardless of range, crank, then defend. This works against Rookie AI but is a liability against competent adversaries. Rounds 6 and 9 were the low points: in Round 6 the pilot was killed having spent only 10 seconds cranking against two bandits firing AIM-120Cs from 32–33 nm, with zero notch time and both inbound missiles striking; in Round 9 (slot 5) the pilot eventually died after a protracted 4-vs-1 against F-16Cs, having been struck once despite defeating 5 of 6 inbounds — a creditable defensive performance that ended when a close-range shot (8.2 nm) in a low-energy state (329 kt, 11,917 ft) could not save the engagement. The best tactical performance came in slots 6–8: Round 11 produced 2 kills from 3 shots at 23–33.5 nm with CPAs of 28–132 m; slot 7 (Round 13) yielded 3 F-15E kills from 4 shots at 29–31.7 nm with CPAs of 25–199 m in a simultaneous multi-kill volley; and the final slot (Round 15) delivered 2 F-15E kills with the tightest individual CPA of the sortie (7 m) while defeating 7 of 8 inbound missiles — the highest single-slot defensive rate recorded. G-discipline was clean throughout all slots with zero exceedances; the pilot's energy management and G application showed maturity even in defensive manoeuvring. The core lesson is range discipline: shifting the average shot from 27–31 nm down to 15–20 nm would double effective Pk against real opponents and eliminate the discipline penalty that cost roughly 9 points today. Gmbekhit's trend line from 44 to this session's 68 reflects genuine improvement in tactical awareness and missile employment confidence — the building blocks are there; the ceiling is launch range.",
+   "lessons": [
+    "RANGE DISCIPLINE: 14 of 21 AIM-120C shots were fired beyond 25 nm — scoring zone zero — against Rookie AI that closes predictably. The 15 nm shot in slot 5 (CPA 47 m, splash) was the most lethal of the sortie. Build the habit of holding fire until ≤20 nm on Rookie bandits; against peer adversaries the kinematic advantage of a closer shot is non-negotiable.",
+    "NOTCH DEPTH BEFORE DEFENDING: In the two lethal defeats (Rounds 6 and 13 slots 3 and 7) notch time was 0 seconds and the pilot transitioned directly from crank to defending. A 10–15 second notch at the beam breaks radar guidance on most semi-active and STT-guided threats; this alone would have improved defeated/inbound ratio in the engagements that cost lives.",
+    "MULTI-SHIP VOLLEY TIMING: In slot 7 (Round 13 / 4 x F-15E) the pilot successfully ripple-fired 4 missiles across 4 targets within 76 seconds, achieving 3 kills — this is the correct technique against a saturating threat. Reinforce this TTI (time-to-intercept) staggering discipline in future 4-vs-1 scenarios and practise it against higher-skill AI to validate the approach."
+   ],
+   "card": {},
+   "teams": [],
+   "results": [
+    {
+     "callsign": "Gmbekhit",
+     "member": true,
+     "squadron": "",
+     "score": 68.0,
+     "grade": "C",
+     "air_kills": 11,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 4,
+     "minutes": 40,
+     "highlights": [
+      "Best kill efficiency in final slot (PVP_F16_BVR_R-1 / Round 15): 2 F-15ESE kills from 4 shots at 26.3–27.0 nm with CPA 7–231 m; simultaneously defeated 7 of 8 inbound missiles at avg CPA 5,607 m — best defensive performance of the sortie.",
+      "Round 11 (slot 7 / PVP_F16_BVR_R-2'): 3 kills from 4 shots in a single engagement against 4 F-15E bandits, avg launch 29.9 nm; missiles guided to CPA 25–199 m — lethal accuracy under saturation fire from 5 inbound AIM-120s."
+     ],
+     "improvements": [
+      "Launch discipline is the single biggest scoring hole: 14 of 21 total shots were fired beyond 25 nm (avg launch 26.2–31.7 nm in slots 1, 2, 6, 7, 8), earning zero kill credit per rubric and generating -3-point discipline penalties each; at least 6 shots exceeded 29 nm against Rookie AI that would have been killable at ≤15 nm for maximum Pk.",
+      "Defensive fragility in multi-threat environments: in Rounds 6 and 13 (slots 3 and 7) gmbekhit was struck with 2–4 inbound missiles while spending only 10–16 seconds cranking before transitioning to defending; notch time was near-zero in several lethal engagements (slot 3: 0 s notch, Round 6; slot 7 Round 13: 0 s notch, 1 of 5 inbounds defeated), indicating insufficient radar-break geometry when overwhelmed."
+     ],
+     "note": "Improving BVR instincts and clean G discipline — but firing two-thirds of your missiles beyond 25 nm against Rookie bandits is leaving kills and points on the table every single engagement."
+    }
+   ],
+   "pilots": 1,
+   "average": 68.0,
+   "air_kills": 11,
+   "ground_kills": 0,
+   "instructor": "Sword",
+   "patches": [],
+   "report": "reports/op-880b062864cf.html"
+  },
   {
    "id": "op-20dcbbbeea3e",
    "date": "2026-11-30",
