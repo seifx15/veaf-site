@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T17:21:39+00:00",
+ "generated": "2026-12-02T17:22:39+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -7,10 +7,10 @@
  },
  "totals": {
   "pilots": 88,
-  "missions": 87,
-  "sorties": 282,
+  "missions": 88,
+  "sorties": 283,
   "qualifications": 51,
-  "hours": 223.4,
+  "hours": 223.6,
   "air_kills": 159,
   "ground_kills": 61
  },
@@ -8601,18 +8601,18 @@
    "joined": "2026-11-04",
    "aircraft": [],
    "bio": "",
-   "missions": 14,
-   "score": 788.0,
-   "average": 56.3,
+   "missions": 15,
+   "score": 838.0,
+   "average": 55.9,
    "best": 90.0,
    "air_kills": 0,
    "ground_kills": 7,
    "friendly_kills": 0,
    "deaths": 4,
-   "hours": 13.3,
+   "hours": 13.5,
    "last_flown": "2026-11-30",
    "grades": {
-    "C": 8,
+    "C": 9,
     "B": 1,
     "F": 3,
     "D": 1,
@@ -8620,50 +8620,15 @@
    },
    "mission_types": {
     "SEAD": 9,
-    "A-A": 5,
+    "A-A": 6,
     "CAS": 5,
     "FORMATION": 5,
     "CCIP": 5,
     "STRAFE": 3,
-    "AAR": 1,
-    "BFM": 1
+    "BFM": 2,
+    "AAR": 1
    },
    "skills": [
-    {
-     "name": "Basic Fighter Maneuver (BFM)",
-     "type": "BFM",
-     "score": 9.0,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "Tactical Turns / Formation",
-     "type": "BFM",
-     "score": 9.0,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "1 V 2 ACM",
-     "type": "A-A",
-     "score": 5.8,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "Missile Kinematics",
-     "type": "A-A",
-     "score": 5.8,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "Notching",
-     "type": "A-A",
-     "score": 5.8,
-     "max": 10,
-     "qualified": false
-    },
     {
      "name": "SEAD",
      "type": "SEAD",
@@ -8675,6 +8640,41 @@
      "name": "CCIP Tactical Pattern",
      "type": "CCIP",
      "score": 5.2,
+     "max": 10,
+     "qualified": false
+    },
+    {
+     "name": "1 V 2 ACM",
+     "type": "A-A",
+     "score": 5.0,
+     "max": 10,
+     "qualified": false
+    },
+    {
+     "name": "Basic Fighter Maneuver (BFM)",
+     "type": "BFM",
+     "score": 5.0,
+     "max": 10,
+     "qualified": false
+    },
+    {
+     "name": "Missile Kinematics",
+     "type": "A-A",
+     "score": 5.0,
+     "max": 10,
+     "qualified": false
+    },
+    {
+     "name": "Notching",
+     "type": "A-A",
+     "score": 5.0,
+     "max": 10,
+     "qualified": false
+    },
+    {
+     "name": "Tactical Turns / Formation",
+     "type": "BFM",
+     "score": 5.0,
      "max": 10,
      "qualified": false
     }
@@ -8714,6 +8714,24 @@
      "deaths": 0,
      "minutes": 105,
      "highlight": "Best precision CAS of the flight: 4x GBU-32 and 2x AGM-65F all direct hits (mean miss 0.0 m), 4 ground kills including 3 Leopard/armor-class targets — 100 % weapon effectiveness with zero fratricide and minimum threat exposure (14 s)."
+    },
+    {
+     "op": "op-9c24c254d02d",
+     "date": "2026-11-27",
+     "name": "XTC · BFM · 23:04Z",
+     "types": [
+      "BFM",
+      "A-A"
+     ],
+     "training": true,
+     "score": 50.0,
+     "grade": "C",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 9,
+     "highlight": "No deck busts recorded across the 9.3-minute sortie — the pilot kept the engagement above 3,230 ft AGL throughout, which is the one clean box to tick today."
     },
     {
      "op": "op-2c107a0c6515",
@@ -9623,7 +9641,7 @@
    "active_days": 5,
    "active_hours": 4.1,
    "active_sorties": 9,
-   "active_ops": 10,
+   "active_ops": 9,
    "last_active": "2026-12-01",
    "photo": "",
    "patches": [],
@@ -9788,7 +9806,7 @@
     "by_map": {
      "SinaiMap": 4.1
     },
-    "flights": 30,
+    "flights": 29,
     "sorties": 9,
     "landings": 3,
     "landing_grades": {
@@ -11214,6 +11232,57 @@
    "instructor": "Sword",
    "patches": [],
    "report": "reports/op-7dd672e41c89.html"
+  },
+  {
+   "id": "op-9c24c254d02d",
+   "date": "2026-11-27",
+   "name": "XTC · BFM · 23:04Z",
+   "kind": "automatic",
+   "types": [
+    "BFM",
+    "A-A"
+   ],
+   "personal": true,
+   "training": true,
+   "brief": "",
+   "narrative": "XTC flew a single 9.3-minute BFM/training sortie on the Sinai map, joining airborne with no recorded takeoff or landing — consistent with a hot-spawn or in-air entry. The sortie opened with an ENERGY_POOR flag at 00:27:18, just 58 seconds into the recorded flight, at 298 kt and 6,399 ft — a poor energy state that early in a BFM engagement suggests the pilot either entered the arena slow or bled speed immediately in a defensive turn without recovering. Over the course of the flight, 48 of 562 airborne seconds (8.5%) were spent energy-poor, which for a BFM sortie is a meaningful fraction of unproductive time. The pilot climbed to a session high of 38,993 ft and reached 1,052 kt at peak, demonstrating the aircraft was pushed to its performance limits at some point, but those extremes did not translate into a kill. At 00:33:59, an AIM-9 was fired at 857 kt and 38,849 ft against an unknown target; the missile flew for 103 seconds before being scored as a miss. A 103-second Sidewinder TOF at that altitude and speed points conclusively to a shot taken well outside the weapon's effective engagement envelope — either too far, wrong aspect, or against a target already outside seeker acquisition parameters. The BFM module logged zero formal engagements, zero gun rounds, and zero kills, meaning the AIM-9 employment was the only offensive action of the sortie and it failed. The most serious flag of the flight is the 17.6 g HIGH_G_INSTANT event recorded at 00:35:26 in the transit arena, 16 seconds before the missile result came back. The FA-18C Hornet's structural limit is 7.5 g clean; 17.6 g is 2.35 times that value. Whether this represents a genuine flight control input, a simulation physics artefact, or a data spike, it must be investigated — if real, the aircraft would be grounded for structural inspection. The pilot avoided deck busts throughout, keeping minimum AGL at 3,230 ft, which is the one clean positive. The sortie was too short and too thinly executed to draw firm tactical conclusions, but the data available paints a picture of poor pre-shot discipline and energy management that needs to be addressed before the next BFM ride.",
+   "lessons": [
+    "IR missile employment: the AIM-9 is a short-range weapon; a 103-second TOF indicates a shot taken far outside the weapon's effective range or against an unfavourable aspect — study the missile's Rmax/Rmin envelope, required aspect angle, and seeker uncage behaviour before the next weapons sortie.",
+    "Energy management in BFM: 48 seconds energy-poor in a 9.3-minute sortie is unacceptable; the pilot must practise sustained corner-velocity maintenance and energy recovery (unload, accelerate, re-engage) rather than allowing the aircraft to slow to below corner speed with no active recovery plan.",
+    "G-limit discipline: a 17.6 g spike — regardless of cause — indicates an abrupt, uncontrolled input that exceeds structural limits by a factor of 2.35; smooth, deliberate control inputs must be practised, and the pilot must understand the NATOPS structural limits of the FA-18C and the consequences of exceeding them."
+   ],
+   "card": {},
+   "teams": [],
+   "results": [
+    {
+     "callsign": "[EAF] Taha",
+     "member": true,
+     "squadron": "",
+     "score": 50.0,
+     "grade": "C",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 9,
+     "highlights": [
+      "No deck busts recorded across the 9.3-minute sortie — the pilot kept the engagement above 3,230 ft AGL throughout, which is the one clean box to tick today.",
+      "Speed envelope was wide: min 6 kt to max 1,052 kt, showing the aircraft was at least exercised across a broad energy band rather than kept in a narrow comfort zone."
+     ],
+     "improvements": [
+      "The single AIM-9 fired at 00:33:59 (857 kt, 38,849 ft) missed its unknown target after a 103-second time-of-flight — a 103-second TOF on a Sidewinder is a near-certain miss signature indicating a gross out-of-envelope shot; the pilot must study IR missile employment parameters (range, aspect, seeker limits) before the next live-fire event.",
+      "A 17.6 g instantaneous spike was recorded at 00:35:26 in the transit arena — the FA-18C is structurally limited to 7.5 g clean; 17.6 g is not a real aerodynamic load but flags a severe control input or a simulation anomaly that must be investigated; if real, this is a structural-limits exceedance of 2.35× the limit and an immediate maintenance write-up; additionally, timeEnergyPoor was 48 seconds out of 562 airborne seconds (8.5% of the sortie), indicating the pilot bled energy without recovery discipline."
+     ],
+     "note": "Short, low-output sortie: one out-of-envelope AIM-9 miss, 48 s energy-poor, and a 17.6 g structural-limit spike demand immediate correction before the next BFM ride."
+    }
+   ],
+   "pilots": 1,
+   "average": 50.0,
+   "air_kills": 0,
+   "ground_kills": 0,
+   "instructor": "Sword",
+   "patches": [],
+   "report": "reports/op-9c24c254d02d.html"
   },
   {
    "id": "op-58f8dd349766",
