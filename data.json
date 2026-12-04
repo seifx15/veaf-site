@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T23:41:49+00:00",
+ "generated": "2026-12-04T23:42:53+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -72,7 +72,7 @@
    "rank_order": 1,
    "active_days": 12,
    "active_hours": 8.0,
-   "active_sorties": 16,
+   "active_sorties": 17,
    "active_ops": 11,
    "last_active": "2026-12-04",
    "photo": "https://veaf-app.veaf-2ff4d6.workers.dev/photo/P_20260708193733_285?v=1794279024",
@@ -1060,7 +1060,7 @@
      "Caucasus": 1.1
     },
     "flights": 37,
-    "sorties": 20,
+    "sorties": 21,
     "landings": 2,
     "landing_grades": {
      "B": 2
@@ -1107,7 +1107,7 @@
    "rank_order": 3,
    "active_days": 3,
    "active_hours": 1.6,
-   "active_sorties": 13,
+   "active_sorties": 14,
    "active_ops": 3,
    "last_active": "2026-12-04",
    "photo": "",
@@ -1269,7 +1269,7 @@
      "SinaiMap": 0.6
     },
     "flights": 27,
-    "sorties": 13,
+    "sorties": 14,
     "landings": 0,
     "landing_grades": {},
     "landing_avg": null,
@@ -1946,7 +1946,7 @@
    "rank_order": 6,
    "active_days": 6,
    "active_hours": 4.7,
-   "active_sorties": 21,
+   "active_sorties": 22,
    "active_ops": 7,
    "last_active": "2026-12-04",
    "photo": "",
@@ -2607,7 +2607,7 @@
     }
    ],
    "logbook": {
-    "hours": 5.5,
+    "hours": 5.6,
     "by_aircraft": {
      "F-16C Viper": 5.3,
      "F-15E Strike Eagle": 0.2
@@ -2618,7 +2618,7 @@
      "Caucasus": 0.8
     },
     "flights": 25,
-    "sorties": 22,
+    "sorties": 23,
     "landings": 0,
     "landing_grades": {},
     "landing_avg": null,
@@ -4832,7 +4832,7 @@
    "rank_order": 9,
    "active_days": 9,
    "active_hours": 7.2,
-   "active_sorties": 20,
+   "active_sorties": 21,
    "active_ops": 10,
    "last_active": "2026-12-04",
    "photo": "https://veaf-app.veaf-2ff4d6.workers.dev/photo/P_031fcc77ecae?v=1795571916",
@@ -5150,11 +5150,11 @@
      "F-16C Viper": 7.2
     },
     "by_map": {
-     "SinaiMap": 5.5,
+     "SinaiMap": 5.6,
      "Caucasus": 1.7
     },
     "flights": 23,
-    "sorties": 20,
+    "sorties": 21,
     "landings": 5,
     "landing_grades": {
      "A": 3,
@@ -5688,7 +5688,7 @@
    "rank_order": 9,
    "active_days": 14,
    "active_hours": 12.0,
-   "active_sorties": 34,
+   "active_sorties": 35,
    "active_ops": 14,
    "last_active": "2026-12-04",
    "photo": "",
@@ -6162,7 +6162,7 @@
      "Caucasus": 2.2
     },
     "flights": 68,
-    "sorties": 37,
+    "sorties": 38,
     "landings": 3,
     "landing_grades": {
      "A": 1,
