@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T22:43:19+00:00",
+ "generated": "2026-12-04T22:44:18+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -7,11 +7,11 @@
  },
  "totals": {
   "pilots": 88,
-  "missions": 90,
-  "sorties": 285,
+  "missions": 91,
+  "sorties": 286,
   "qualifications": 51,
-  "hours": 225.0,
-  "air_kills": 172,
+  "hours": 225.5,
+  "air_kills": 175,
   "ground_kills": 61
  },
  "pilots": [
@@ -9663,22 +9663,22 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 6,
-   "score": 316.0,
-   "average": 52.7,
+   "missions": 7,
+   "score": 376.0,
+   "average": 53.7,
    "best": 70.0,
-   "air_kills": 13,
+   "air_kills": 16,
    "ground_kills": 3,
    "friendly_kills": 0,
-   "deaths": 5,
-   "hours": 3.9,
+   "deaths": 8,
+   "hours": 4.4,
    "last_flown": "2026-12-01",
    "grades": {
-    "C": 4,
+    "C": 5,
     "D": 2
    },
    "mission_types": {
-    "A-A": 3,
+    "A-A": 4,
     "SEAD": 3,
     "BFM": 1,
     "AAR": 1,
@@ -9689,21 +9689,21 @@
     {
      "name": "1 V 2 ACM",
      "type": "A-A",
-     "score": 5.2,
+     "score": 6.0,
      "max": 10,
      "qualified": false
     },
     {
      "name": "Missile Kinematics",
      "type": "A-A",
-     "score": 5.2,
+     "score": 6.0,
      "max": 10,
      "qualified": false
     },
     {
      "name": "Notching",
      "type": "A-A",
-     "score": 5.2,
+     "score": 6.0,
      "max": 10,
      "qualified": false
     },
@@ -9732,6 +9732,23 @@
    "qualifications": 0,
    "courses": [],
    "history": [
+    {
+     "op": "op-67f83aef4ad4",
+     "date": "2026-12-01",
+     "name": "gmbekhit · Air-to-air · 04:48Z",
+     "types": [
+      "A-A"
+     ],
+     "training": true,
+     "score": 60.0,
+     "grade": "C",
+     "air_kills": 3,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 3,
+     "minutes": 29,
+     "highlight": ""
+    },
     {
      "op": "op-880b062864cf",
      "date": "2026-12-01",
@@ -11099,6 +11116,50 @@
   }
  ],
  "operations": [
+  {
+   "id": "op-67f83aef4ad4",
+   "date": "2026-12-01",
+   "name": "gmbekhit · Air-to-air · 04:48Z",
+   "kind": "automatic",
+   "types": [
+    "A-A"
+   ],
+   "personal": true,
+   "training": true,
+   "brief": "",
+   "narrative": "gmbekhit flew six consecutive BVR arena slots on the Sinai map between 04:17 and 04:49Z, accumulating approximately 29 minutes of total arena time across F-16C airframes. The session opened with the Aerial-2-8 slot against a 2-bandit set: gmbekhit completed a textbook early crank at 17.1 nm but fired one missile at the egregious range of 41.9 nm — a wasted round that the tracker confirms as a missile trashed with CPA 47,796 m. Round 16 ended as a Red win (bandits down) though gmbekhit scored no kills personally. Round 17 (4-bandits) was the high point of the session: flying as PVP_F16_BVR_R-3, gmbekhit scored 2 kills — the best and only multi-kill slot — by firing three AIM-120Cs at 34–35 nm and converting two of them, then defending 4 of 5 inbound missiles before eventually being killed by an F-15E at close range in the dying seconds of the round. A HIGH_G_SUSTAINED event at 7.1 G estimated (4,483 ft AGL) was flagged during this defensive phase — the one structural discipline fault of the sortie. Round 18 (4-bandits, R-2 slot) produced a near-miss CPA of 23 m from 30.6 nm but no kill, and the pilot died to a bandit F-16C at 14.8 nm — energy had bled to 358 kt at some point, the lowest speed of the session, which compromised the terminal defensive manoeuvre. Round 19 (2-bandits, R-3 slot) saw two more near-misses with CPAs of 57 m and 11 m — frustratingly tight without a conversion — but gmbekhit survived the full 474-second round, the only occasion this session where the bandits were not given a player kill. Round 20 (R-1-3, 2-bandits) lasted only 165 seconds: the pilot fired at the best average range of the session (26.5 nm) showing improving range discipline, but was killed before the missile results returned. The final slot (R-1-4, Round 21) produced 1 kill and a survival, closing the session on a positive note. Across all slots the dominant failure pattern is consistent: launch range averaged 31–34 nm when the rubric rewards fire inside 15 nm and penalises beyond 25 nm. Notch time was critically low in most slots — the pilot understands the crank but has not yet internalised the sustained beam-notch as a first-line defeat geometry. Defence rates improved across the session (0% → 80% → 50% → 50% → 0% → 67%) suggesting inconsistency rather than a skills plateau. The over-G event and the multiple sub-5,000 ft minimum AGL readings are safety items to monitor as intensity increases.",
+   "lessons": [
+    "RANGE DISCIPLINE: Five of six slots saw average launch ranges of 30+ nm. The AIM-120C does not reliably kill manoeuvring targets at that range — CPAs as tight as 11 m still missed. Commit to a first shot no earlier than 20 nm on a hot target, ideally 15 nm or less for a high-Pk solution. Every shot beyond 25 nm is a discipline penalty and a wasted missile.",
+    "NOTCH EXECUTION: Total notch time across all slots was minimal (1–19 s per slot) despite facing 2–5 inbound missiles per round. A proper notch requires 20–30 seconds of sustained 90-degree aspect to the shooter's radar, not a 1-second twitch. Drill the notch-hold drill: beam the missile, dispense chaff, hold beam ±10 degrees for a full 25 seconds before recommitting.",
+    "ENERGY MANAGEMENT IN DEFENCE: The R-2 slot recorded 358 kt minimum speed — a critical bleed that left the pilot unable to generate adequate notch or cold geometry against the second inbound. BVR defensive manoeuvres must be sized: use a loaded 3–4 G descending turn to beam, not a maximum-rate turn that bleeds to corner speed. Arrive at the terminal phase above 500 kt."
+   ],
+   "card": {},
+   "teams": [],
+   "results": [
+    {
+     "callsign": "Gmbekhit",
+     "member": true,
+     "squadron": "",
+     "score": 60.0,
+     "grade": "C",
+     "air_kills": 3,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 3,
+     "minutes": 29,
+     "highlights": [],
+     "improvements": [],
+     "note": ""
+    }
+   ],
+   "pilots": 1,
+   "average": 60.0,
+   "air_kills": 3,
+   "ground_kills": 0,
+   "instructor": "Sword",
+   "patches": [],
+   "report": "reports/op-67f83aef4ad4.html"
+  },
   {
    "id": "op-880b062864cf",
    "date": "2026-12-01",
