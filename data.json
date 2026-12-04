@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T22:55:19+00:00",
+ "generated": "2026-12-04T22:56:19+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -7,11 +7,11 @@
  },
  "totals": {
   "pilots": 92,
-  "missions": 91,
-  "sorties": 286,
+  "missions": 92,
+  "sorties": 287,
   "qualifications": 51,
-  "hours": 225.5,
-  "air_kills": 175,
+  "hours": 225.8,
+  "air_kills": 177,
   "ground_kills": 61
  },
  "pilots": [
@@ -5711,48 +5711,34 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 19,
-   "score": 937.2,
-   "average": 52.1,
+   "missions": 20,
+   "score": 977.2,
+   "average": 51.4,
    "best": 80.0,
-   "air_kills": 19,
+   "air_kills": 21,
    "ground_kills": 1,
    "friendly_kills": 0,
-   "deaths": 30,
-   "hours": 18.9,
-   "last_flown": "2026-11-30",
+   "deaths": 36,
+   "hours": 19.2,
+   "last_flown": "2026-12-01",
    "grades": {
+    "C": 5,
     "F": 4,
-    "C": 4,
     "B": 2,
     "D": 8
    },
    "mission_types": {
-    "A-A": 9,
+    "A-A": 10,
     "BVR": 7,
     "SEAD": 6,
     "CAS": 3,
     "FORMATION": 3,
     "CCIP": 3,
     "STRAFE": 3,
-    "AAR": 2,
-    "BFM": 1
+    "BFM": 2,
+    "AAR": 2
    },
    "skills": [
-    {
-     "name": "Basic Fighter Maneuver (BFM)",
-     "type": "BFM",
-     "score": 6.5,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "Tactical Turns / Formation",
-     "type": "BFM",
-     "score": 6.5,
-     "max": 10,
-     "qualified": false
-    },
     {
      "name": "CCIP Tactical Pattern",
      "type": "CCIP",
@@ -5763,21 +5749,35 @@
     {
      "name": "1 V 2 ACM",
      "type": "A-A",
-     "score": 2.8,
+     "score": 4.0,
+     "max": 10,
+     "qualified": false
+    },
+    {
+     "name": "Basic Fighter Maneuver (BFM)",
+     "type": "BFM",
+     "score": 4.0,
      "max": 10,
      "qualified": false
     },
     {
      "name": "Missile Kinematics",
      "type": "A-A",
-     "score": 2.8,
+     "score": 4.0,
      "max": 10,
      "qualified": false
     },
     {
      "name": "Notching",
      "type": "A-A",
-     "score": 2.8,
+     "score": 4.0,
+     "max": 10,
+     "qualified": false
+    },
+    {
+     "name": "Tactical Turns / Formation",
+     "type": "BFM",
+     "score": 4.0,
      "max": 10,
      "qualified": false
     },
@@ -5792,6 +5792,24 @@
    "qualifications": 0,
    "courses": [],
    "history": [
+    {
+     "op": "op-da23c212eebc",
+     "date": "2026-12-01",
+     "name": "Omar · BFM · 15:54Z",
+     "types": [
+      "BFM",
+      "A-A"
+     ],
+     "training": true,
+     "score": 40.0,
+     "grade": "C",
+     "air_kills": 2,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 6,
+     "minutes": 18,
+     "highlight": "Round 1 (Aerial-6-2 slot 4): Secured the kill with a single AIM-9M at 0.6 nm, PK 100%, CPA 145 m — decisive trigger pull under pressure at 2,593 ft and 389 kt despite being energy-depleted."
+    },
     {
      "op": "op-20dcbbbeea3e",
      "date": "2026-11-30",
@@ -11296,6 +11314,57 @@
   }
  ],
  "operations": [
+  {
+   "id": "op-da23c212eebc",
+   "date": "2026-12-01",
+   "name": "Omar · BFM · 15:54Z",
+   "kind": "automatic",
+   "types": [
+    "BFM",
+    "A-A"
+   ],
+   "personal": true,
+   "training": true,
+   "brief": "",
+   "narrative": "Omar flew eight BFM spawn iterations across two separate server sessions on the Sinai map on 2026-12-01, accumulating approximately 17 minutes of combined airborne time. The early session (Aerial-6-2 slots 4–7) produced the only credible offensive work of the day: a 296-second round against a Trained AI ended with a close-range AIM-9M at 0.6 nm for a confirmed kill, and a subsequent round opened with a textbook double-ripple at 8.3 nm that splashed the target before the merge. Those two moments show Omar can identify and exploit a firing solution when he has energy. However, the structural problems on display during those same wins — 9 and 10 sustained over-G events respectively, a deck bust to 2,163 ft in round 1 and 2,088 ft in round 5, and energy-poor flags at 298 kt and 209 kt — make clear the victories were achieved by outlasting the AI rather than by superior BFM technique. The fight profile is consistently: hot merge at 611–620 kt, rapid bleed to corner and below, monotonous neutral turning (93–97% of engagement time), and eventual loss of the low-altitude separation game. Zero offensive time was recorded in four of the five fully-scored engagements. The late-session frames (Aerial-6-3 slots 1–3) were catastrophic: three consecutive deaths in 20 s, 30 s, and 79 s. In the first two, Omar flew directly into an AI AIM-9 without defeating either missile — no flares, no break turn that worked. In the third he merged at 463 kt, immediately went energy-poor at 298 kt and 14,667 ft, spent the entire 79-second fight never going offensive, and was destroyed. These three engagements look like a fatigued or distracted pilot re-entering a BFM arena without resetting his mental model. The declining trend over the last five missions (70→28) is now a confirmed trajectory, not a one-off bad day. The core deficit is the same in every debrief: Omar can shoot when presented an opportunity, but he cannot manufacture an offensive position from a neutral merge, cannot maintain floor awareness under G-load, and cannot defeat a missile he has detected. These three items must be the focus of the next syllabus block before BFM complexity is increased.",
+   "lessons": [
+    "DECK DISCIPLINE — IMMEDIATE PRIORITY: Four hard-deck busts in a single sortie (minimum altitude 2,088 ft against a 5,000 ft hard deck) is a safety violation that would terminate a real training mission. Install a verbal callout habit: at every sustained G pull below 10,000 ft, the altitude must be a primary scan item. If the nose is not climbing before 6,000 ft, unload and extend regardless of the tactical picture.",
+    "ENERGY CONVERSION: 93–100% neutral time in four of five engagements means Omar is turning circles without achieving a pure-pursuit advantage. The fix is not to pull harder — it is to manage the out-of-plane dimension. Practice lag-roll entries and vertical manoeuvres to change planes when turning rate is matched; a horizontal scissors only bleeds both fighters equally and favours the AI's energy tolerance.",
+    "MISSILE DEFENSE — REACT TO THE CALL: In rounds 22 and 23, the MISSILE_INBOUND event was recorded (5.1 nm and 2.7 nm) but neither missile was defeated. At 2.7 nm, a Sidewinder is roughly 7–9 seconds from impact. A timely break turn, notch, and chaff/flare is survivable; flying straight is not. Defensive BFM against an IR missile must be drilled until it is instinctive: break into the missile, notch the radar, dispense, and assess."
+   ],
+   "card": {},
+   "teams": [],
+   "results": [
+    {
+     "callsign": "Omar",
+     "member": true,
+     "squadron": "292 TFW \"EGYPT SNIPER\"",
+     "score": 40.0,
+     "grade": "C",
+     "air_kills": 2,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 6,
+     "minutes": 18,
+     "highlights": [
+      "Round 1 (Aerial-6-2 slot 4): Secured the kill with a single AIM-9M at 0.6 nm, PK 100%, CPA 145 m — decisive trigger pull under pressure at 2,593 ft and 389 kt despite being energy-depleted.",
+      "Round 5 (Aerial-6-2 slot 7): Double AIM-9M ripple at 8.3 nm, both missiles SPLASH on target (CPA 106/105 m) — correct recognition of a long-range shot opportunity and clean weapons employment."
+     ],
+     "improvements": [
+      "Deck busts are a recurring safety failure: 4 busts recorded across 4 separate slots (Aerial-6-2 slots 4, 5, 6; Aerial-6-2 slot 7), with minimum altitudes as low as 2,088 ft AGL — the BFM hard deck of 5,000 ft was violated in every substantive engagement. Floor awareness must be a primary scan item, not an afterthought.",
+      "Sustained over-G is chronic: 9 events on slot 4, 10 on slot 7 (peak 9.0 G), 3 on slot 6 (peak 9.0 G) — the F-16 corner is around 9.0 G and Omar is consistently living on the structural limit across repeated engagements. Combined with zero offensive time in rounds 3, 5, 6 (0% offensive, 93–100% neutral), the aircraft is being flogged without converting the energy into an offensive position."
+     ],
+     "note": "Two kills from eight slots tells the story — the shooting is there but the BFM foundation is not: chronic deck busts, relentless over-G, and zero offensive conversions from the neutral will keep the score in the basement until the basics are fixed."
+    }
+   ],
+   "pilots": 1,
+   "average": 40.0,
+   "air_kills": 2,
+   "ground_kills": 0,
+   "instructor": "Sword",
+   "patches": [],
+   "report": "reports/op-da23c212eebc.html"
+  },
   {
    "id": "op-67f83aef4ad4",
    "date": "2026-12-01",
