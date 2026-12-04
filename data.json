@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T16:05:28+00:00",
+ "generated": "2026-12-04T16:06:28+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -20203,7 +20203,38 @@
    "brief": "",
    "card": {
     "mission_date": "2026-12-07",
-    "mission_time": "18:30"
+    "mission_time": "18:30",
+    "dep_rwy": "29L",
+    "arr_rwy": "29L",
+    "altn": "HEBA",
+    "laser": "1688",
+    "bingo": "2000",
+    "datalink": "010-024",
+    "loadout": "AIM-120C (1, 9) · GBU-10 (4, 6) · HTS pod (5L) · 300 gal tank (5) · Sniper (AAQ-33) (5R)",
+    "freqs": [
+     {
+      "label": "Jyanklis",
+      "mhz": "251.00"
+     },
+     {
+      "label": "Tactical (AWACS)",
+      "mhz": "253.00"
+     },
+     {
+      "label": "Tanker",
+      "mhz": "256.00"
+     }
+    ],
+    "headings": [
+     {
+      "label": "PUSH",
+      "deg": ""
+     },
+     {
+      "label": "EGRESS",
+      "deg": ""
+     }
+    ]
    },
    "teams": [
     {
