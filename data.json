@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T16:14:51+00:00",
+ "generated": "2026-12-04T16:15:53+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -70,11 +70,11 @@
     "insignia": "⚔︎☆☆𖤍"
    },
    "rank_order": 1,
-   "active_days": 13,
-   "active_hours": 9.5,
+   "active_days": 14,
+   "active_hours": 9.6,
    "active_sorties": 17,
-   "active_ops": 12,
-   "last_active": "2026-12-01",
+   "active_ops": 13,
+   "last_active": "2026-12-04",
    "photo": "https://veaf-app.veaf-2ff4d6.workers.dev/photo/P_20260708193733_285?v=1794279024",
    "patches": [],
    "squadron": "EFWS \"THE MASTERS\"",
@@ -1044,12 +1044,12 @@
     }
    ],
    "logbook": {
-    "hours": 11.8,
+    "hours": 11.9,
     "by_aircraft": {
-     "F-16C Viper": 11.8
+     "F-16C Viper": 11.9
     },
     "by_map": {
-     "SinaiMap": 9.4,
+     "SinaiMap": 9.5,
      "?": 1.2,
      "Caucasus": 1.1
     },
