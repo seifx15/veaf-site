@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T22:36:18+00:00",
+ "generated": "2026-12-04T22:37:17+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -214,15 +214,21 @@
      "instructors": []
     },
     {
+     "title": "Basic Surface Attack",
+     "code": "BSA-1",
+     "status": "complete",
+     "instructors": []
+    },
+    {
      "title": "Surface Attack Tactics",
      "code": "SAT-1",
-     "status": "in_progress",
+     "status": "complete",
      "instructors": []
     },
     {
      "title": "Basic Fighter Maneuver",
      "code": "BFM-1",
-     "status": "ready",
+     "status": "complete",
      "instructors": []
     }
    ],
@@ -20291,7 +20297,12 @@
      "name": "Viper",
      "task": "TRAINING",
      "size": 4,
-     "pilots": []
+     "pilots": [
+      "Sword",
+      "Megatron",
+      "Omar",
+      "Pushmaster"
+     ]
     },
     {
      "name": "Cobra",
@@ -20300,7 +20311,12 @@
      "pilots": []
     }
    ],
-   "signed": [],
+   "signed": [
+    "Sword",
+    "Megatron",
+    "Omar",
+    "Pushmaster"
+   ],
    "reserves": []
   }
  ],
