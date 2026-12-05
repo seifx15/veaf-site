@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T05:17:57+00:00",
+ "generated": "2026-12-05T05:18:59+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -20625,14 +20625,17 @@
      "name": "Cobra",
      "task": "TRAINING",
      "size": 4,
-     "pilots": []
+     "pilots": [
+      "[EAF] Taha"
+     ]
     }
    ],
    "signed": [
     "Sword",
     "Megatron",
     "Omar",
-    "Pushmaster"
+    "Pushmaster",
+    "[EAF] Taha"
    ],
    "reserves": []
   }
