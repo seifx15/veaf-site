@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T02:51:28+00:00",
+ "generated": "2026-12-07T02:52:28+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -211,7 +211,9 @@
      "title": "Beyond Visual Range",
      "code": "BVR-1",
      "status": "complete",
-     "instructors": []
+     "instructors": [
+      "Mazen Sameh"
+     ]
     },
     {
      "title": "Basic Surface Attack",
@@ -1199,7 +1201,9 @@
      "title": "Beyond Visual Range",
      "code": "BVR-1",
      "status": "ready",
-     "instructors": []
+     "instructors": [
+      "Mazen Sameh"
+     ]
     }
    ],
    "history": [
@@ -2071,7 +2075,9 @@
      "title": "Beyond Visual Range",
      "code": "BVR-1",
      "status": "ready",
-     "instructors": []
+     "instructors": [
+      "Mazen Sameh"
+     ]
     },
     {
      "title": "Surface Attack Tactics",
@@ -3808,7 +3814,9 @@
      "title": "Beyond Visual Range",
      "code": "BVR-1",
      "status": "ready",
-     "instructors": []
+     "instructors": [
+      "Mazen Sameh"
+     ]
     }
    ],
    "history": [
@@ -4960,7 +4968,9 @@
      "title": "Beyond Visual Range",
      "code": "BVR-1",
      "status": "ready",
-     "instructors": []
+     "instructors": [
+      "Mazen Sameh"
+     ]
     }
    ],
    "history": [
@@ -5314,7 +5324,9 @@
      "title": "Beyond Visual Range",
      "code": "BVR-1",
      "status": "ready",
-     "instructors": []
+     "instructors": [
+      "Mazen Sameh"
+     ]
     },
     {
      "title": "Basic Fighter Maneuver",
@@ -8348,7 +8360,9 @@
      "title": "Beyond Visual Range",
      "code": "BVR-1",
      "status": "ready",
-     "instructors": []
+     "instructors": [
+      "Mazen Sameh"
+     ]
     }
    ],
    "history": [
@@ -8715,7 +8729,9 @@
      "title": "Beyond Visual Range",
      "code": "BVR-1",
      "status": "ready",
-     "instructors": []
+     "instructors": [
+      "Mazen Sameh"
+     ]
     }
    ],
    "history": [
@@ -9512,7 +9528,9 @@
      "title": "Beyond Visual Range",
      "code": "BVR-1",
      "status": "ready",
-     "instructors": []
+     "instructors": [
+      "Mazen Sameh"
+     ]
     },
     {
      "title": "Surface Attack Tactics",
