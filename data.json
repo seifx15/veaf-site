@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T02:54:28+00:00",
+ "generated": "2026-12-07T02:55:29+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -9,7 +9,7 @@
   "pilots": 92,
   "missions": 92,
   "sorties": 287,
-  "qualifications": 51,
+  "qualifications": 37,
   "hours": 225.8,
   "air_kills": 177,
   "ground_kills": 61
@@ -170,20 +170,6 @@
      "qualified": true
     },
     {
-     "name": "Tactical Turns / Formation",
-     "type": "BFM",
-     "score": 7.8,
-     "max": 10,
-     "qualified": true
-    },
-    {
-     "name": "1 V 2 ACM",
-     "type": "A-A",
-     "score": 6.5,
-     "max": 10,
-     "qualified": true
-    },
-    {
      "name": "Missile Kinematics",
      "type": "A-A",
      "score": 6.5,
@@ -196,16 +182,9 @@
      "score": 6.5,
      "max": 10,
      "qualified": true
-    },
-    {
-     "name": "SEAD",
-     "type": "SEAD",
-     "score": 6.5,
-     "max": 10,
-     "qualified": true
     }
    ],
-   "qualifications": 9,
+   "qualifications": 6,
    "courses": [
     {
      "title": "Beyond Visual Range",
@@ -1158,13 +1137,6 @@
    },
    "skills": [
     {
-     "name": "1 V 2 ACM",
-     "type": "A-A",
-     "score": 7.0,
-     "max": 10,
-     "qualified": false
-    },
-    {
      "name": "Basic Fighter Maneuver (BFM)",
      "type": "BFM",
      "score": 7.0,
@@ -1181,13 +1153,6 @@
     {
      "name": "Notching",
      "type": "A-A",
-     "score": 7.0,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "Tactical Turns / Formation",
-     "type": "BFM",
      "score": 7.0,
      "max": 10,
      "qualified": false
@@ -1386,32 +1351,11 @@
      "qualified": true
     },
     {
-     "name": "Tactical Turns / Formation",
-     "type": "BFM",
-     "score": 6.0,
-     "max": 10,
-     "qualified": true
-    },
-    {
      "name": "CCIP Tactical Pattern",
      "type": "CCIP",
      "score": 4.0,
      "max": 10,
      "qualified": true
-    },
-    {
-     "name": "SEAD",
-     "type": "SEAD",
-     "score": 7.2,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "1 V 2 ACM",
-     "type": "A-A",
-     "score": 6.2,
-     "max": 10,
-     "qualified": false
     },
     {
      "name": "Missile Kinematics",
@@ -1435,7 +1379,7 @@
      "qualified": false
     }
    ],
-   "qualifications": 4,
+   "qualifications": 3,
    "courses": [
     {
      "title": "Surface Attack Tactics",
@@ -2033,29 +1977,8 @@
      "qualified": true
     },
     {
-     "name": "Tactical Turns / Formation",
-     "type": "BFM",
-     "score": 6.5,
-     "max": 10,
-     "qualified": true
-    },
-    {
-     "name": "1 V 2 ACM",
-     "type": "A-A",
-     "score": 5.5,
-     "max": 10,
-     "qualified": true
-    },
-    {
      "name": "Missile Kinematics",
      "type": "A-A",
-     "score": 5.5,
-     "max": 10,
-     "qualified": true
-    },
-    {
-     "name": "SEAD",
-     "type": "SEAD",
      "score": 5.5,
      "max": 10,
      "qualified": true
@@ -2075,7 +1998,7 @@
      "qualified": false
     }
    ],
-   "qualifications": 7,
+   "qualifications": 4,
    "courses": [
     {
      "title": "Beyond Visual Range",
@@ -2727,20 +2650,6 @@
      "qualified": true
     },
     {
-     "name": "SEAD",
-     "type": "SEAD",
-     "score": 10.0,
-     "max": 10,
-     "qualified": true
-    },
-    {
-     "name": "Tactical Turns / Formation",
-     "type": "BFM",
-     "score": 10.0,
-     "max": 10,
-     "qualified": true
-    },
-    {
      "name": "Missile Kinematics",
      "type": "A-A",
      "score": 8.0,
@@ -2769,7 +2678,7 @@
      "qualified": true
     }
    ],
-   "qualifications": 8,
+   "qualifications": 6,
    "courses": [],
    "history": [
     {
@@ -3007,32 +2916,11 @@
      "qualified": true
     },
     {
-     "name": "Tactical Turns / Formation",
-     "type": "BFM",
-     "score": 10.0,
-     "max": 10,
-     "qualified": true
-    },
-    {
      "name": "Missile Kinematics",
      "type": "A-A",
      "score": 8.0,
      "max": 10,
      "qualified": true
-    },
-    {
-     "name": "SEAD",
-     "type": "SEAD",
-     "score": 6.0,
-     "max": 10,
-     "qualified": true
-    },
-    {
-     "name": "1 V 2 ACM",
-     "type": "A-A",
-     "score": 7.0,
-     "max": 10,
-     "qualified": false
     },
     {
      "name": "Basic Fighter Maneuver (BFM)",
@@ -3049,7 +2937,7 @@
      "qualified": false
     }
    ],
-   "qualifications": 6,
+   "qualifications": 4,
    "courses": [
     {
      "title": "Surface Attack Tactics",
@@ -3299,13 +3187,6 @@
      "qualified": true
     },
     {
-     "name": "Tactical Turns / Formation",
-     "type": "BFM",
-     "score": 8.0,
-     "max": 10,
-     "qualified": true
-    },
-    {
      "name": "Basic Fighter Maneuver (BFM)",
      "type": "BFM",
      "score": 8.0,
@@ -3320,23 +3201,9 @@
      "qualified": false
     },
     {
-     "name": "SEAD",
-     "type": "SEAD",
-     "score": 7.0,
-     "max": 10,
-     "qualified": false
-    },
-    {
      "name": "CCIP Tactical Pattern",
      "type": "CCIP",
      "score": 6.0,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "1 V 2 ACM",
-     "type": "A-A",
-     "score": 5.5,
      "max": 10,
      "qualified": false
     },
@@ -3355,7 +3222,7 @@
      "qualified": false
     }
    ],
-   "qualifications": 2,
+   "qualifications": 1,
    "courses": [
     {
      "title": "Basic Fighter Maneuver",
@@ -3762,25 +3629,11 @@
      "qualified": true
     },
     {
-     "name": "Tactical Turns / Formation",
-     "type": "BFM",
-     "score": 8.2,
-     "max": 10,
-     "qualified": true
-    },
-    {
      "name": "CCIP Tactical Pattern",
      "type": "CCIP",
      "score": 8.0,
      "max": 10,
      "qualified": true
-    },
-    {
-     "name": "1 V 2 ACM",
-     "type": "A-A",
-     "score": 8.2,
-     "max": 10,
-     "qualified": false
     },
     {
      "name": "Basic Fighter Maneuver (BFM)",
@@ -3795,16 +3648,9 @@
      "score": 8.2,
      "max": 10,
      "qualified": false
-    },
-    {
-     "name": "SEAD",
-     "type": "SEAD",
-     "score": 7.2,
-     "max": 10,
-     "qualified": false
     }
    ],
-   "qualifications": 5,
+   "qualifications": 4,
    "courses": [
     {
      "title": "Surface Attack Tactics",
@@ -4911,20 +4757,6 @@
      "qualified": true
     },
     {
-     "name": "Tactical Turns / Formation",
-     "type": "BFM",
-     "score": 9.0,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "1 V 2 ACM",
-     "type": "A-A",
-     "score": 7.2,
-     "max": 10,
-     "qualified": false
-    },
-    {
      "name": "Missile Kinematics",
      "type": "A-A",
      "score": 7.2,
@@ -4934,13 +4766,6 @@
     {
      "name": "Notching",
      "type": "A-A",
-     "score": 7.2,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "SEAD",
-     "type": "SEAD",
      "score": 7.2,
      "max": 10,
      "qualified": false
@@ -5281,23 +5106,9 @@
      "qualified": true
     },
     {
-     "name": "Tactical Turns / Formation",
-     "type": "BFM",
-     "score": 8.0,
-     "max": 10,
-     "qualified": true
-    },
-    {
      "name": "Basic Fighter Maneuver (BFM)",
      "type": "BFM",
      "score": 8.0,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "1 V 2 ACM",
-     "type": "A-A",
-     "score": 7.0,
      "max": 10,
      "qualified": false
     },
@@ -5330,7 +5141,7 @@
      "qualified": false
     }
    ],
-   "qualifications": 2,
+   "qualifications": 1,
    "courses": [
     {
      "title": "Beyond Visual Range",
@@ -5773,13 +5584,6 @@
      "qualified": false
     },
     {
-     "name": "1 V 2 ACM",
-     "type": "A-A",
-     "score": 4.0,
-     "max": 10,
-     "qualified": false
-    },
-    {
      "name": "Basic Fighter Maneuver (BFM)",
      "type": "BFM",
      "score": 4.0,
@@ -5797,20 +5601,6 @@
      "name": "Notching",
      "type": "A-A",
      "score": 4.0,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "Tactical Turns / Formation",
-     "type": "BFM",
-     "score": 4.0,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "SEAD",
-     "type": "SEAD",
-     "score": 2.8,
      "max": 10,
      "qualified": false
     }
@@ -6407,15 +6197,7 @@
     "FORMATION": 1,
     "CAS": 1
    },
-   "skills": [
-    {
-     "name": "SEAD",
-     "type": "SEAD",
-     "score": 4.8,
-     "max": 10,
-     "qualified": false
-    }
-   ],
+   "skills": [],
    "qualifications": 0,
    "courses": [],
    "history": [
@@ -7464,13 +7246,6 @@
      "qualified": false
     },
     {
-     "name": "1 V 2 ACM",
-     "type": "A-A",
-     "score": 3.8,
-     "max": 10,
-     "qualified": false
-    },
-    {
      "name": "CCIP Tactical Pattern",
      "type": "CCIP",
      "score": 3.8,
@@ -7488,20 +7263,6 @@
      "name": "Notching",
      "type": "A-A",
      "score": 3.8,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "SEAD",
-     "type": "SEAD",
-     "score": 3.8,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "Tactical Turns / Formation",
-     "type": "BFM",
-     "score": 2.0,
      "max": 10,
      "qualified": false
     }
@@ -8066,23 +7827,9 @@
      "qualified": false
     },
     {
-     "name": "Tactical Turns / Formation",
-     "type": "BFM",
-     "score": 9.0,
-     "max": 10,
-     "qualified": false
-    },
-    {
      "name": "CCIP Tactical Pattern",
      "type": "CCIP",
      "score": 6.5,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "1 V 2 ACM",
-     "type": "A-A",
-     "score": 1.8,
      "max": 10,
      "qualified": false
     },
@@ -8348,13 +8095,6 @@
     "A-A": 1
    },
    "skills": [
-    {
-     "name": "1 V 2 ACM",
-     "type": "A-A",
-     "score": 7.2,
-     "max": 10,
-     "qualified": false
-    },
     {
      "name": "Missile Kinematics",
      "type": "A-A",
@@ -8684,23 +8424,9 @@
    },
    "skills": [
     {
-     "name": "SEAD",
-     "type": "SEAD",
-     "score": 5.8,
-     "max": 10,
-     "qualified": false
-    },
-    {
      "name": "CCIP Tactical Pattern",
      "type": "CCIP",
      "score": 5.2,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "1 V 2 ACM",
-     "type": "A-A",
-     "score": 5.0,
      "max": 10,
      "qualified": false
     },
@@ -8721,13 +8447,6 @@
     {
      "name": "Notching",
      "type": "A-A",
-     "score": 5.0,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "Tactical Turns / Formation",
-     "type": "BFM",
      "score": 5.0,
      "max": 10,
      "qualified": false
@@ -9321,13 +9040,6 @@
      "qualified": true
     },
     {
-     "name": "Tactical Turns / Formation",
-     "type": "BFM",
-     "score": 3.0,
-     "max": 10,
-     "qualified": false
-    },
-    {
      "name": "CCIP Tactical Pattern",
      "type": "CCIP",
      "score": 2.0,
@@ -9515,13 +9227,6 @@
      "name": "CCIP Tactical Pattern",
      "type": "CCIP",
      "score": 8.0,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "1 V 2 ACM",
-     "type": "A-A",
-     "score": 4.8,
      "max": 10,
      "qualified": false
     },
@@ -9831,13 +9536,6 @@
    },
    "skills": [
     {
-     "name": "1 V 2 ACM",
-     "type": "A-A",
-     "score": 6.0,
-     "max": 10,
-     "qualified": false
-    },
-    {
      "name": "Missile Kinematics",
      "type": "A-A",
      "score": 6.0,
@@ -9852,21 +9550,7 @@
      "qualified": false
     },
     {
-     "name": "SEAD",
-     "type": "SEAD",
-     "score": 5.2,
-     "max": 10,
-     "qualified": false
-    },
-    {
      "name": "Basic Fighter Maneuver (BFM)",
-     "type": "BFM",
-     "score": 3.2,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "Tactical Turns / Formation",
      "type": "BFM",
      "score": 3.2,
      "max": 10,
