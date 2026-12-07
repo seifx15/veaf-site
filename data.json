@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T02:48:36+00:00",
+ "generated": "2026-12-07T02:49:27+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -70,11 +70,11 @@
     "insignia": "⚔︎☆☆𖤍"
    },
    "rank_order": 1,
-   "active_days": 11,
-   "active_hours": 7.2,
-   "active_sorties": 16,
-   "active_ops": 10,
-   "last_active": "2026-12-04",
+   "active_days": 10,
+   "active_hours": 6.9,
+   "active_sorties": 15,
+   "active_ops": 9,
+   "last_active": "2026-11-30",
    "photo": "https://veaf-app.veaf-2ff4d6.workers.dev/photo/P_20260708193733_285?v=1794279024",
    "patches": [],
    "squadron": "EFWS \"THE MASTERS\"",
@@ -1050,30 +1050,29 @@
     }
    ],
    "logbook": {
-    "hours": 11.7,
+    "hours": 11.4,
     "by_aircraft": {
-     "F-16C Viper": 11.7
+     "F-16C Viper": 11.4
     },
     "by_map": {
-     "SinaiMap": 9.3,
+     "SinaiMap": 9.0,
      "?": 1.2,
      "Caucasus": 1.1
     },
-    "flights": 37,
-    "sorties": 21,
-    "landings": 3,
+    "flights": 36,
+    "sorties": 20,
+    "landings": 2,
     "landing_grades": {
-     "B": 2,
-     "A": 1
+     "B": 2
     },
-    "landing_avg": 83,
+    "landing_avg": 80,
     "traps": 0,
     "aar_fills": 1,
     "air_kills": 20,
     "ground_kills": 9,
-    "deaths": 17,
+    "deaths": 16,
     "ejections": 0,
-    "kd": 1.71,
+    "kd": 1.81,
     "weapons": {
      "AIM_120C": {
       "shots": 42,
@@ -1093,7 +1092,7 @@
      }
     },
     "first": "2026-10-17",
-    "last": "2026-12-04"
+    "last": "2026-11-30"
    }
   },
   {
@@ -1106,11 +1105,11 @@
     "insignia": "⚔︎𖤍"
    },
    "rank_order": 3,
-   "active_days": 3,
-   "active_hours": 1.8,
-   "active_sorties": 14,
-   "active_ops": 3,
-   "last_active": "2026-12-04",
+   "active_days": 2,
+   "active_hours": 1.5,
+   "active_sorties": 13,
+   "active_ops": 2,
+   "last_active": "2026-11-28",
    "photo": "",
    "patches": [],
    "squadron": "",
@@ -1260,22 +1259,20 @@
     }
    ],
    "logbook": {
-    "hours": 1.8,
+    "hours": 1.5,
     "by_aircraft": {
-     "F-16C Viper": 1.0,
-     "F/A-18C Hornet": 0.9
+     "F/A-18C Hornet": 0.9,
+     "F-16C Viper": 0.7
     },
     "by_map": {
      "Caucasus": 1.0,
-     "SinaiMap": 0.8
+     "SinaiMap": 0.5
     },
-    "flights": 27,
-    "sorties": 14,
-    "landings": 1,
-    "landing_grades": {
-     "F": 1
-    },
-    "landing_avg": 50,
+    "flights": 26,
+    "sorties": 13,
+    "landings": 0,
+    "landing_grades": {},
+    "landing_avg": null,
     "traps": 0,
     "aar_fills": 0,
     "air_kills": 14,
@@ -1294,7 +1291,7 @@
      }
     },
     "first": "2026-11-26",
-    "last": "2026-12-04"
+    "last": "2026-11-28"
    }
   },
   {
@@ -1947,11 +1944,11 @@
     "insignia": "𓅪☆𖤍"
    },
    "rank_order": 6,
-   "active_days": 5,
-   "active_hours": 3.2,
-   "active_sorties": 19,
-   "active_ops": 5,
-   "last_active": "2026-12-04",
+   "active_days": 4,
+   "active_hours": 2.9,
+   "active_sorties": 18,
+   "active_ops": 4,
+   "last_active": "2026-11-30",
    "photo": "",
    "patches": [],
    "squadron": "262 TFW",
@@ -2610,30 +2607,28 @@
     }
    ],
    "logbook": {
-    "hours": 5.8,
+    "hours": 5.5,
     "by_aircraft": {
-     "F-16C Viper": 5.5,
+     "F-16C Viper": 5.2,
      "F-15E Strike Eagle": 0.2
     },
     "by_map": {
-     "SinaiMap": 4.1,
+     "SinaiMap": 3.8,
      "?": 0.8,
      "Caucasus": 0.8
     },
-    "flights": 25,
-    "sorties": 23,
-    "landings": 1,
-    "landing_grades": {
-     "B": 1
-    },
-    "landing_avg": 80,
+    "flights": 24,
+    "sorties": 22,
+    "landings": 0,
+    "landing_grades": {},
+    "landing_avg": null,
     "traps": 0,
     "aar_fills": 0,
     "air_kills": 6,
     "ground_kills": 1,
-    "deaths": 15,
+    "deaths": 14,
     "ejections": 0,
-    "kd": 0.47,
+    "kd": 0.5,
     "weapons": {
      "AIM_120C": {
       "shots": 24,
@@ -2645,7 +2640,7 @@
      }
     },
     "first": "2026-11-04",
-    "last": "2026-12-04"
+    "last": "2026-11-30"
    }
   },
   {
@@ -4835,11 +4830,11 @@
     "insignia": "𓅪☆☆"
    },
    "rank_order": 9,
-   "active_days": 8,
-   "active_hours": 6.4,
-   "active_sorties": 20,
-   "active_ops": 9,
-   "last_active": "2026-12-04",
+   "active_days": 7,
+   "active_hours": 6.1,
+   "active_sorties": 19,
+   "active_ops": 8,
+   "last_active": "2026-11-30",
    "photo": "https://veaf-app.veaf-2ff4d6.workers.dev/photo/P_031fcc77ecae?v=1795571916",
    "patches": [],
    "squadron": "262 TFW",
@@ -5150,31 +5145,30 @@
     }
    ],
    "logbook": {
-    "hours": 7.5,
+    "hours": 7.2,
     "by_aircraft": {
-     "F-16C Viper": 7.5
+     "F-16C Viper": 7.2
     },
     "by_map": {
-     "SinaiMap": 5.8,
+     "SinaiMap": 5.5,
      "Caucasus": 1.7
     },
-    "flights": 23,
-    "sorties": 21,
-    "landings": 6,
+    "flights": 21,
+    "sorties": 20,
+    "landings": 5,
     "landing_grades": {
      "A": 3,
      "B": 1,
-     "F": 1,
-     "C": 1
+     "F": 1
     },
-    "landing_avg": 82,
+    "landing_avg": 84,
     "traps": 0,
     "aar_fills": 6,
     "air_kills": 3,
     "ground_kills": 11,
-    "deaths": 7,
+    "deaths": 6,
     "ejections": 0,
-    "kd": 2.0,
+    "kd": 2.33,
     "weapons": {
      "AIM_120C": {
       "shots": 23,
@@ -5190,7 +5184,7 @@
      }
     },
     "first": "2026-11-05",
-    "last": "2026-12-04"
+    "last": "2026-11-30"
    }
   },
   {
@@ -5692,11 +5686,11 @@
     "insignia": "𓅪☆☆"
    },
    "rank_order": 9,
-   "active_days": 14,
-   "active_hours": 11.2,
-   "active_sorties": 35,
-   "active_ops": 14,
-   "last_active": "2026-12-05",
+   "active_days": 12,
+   "active_hours": 10.8,
+   "active_sorties": 33,
+   "active_ops": 12,
+   "last_active": "2026-12-01",
    "photo": "",
    "patches": [],
    "squadron": "292 TFW \"EGYPT SNIPER\"",
@@ -6159,31 +6153,30 @@
     }
    ],
    "logbook": {
-    "hours": 13.2,
+    "hours": 12.8,
     "by_aircraft": {
-     "F-16C Viper": 13.2
+     "F-16C Viper": 12.8
     },
     "by_map": {
-     "SinaiMap": 11.0,
+     "SinaiMap": 10.7,
      "Caucasus": 2.2
     },
-    "flights": 69,
-    "sorties": 39,
-    "landings": 4,
+    "flights": 66,
+    "sorties": 37,
+    "landings": 3,
     "landing_grades": {
      "A": 1,
      "C": 1,
-     "D": 1,
-     "B": 1
+     "D": 1
     },
-    "landing_avg": 76,
+    "landing_avg": 75,
     "traps": 0,
     "aar_fills": 3,
     "air_kills": 17,
     "ground_kills": 1,
-    "deaths": 48,
+    "deaths": 46,
     "ejections": 0,
-    "kd": 0.38,
+    "kd": 0.39,
     "weapons": {
      "AIM_120C": {
       "shots": 65,
@@ -6203,7 +6196,7 @@
      }
     },
     "first": "2026-10-18",
-    "last": "2026-12-05"
+    "last": "2026-12-01"
    }
   },
   {
