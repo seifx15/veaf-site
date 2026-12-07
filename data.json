@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T02:52:28+00:00",
+ "generated": "2026-12-07T02:53:28+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -219,7 +219,9 @@
      "title": "Basic Surface Attack",
      "code": "BSA-1",
      "status": "complete",
-     "instructors": []
+     "instructors": [
+      "Megatron"
+     ]
     },
     {
      "title": "Surface Attack Tactics",
@@ -231,7 +233,9 @@
      "title": "Basic Fighter Maneuver",
      "code": "BFM-1",
      "status": "complete",
-     "instructors": []
+     "instructors": [
+      "Sword"
+     ]
     }
    ],
    "history": [
@@ -1195,7 +1199,9 @@
      "title": "Basic Fighter Maneuver",
      "code": "BFM-1",
      "status": "ready",
-     "instructors": []
+     "instructors": [
+      "Sword"
+     ]
     },
     {
      "title": "Beyond Visual Range",
@@ -3355,7 +3361,9 @@
      "title": "Basic Fighter Maneuver",
      "code": "BFM-1",
      "status": "ready",
-     "instructors": []
+     "instructors": [
+      "Sword"
+     ]
     }
    ],
    "history": [
@@ -3808,7 +3816,9 @@
      "title": "Basic Fighter Maneuver",
      "code": "BFM-1",
      "status": "ready",
-     "instructors": []
+     "instructors": [
+      "Sword"
+     ]
     },
     {
      "title": "Beyond Visual Range",
@@ -4956,7 +4966,9 @@
      "title": "Basic Fighter Maneuver",
      "code": "BFM-1",
      "status": "ready",
-     "instructors": []
+     "instructors": [
+      "Sword"
+     ]
     },
     {
      "title": "Surface Attack Tactics",
@@ -5332,7 +5344,9 @@
      "title": "Basic Fighter Maneuver",
      "code": "BFM-1",
      "status": "ready",
-     "instructors": []
+     "instructors": [
+      "Sword"
+     ]
     }
    ],
    "history": [
@@ -8099,7 +8113,9 @@
      "title": "Basic Fighter Maneuver",
      "code": "BFM-1",
      "status": "ready",
-     "instructors": []
+     "instructors": [
+      "Sword"
+     ]
     }
    ],
    "history": [
@@ -8723,7 +8739,9 @@
      "title": "Basic Fighter Maneuver",
      "code": "BFM-1",
      "status": "ready",
-     "instructors": []
+     "instructors": [
+      "Sword"
+     ]
     },
     {
      "title": "Beyond Visual Range",
