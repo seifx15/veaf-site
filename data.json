@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T03:54:12+00:00",
+ "generated": "2026-12-09T21:14:30+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -70,10 +70,10 @@
     "insignia": "⚔︎☆☆𖤍"
    },
    "rank_order": 1,
-   "active_days": 10,
-   "active_hours": 6.9,
-   "active_sorties": 15,
-   "active_ops": 9,
+   "active_days": 9,
+   "active_hours": 6.1,
+   "active_sorties": 14,
+   "active_ops": 8,
    "last_active": "2026-11-30",
    "photo": "https://veaf-app.veaf-2ff4d6.workers.dev/photo/P_20260708193733_285?v=1794279024",
    "patches": [],
@@ -4694,10 +4694,10 @@
     "insignia": "𓅪☆☆"
    },
    "rank_order": 9,
-   "active_days": 7,
-   "active_hours": 6.1,
-   "active_sorties": 19,
-   "active_ops": 8,
+   "active_days": 6,
+   "active_hours": 5.2,
+   "active_sorties": 18,
+   "active_ops": 7,
    "last_active": "2026-11-30",
    "photo": "https://veaf-app.veaf-2ff4d6.workers.dev/photo/P_031fcc77ecae?v=1795571916",
    "patches": [],
@@ -5523,10 +5523,10 @@
     "insignia": "𓅪☆☆"
    },
    "rank_order": 9,
-   "active_days": 12,
-   "active_hours": 10.8,
-   "active_sorties": 33,
-   "active_ops": 12,
+   "active_days": 11,
+   "active_hours": 10.1,
+   "active_sorties": 32,
+   "active_ops": 11,
    "last_active": "2026-12-01",
    "photo": "",
    "patches": [],
@@ -6160,10 +6160,10 @@
     "insignia": "𓅪☆"
    },
    "rank_order": 10,
-   "active_days": 1,
-   "active_hours": 0.5,
-   "active_sorties": 1,
-   "active_ops": 1,
+   "active_days": 0,
+   "active_hours": 0.0,
+   "active_sorties": 0,
+   "active_ops": 0,
    "last_active": "2026-11-08",
    "photo": "",
    "patches": [],
@@ -8378,10 +8378,10 @@
     "insignia": ""
    },
    "rank_order": 11,
-   "active_days": 13,
-   "active_hours": 12.6,
-   "active_sorties": 21,
-   "active_ops": 11,
+   "active_days": 11,
+   "active_hours": 10.3,
+   "active_sorties": 15,
+   "active_ops": 9,
    "last_active": "2026-11-30",
    "photo": "",
    "patches": [],
@@ -9183,10 +9183,10 @@
     "insignia": ""
    },
    "rank_order": 11,
-   "active_days": 2,
-   "active_hours": 1.6,
-   "active_sorties": 13,
-   "active_ops": 2,
+   "active_days": 1,
+   "active_hours": 0.8,
+   "active_sorties": 12,
+   "active_ops": 1,
    "last_active": "2026-11-26",
    "photo": "",
    "patches": [],
@@ -20217,142 +20217,7 @@
    "report": ""
   }
  ],
- "upcoming": [
-  {
-   "id": "op-18d54cda8dcf",
-   "op_id": "OP_18d54cda8dcf",
-   "open": true,
-   "kneeboard": [],
-   "date": "2026-12-07",
-   "name": "Red Flag 2026",
-   "types": [
-    "CCIP",
-    "A-A",
-    "SEAD",
-    "STRIKE",
-    "BVR",
-    "ACM",
-    "CAS",
-    "FORMATION"
-   ],
-   "patches": [],
-   "brief": "",
-   "card": {
-    "mission_date": "2026-12-07",
-    "mission_time": "18:30",
-    "dep_rwy": "29L",
-    "arr_rwy": "29L",
-    "altn": "HEBA",
-    "laser": "1688",
-    "bingo": "2000",
-    "datalink": "010-024",
-    "loadout": "AIM-120C (1, 9) · GBU-10 (4, 6) · HTS pod (5L) · 300 gal tank (5) · Sniper (AAQ-33) (5R)",
-    "freqs": [
-     {
-      "label": "Jyanklis",
-      "mhz": "251.00"
-     },
-     {
-      "label": "Tactical (AWACS)",
-      "mhz": "253.00"
-     },
-     {
-      "label": "Tanker",
-      "mhz": "256.00"
-     }
-    ],
-    "headings": [
-     {
-      "label": "PUSH",
-      "deg": ""
-     },
-     {
-      "label": "EGRESS",
-      "deg": ""
-     }
-    ]
-   },
-   "teams": [
-    {
-     "name": "Viper",
-     "task": "TRAINING",
-     "size": 4,
-     "pilots": [
-      "Blacksky",
-      "Sword",
-      "mannan2349",
-      "Ibraheem"
-     ]
-    },
-    {
-     "name": "Cobra",
-     "task": "TRAINING",
-     "size": 4,
-     "pilots": [
-      "Megatron",
-      "[EAF] Taha",
-      "Omar"
-     ]
-    }
-   ],
-   "signed": [
-    "Blacksky",
-    "Sword",
-    "mannan2349",
-    "Megatron",
-    "Ibraheem",
-    "[EAF] Taha",
-    "Omar"
-   ],
-   "reserves": []
-  },
-  {
-   "id": "op-0b76f14fb698",
-   "op_id": "OP_0b76f14fb698",
-   "open": true,
-   "kneeboard": [],
-   "date": "2026-12-08",
-   "name": "EAF vs Mumblerines",
-   "types": [
-    "COMPETITIVE"
-   ],
-   "patches": [],
-   "brief": "",
-   "card": {
-    "mission_date": "2026-12-08",
-    "mission_time": "19:30"
-   },
-   "teams": [
-    {
-     "name": "Viper",
-     "task": "TRAINING",
-     "size": 4,
-     "pilots": [
-      "Sword",
-      "Megatron",
-      "Omar",
-      "Pushmaster"
-     ]
-    },
-    {
-     "name": "Cobra",
-     "task": "TRAINING",
-     "size": 4,
-     "pilots": [
-      "[EAF] Taha"
-     ]
-    }
-   ],
-   "signed": [
-    "Sword",
-    "Megatron",
-    "Omar",
-    "Pushmaster",
-    "[EAF] Taha"
-   ],
-   "reserves": []
-  }
- ],
+ "upcoming": [],
  "scrims": [
   {
    "date": "2026-10-15",
