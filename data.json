@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T22:16:19+00:00",
+ "generated": "2026-12-09T22:17:20+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -1899,7 +1899,7 @@
    },
    "rank_order": 6,
    "active_days": 5,
-   "active_hours": 3.3,
+   "active_hours": 3.5,
    "active_sorties": 21,
    "active_ops": 5,
    "last_active": "2026-12-09",
@@ -2542,13 +2542,13 @@
     }
    ],
    "logbook": {
-    "hours": 5.9,
+    "hours": 6.1,
     "by_aircraft": {
-     "F-16C Viper": 5.6,
+     "F-16C Viper": 5.8,
      "F-15E Strike Eagle": 0.2
     },
     "by_map": {
-     "SinaiMap": 4.2,
+     "SinaiMap": 4.4,
      "?": 0.8,
      "Caucasus": 0.8
     },
@@ -2560,7 +2560,7 @@
     },
     "landing_avg": 80,
     "traps": 0,
-    "aar_fills": 1,
+    "aar_fills": 2,
     "air_kills": 6,
     "ground_kills": 1,
     "deaths": 15,
