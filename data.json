@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T21:09:56+00:00",
+ "generated": "2026-12-10T21:10:57+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -7,11 +7,11 @@
  },
  "totals": {
   "pilots": 92,
-  "missions": 92,
-  "sorties": 287,
+  "missions": 93,
+  "sorties": 292,
   "qualifications": 37,
-  "hours": 225.8,
-  "air_kills": 177,
+  "hours": 229.1,
+  "air_kills": 185,
   "ground_kills": 61
  },
  "pilots": [
@@ -109,33 +109,33 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 47,
-   "score": 3298.0,
-   "average": 70.3,
+   "missions": 48,
+   "score": 3336.0,
+   "average": 69.6,
    "best": 100.0,
    "air_kills": 37,
    "ground_kills": 19,
    "friendly_kills": 0,
-   "deaths": 12,
-   "hours": 39.4,
-   "last_flown": "2026-11-30",
+   "deaths": 13,
+   "hours": 39.6,
+   "last_flown": "2026-12-09",
    "grades": {
+    "D": 3,
     "B": 12,
     "A": 14,
     "C": 16,
-    "D": 2,
     "F": 3
    },
    "mission_types": {
-    "SEAD": 16,
+    "SEAD": 17,
+    "A-A": 12,
     "CCIP": 12,
-    "A-A": 11,
+    "FORMATION": 7,
+    "BVR": 6,
     "CAS": 6,
-    "FORMATION": 6,
-    "BVR": 5,
     "STRAFE": 5,
     "TRAINING": 5,
-    "BFM": 2,
+    "BFM": 3,
     "AAR": 2,
     "BSA": 2,
     "STRIKE": 1
@@ -165,23 +165,30 @@
     {
      "name": "Basic Fighter Maneuver (BFM)",
      "type": "BFM",
-     "score": 7.8,
+     "score": 3.8,
      "max": 10,
      "qualified": true
     },
     {
      "name": "Missile Kinematics",
      "type": "A-A",
-     "score": 6.5,
+     "score": 3.8,
      "max": 10,
      "qualified": true
     },
     {
      "name": "Notching",
      "type": "A-A",
-     "score": 6.5,
+     "score": 3.8,
      "max": 10,
      "qualified": true
+    },
+    {
+     "name": "Formation",
+     "type": "FORMATION",
+     "score": 3.8,
+     "max": 10,
+     "qualified": false
     }
    ],
    "qualifications": 6,
@@ -218,6 +225,27 @@
     }
    ],
    "history": [
+    {
+     "op": "op-255d5dd220d5",
+     "date": "2026-12-09",
+     "name": "BFM practice 3v5 · 23:05Z",
+     "types": [
+      "BFM",
+      "A-A",
+      "FORMATION",
+      "SEAD",
+      "BVR"
+     ],
+     "training": true,
+     "score": 38.0,
+     "grade": "D",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 1,
+     "minutes": 12,
+     "highlight": "No deck busts across any BFM engagement — basic hard-deck discipline maintained"
+    },
     {
      "op": "op-20dcbbbeea3e",
      "date": "2026-11-30",
@@ -1925,31 +1953,31 @@
     "F/A-18C Hornet"
    ],
    "bio": "",
-   "missions": 31,
-   "score": 2155.6,
-   "average": 69.3,
+   "missions": 32,
+   "score": 2217.6,
+   "average": 69.1,
    "best": 108.0,
-   "air_kills": 8,
+   "air_kills": 14,
    "ground_kills": 2,
    "friendly_kills": 0,
-   "deaths": 15,
-   "hours": 25.3,
-   "last_flown": "2026-11-30",
+   "deaths": 17,
+   "hours": 26.3,
+   "last_flown": "2026-12-09",
    "grades": {
-    "C": 10,
+    "C": 11,
     "A": 7,
     "F": 2,
     "D": 7,
     "B": 5
    },
    "mission_types": {
-    "A-A": 9,
+    "A-A": 10,
     "TRAINING": 9,
     "CCIP": 8,
-    "SEAD": 6,
-    "FORMATION": 3,
-    "BVR": 3,
-    "BFM": 3,
+    "SEAD": 7,
+    "BFM": 4,
+    "FORMATION": 4,
+    "BVR": 4,
     "CAS": 2,
     "STRAFE": 2,
     "STRIKE": 1
@@ -1979,21 +2007,28 @@
     {
      "name": "Missile Kinematics",
      "type": "A-A",
-     "score": 5.5,
+     "score": 6.2,
      "max": 10,
      "qualified": true
     },
     {
      "name": "Basic Fighter Maneuver (BFM)",
      "type": "BFM",
-     "score": 6.5,
+     "score": 6.2,
+     "max": 10,
+     "qualified": false
+    },
+    {
+     "name": "Formation",
+     "type": "FORMATION",
+     "score": 6.2,
      "max": 10,
      "qualified": false
     },
     {
      "name": "Notching",
      "type": "A-A",
-     "score": 5.5,
+     "score": 6.2,
      "max": 10,
      "qualified": false
     }
@@ -2016,6 +2051,27 @@
     }
    ],
    "history": [
+    {
+     "op": "op-255d5dd220d5",
+     "date": "2026-12-09",
+     "name": "BFM practice 3v5 · 23:05Z",
+     "types": [
+      "BFM",
+      "A-A",
+      "FORMATION",
+      "SEAD",
+      "BVR"
+     ],
+     "training": true,
+     "score": 62.0,
+     "grade": "C",
+     "air_kills": 6,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 2,
+     "minutes": 56,
+     "highlight": "Tracker-confirmed 5 BFM wins across the session including back-to-back kills on Neo in rounds 5 and 6; AIM-9 employment at 0.8–2.4 nm was disciplined and produced a 50–100% Pk on the rounds that splashed"
+    },
     {
      "op": "op-20dcbbbeea3e",
      "date": "2026-11-30",
@@ -5985,7 +6041,7 @@
      "SinaiMap": 11.1,
      "Caucasus": 2.2
     },
-    "flights": 75,
+    "flights": 76,
     "sorties": 37,
     "landings": 3,
     "landing_grades": {
@@ -5998,7 +6054,7 @@
     "aar_fills": 3,
     "air_kills": 23,
     "ground_kills": 1,
-    "deaths": 54,
+    "deaths": 55,
     "ejections": 0,
     "kd": 0.44,
     "weapons": {
@@ -7215,27 +7271,29 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 7,
-   "score": 362.0,
-   "average": 51.7,
+   "missions": 8,
+   "score": 410.0,
+   "average": 51.2,
    "best": 112.0,
-   "air_kills": 0,
+   "air_kills": 2,
    "ground_kills": 0,
    "friendly_kills": 0,
-   "deaths": 0,
-   "hours": 5.5,
-   "last_flown": "2026-11-13",
+   "deaths": 5,
+   "hours": 6.7,
+   "last_flown": "2026-12-09",
    "grades": {
-    "D": 5,
+    "D": 6,
     "A": 1,
     "C": 1
    },
    "mission_types": {
-    "SEAD": 5,
+    "SEAD": 6,
+    "A-A": 3,
     "CCIP": 3,
-    "A-A": 2,
+    "FORMATION": 2,
+    "BFM": 1,
+    "BVR": 1,
     "CAS": 1,
-    "FORMATION": 1,
     "TRAINING": 1
    },
    "skills": [
@@ -7254,22 +7312,36 @@
      "qualified": false
     },
     {
-     "name": "CCIP Tactical Pattern",
-     "type": "CCIP",
-     "score": 3.8,
+     "name": "Basic Fighter Maneuver (BFM)",
+     "type": "BFM",
+     "score": 4.8,
+     "max": 10,
+     "qualified": false
+    },
+    {
+     "name": "Formation",
+     "type": "FORMATION",
+     "score": 4.8,
      "max": 10,
      "qualified": false
     },
     {
      "name": "Missile Kinematics",
      "type": "A-A",
-     "score": 3.8,
+     "score": 4.8,
      "max": 10,
      "qualified": false
     },
     {
      "name": "Notching",
      "type": "A-A",
+     "score": 4.8,
+     "max": 10,
+     "qualified": false
+    },
+    {
+     "name": "CCIP Tactical Pattern",
+     "type": "CCIP",
      "score": 3.8,
      "max": 10,
      "qualified": false
@@ -7278,6 +7350,27 @@
    "qualifications": 1,
    "courses": [],
    "history": [
+    {
+     "op": "op-255d5dd220d5",
+     "date": "2026-12-09",
+     "name": "BFM practice 3v5 · 23:05Z",
+     "types": [
+      "BFM",
+      "A-A",
+      "FORMATION",
+      "SEAD",
+      "BVR"
+     ],
+     "training": true,
+     "score": 48.0,
+     "grade": "D",
+     "air_kills": 2,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 5,
+     "minutes": 71,
+     "highlight": "SEAD final sortie (slot 20): 4× AGM-88C fired from 29.6–31.3 nm standoff at FL258 — well outside the S-300 WEZ; 1 of 4 HARMs impacted at 0 m miss distance (direct hit on S-300PS 5P85C launcher) and 2 SAMs defeated (avgDefeatCPA 13,898 m); standoff discipline and self-preservation on this run were correct"
+    },
     {
      "op": "op-5f55d4eb893f",
      "date": "2026-11-13",
@@ -8415,31 +8508,32 @@
     "Su-33"
    ],
    "bio": "",
-   "missions": 15,
-   "score": 838.0,
-   "average": 55.9,
+   "missions": 16,
+   "score": 882.0,
+   "average": 55.1,
    "best": 90.0,
    "air_kills": 0,
    "ground_kills": 7,
    "friendly_kills": 0,
-   "deaths": 4,
-   "hours": 13.5,
-   "last_flown": "2026-11-30",
+   "deaths": 5,
+   "hours": 13.8,
+   "last_flown": "2026-12-09",
    "grades": {
+    "D": 2,
     "C": 9,
     "B": 1,
     "F": 3,
-    "D": 1,
     "A": 1
    },
    "mission_types": {
-    "SEAD": 9,
-    "A-A": 6,
+    "SEAD": 10,
+    "A-A": 7,
+    "FORMATION": 6,
     "CAS": 5,
-    "FORMATION": 5,
     "CCIP": 5,
+    "BFM": 3,
     "STRAFE": 3,
-    "BFM": 2,
+    "BVR": 1,
     "AAR": 1
    },
    "skills": [
@@ -8453,21 +8547,28 @@
     {
      "name": "Basic Fighter Maneuver (BFM)",
      "type": "BFM",
-     "score": 5.0,
+     "score": 4.4,
+     "max": 10,
+     "qualified": false
+    },
+    {
+     "name": "Formation",
+     "type": "FORMATION",
+     "score": 4.4,
      "max": 10,
      "qualified": false
     },
     {
      "name": "Missile Kinematics",
      "type": "A-A",
-     "score": 5.0,
+     "score": 4.4,
      "max": 10,
      "qualified": false
     },
     {
      "name": "Notching",
      "type": "A-A",
-     "score": 5.0,
+     "score": 4.4,
      "max": 10,
      "qualified": false
     }
@@ -8492,6 +8593,27 @@
     }
    ],
    "history": [
+    {
+     "op": "op-255d5dd220d5",
+     "date": "2026-12-09",
+     "name": "BFM practice 3v5 · 23:05Z",
+     "types": [
+      "BFM",
+      "A-A",
+      "FORMATION",
+      "SEAD",
+      "BVR"
+     ],
+     "training": true,
+     "score": 44.0,
+     "grade": "D",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 1,
+     "minutes": 17,
+     "highlight": "In slot 7 (round 3), XTC successfully defeated one inbound AIM-9 (CPA 1,093 m) with a timely notch/break — the only confirmed missile defeat credited to XTC this sortie"
+    },
     {
      "op": "op-20dcbbbeea3e",
      "date": "2026-11-30",
@@ -9532,47 +9654,55 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 7,
-   "score": 376.0,
-   "average": 53.7,
+   "missions": 8,
+   "score": 418.0,
+   "average": 52.2,
    "best": 70.0,
    "air_kills": 16,
    "ground_kills": 3,
    "friendly_kills": 0,
-   "deaths": 8,
-   "hours": 4.4,
-   "last_flown": "2026-12-01",
+   "deaths": 11,
+   "hours": 5.0,
+   "last_flown": "2026-12-09",
    "grades": {
-    "C": 5,
-    "D": 2
+    "D": 3,
+    "C": 5
    },
    "mission_types": {
-    "A-A": 4,
-    "SEAD": 3,
-    "BFM": 1,
+    "A-A": 5,
+    "SEAD": 4,
+    "BFM": 2,
+    "FORMATION": 2,
+    "BVR": 1,
     "AAR": 1,
-    "FORMATION": 1,
     "CAS": 1
    },
    "skills": [
     {
+     "name": "Basic Fighter Maneuver (BFM)",
+     "type": "BFM",
+     "score": 4.2,
+     "max": 10,
+     "qualified": false
+    },
+    {
+     "name": "Formation",
+     "type": "FORMATION",
+     "score": 4.2,
+     "max": 10,
+     "qualified": false
+    },
+    {
      "name": "Missile Kinematics",
      "type": "A-A",
-     "score": 6.0,
+     "score": 4.2,
      "max": 10,
      "qualified": false
     },
     {
      "name": "Notching",
      "type": "A-A",
-     "score": 6.0,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "Basic Fighter Maneuver (BFM)",
-     "type": "BFM",
-     "score": 3.2,
+     "score": 4.2,
      "max": 10,
      "qualified": false
     }
@@ -9580,6 +9710,27 @@
    "qualifications": 0,
    "courses": [],
    "history": [
+    {
+     "op": "op-255d5dd220d5",
+     "date": "2026-12-09",
+     "name": "BFM practice 3v5 · 23:05Z",
+     "types": [
+      "BFM",
+      "A-A",
+      "FORMATION",
+      "SEAD",
+      "BVR"
+     ],
+     "training": true,
+     "score": 42.0,
+     "grade": "D",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 3,
+     "minutes": 40,
+     "highlight": "In round 8 (A-A arena) gmbekhit successfully defeated 2 inbound AIM-9s fired by Neo at 13.5 and 17.3 nm (avgDefeatCPA 24,079 m) with sustained notch/defending geometry — correct defensive awareness at BVR ranges"
+    },
     {
      "op": "op-67f83aef4ad4",
      "date": "2026-12-01",
@@ -11058,6 +11209,144 @@
   }
  ],
  "operations": [
+  {
+   "id": "op-255d5dd220d5",
+   "date": "2026-12-09",
+   "name": "BFM practice 3v5 · 23:05Z",
+   "kind": "automatic",
+   "types": [
+    "BFM",
+    "A-A",
+    "FORMATION",
+    "SEAD",
+    "BVR"
+   ],
+   "personal": true,
+   "training": true,
+   "brief": "",
+   "narrative": "This was a high-tempo multi-phase EAF training sortie combining BFM, A-A, formation, and SEAD. The first phase saw 9g | Sword and PushMaster as a pair against XTC (red); Round 1 ended by withdrawal with no kills, but Round 2 ended almost immediately when PushMaster was killed before he could build speed post-join. Round 3 introduced Neo on red alongside XTC; the red side won decisively with Neo landing a clean AIM-9 on PushMaster at 1.5 nm (CPA 100 m), demonstrating that Neo's short-range missile employment is sound when energy is available. Round 4 reversed — PushMaster survived a 2v1 and splashed both Neo and XTC with the gun and AIM-9, the strongest individual performance of the BFM block. Rounds 5 and 6 saw Neo 1v2 against PushMaster and gmbekhit; PushMaster's offensive proficiency was evident with two clean missile kills, though Neo showed defensive awareness by partially defeating incoming shots. Round 7 was the black mark of the sortie: PushMaster fired an AIM-9 at gmbekhit (his wingman) in a close-range 2v1, hitting and triggering a -10 threat penalty — target identification before firing is a cardinal rule and was not applied. Round 8 was an inconclusive merge at high speed; Round 9 transitioned to an A-A arena where Neo fired AIM-9s at 13.5 and 17.3 nm at gmbekhit — both missed with CPAs of 16 and 32 km, illustrating a fundamental misunderstanding of the AIM-9's kinematic range. The SEAD phase showed a wide spectrum of proficiency: Neo's final SEAD sortie (slot 20) was textbook — 4 HARMs from 29–31 nm at FL258, 1 direct hit (0 m CPA on the S-300PS 5P85C launcher), 2 SAMs defeated en route; gmbekhit's two SEAD attempts were dangerous — both times he entered the S-300 WEZ without sufficient standoff, pressed to 10–14 nm, and was killed. Formation discipline across all pilots was poor: best pctInside was 12% (gmbekhit slot 2) and formation scores were universally F-grade, driven by avgSep values of 1,749–4,432 ft against a 500 ft boundary. PushMaster's 13 sustained over-G events including a 10.0 G peak and gmbekhit's 12.0 G exceedance are the most urgent safety findings requiring ground action before next flight.",
+   "lessons": [
+    "TARGET IDENTIFICATION IN A MULTI-SHIP MERGE: PushMaster fired on gmbekhit (confirmed friendly hit) in a 2v1; whenever you are the shooter in a multi-bogey environment, brief a shoot-no-shoot criteria, confirm aspect and position of all wingmen before triggering — 'check six friendly' is not optional",
+    "HARM STANDOFF AND WEZ DISCIPLINE: gmbekhit pressed to 10–14 nm against an S-300PS and was killed twice; the S-300PS lethal radius is 40+ nm at altitude — if you have no ARM aboard or your ARM has already missed, you have no business inside 20 nm of an active S-300; Neo's FL258 / 30 nm standoff is the template to replicate",
+    "AIM-9 IS A WITHIN-VISUAL-RANGE WEAPON: Neo fired AIM-9s at 13.5 and 17.3 nm in the A-A arena with CPAs of 16 and 32 km respectively; the AIM-9X maximum kinematic range against a co-speed target at altitude is well under 10 nm and falls steeply off with aspect — wasting expenditure on hopeless shots degrades the flight's overall capability and trains bad habits"
+   ],
+   "card": {},
+   "teams": [],
+   "results": [
+    {
+     "callsign": "Pushmaster",
+     "member": true,
+     "squadron": "262 TFW",
+     "score": 62.0,
+     "grade": "C",
+     "air_kills": 6,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 2,
+     "minutes": 56,
+     "highlights": [
+      "Tracker-confirmed 5 BFM wins across the session including back-to-back kills on Neo in rounds 5 and 6; AIM-9 employment at 0.8–2.4 nm was disciplined and produced a 50–100% Pk on the rounds that splashed",
+      "Single A-grade landing (score 90) demonstrates adequate recovery proficiency when focused"
+     ],
+     "improvements": [
+      "1 deck bust (round 4, descended to 2,159 ft below the 5,000 ft hard-deck while chasing XTC) and 13 sustained over-G events including a peak of 10.0 G — structurally unacceptable across a single sortie; manage the pull and respect the deck",
+      "Round 7: AIM-9 at 1.7 nm splashed wingman gmbekhit (friendly hit confirmed by tracker, -10 threat penalty applied); in a 2v1 fight the shooter MUST positively identify target aspect and confirm separation before firing — this was a lethality failure, not a lag anomaly"
+     ],
+     "note": "Genuine BFM teeth — 5 kills and disciplined short-range missile work — but 13 over-G events, a friendly hit, and a deck bust make this a character-C sortie that could easily have been grounded."
+    },
+    {
+     "callsign": "Neo",
+     "member": true,
+     "squadron": "",
+     "score": 48.0,
+     "grade": "D",
+     "air_kills": 2,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 5,
+     "minutes": 71,
+     "highlights": [
+      "SEAD final sortie (slot 20): 4× AGM-88C fired from 29.6–31.3 nm standoff at FL258 — well outside the S-300 WEZ; 1 of 4 HARMs impacted at 0 m miss distance (direct hit on S-300PS 5P85C launcher) and 2 SAMs defeated (avgDefeatCPA 13,898 m); standoff discipline and self-preservation on this run were correct",
+      "Tracker confirms 2 BFM kills (rounds 3 and 7) and 1 AA kill; in round 3 Neo put the first missile on PushMaster at 1.5 nm, cpa 100 m — excellent Sidewinder employment"
+     ],
+     "improvements": [
+      "3 deck busts recorded across the BFM slots (rounds 5, 6 and one transit slot); Neo repeatedly dragged the fight below the hard-deck while trying to convert — energy management post-merge is the core deficiency, manifesting as a peak 11.2 G in round 8 and 4 sustained over-G events in that single engagement",
+      "BVR shots in round 9 (A-A arena): 2× AIM-9 fired at 13.5 nm and 17.3 nm at gmbekhit — both missed with CPA 16 and 32 km respectively; AIM-9 is a WVR weapon, these shots wasted expenditure and demonstrated no understanding of missile parameters; shoot within envelope or don't shoot"
+     ],
+     "note": "One standout SEAD run with a direct HARM hit at 30 nm standoff, but three BFM deck busts and a 11.2 G exceedance show energy management remains the dominant training deficit."
+    },
+    {
+     "callsign": "[EAF] Taha",
+     "member": true,
+     "squadron": "",
+     "score": 44.0,
+     "grade": "D",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 1,
+     "minutes": 17,
+     "highlights": [
+      "In slot 7 (round 3), XTC successfully defeated one inbound AIM-9 (CPA 1,093 m) with a timely notch/break — the only confirmed missile defeat credited to XTC this sortie",
+      "BVR slot (B-1-1): operating from FL350 showed positional awareness for altitude exploitation; spent 22 s cranking post-launch which is correct geometry even though both AIM-9 shots missed"
+     ],
+     "improvements": [
+      "2 confirmed deck busts — slot 6 (round 4) descended to 4,882 ft and slot 7 (round 3) to 5,734 ft; combined with 2 sustained over-G events this is a safety pattern; XTC is dragging fights low and applying structure-threatening G without getting kills",
+      "4 AIM-9 shots (2 BVR at FL320 at unknown range, 1 at 0.7 nm that missed, 1 at CPA 6 that missed) — zero tracker-confirmed kills; BVR shots from FL320 against targets at ~8,000 ft with an AIM-9 is wasted expenditure; sort out when the AIM-9 is a valid weapon before triggering"
+     ],
+     "note": "Adequate aggressor setup but two deck busts and zero kills from four AIM-9 shots undermine the evaluator role — sort the weapon parameters before triggering."
+    },
+    {
+     "callsign": "Gmbekhit",
+     "member": true,
+     "squadron": "",
+     "score": 42.0,
+     "grade": "D",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 3,
+     "minutes": 40,
+     "highlights": [
+      "In round 8 (A-A arena) gmbekhit successfully defeated 2 inbound AIM-9s fired by Neo at 13.5 and 17.3 nm (avgDefeatCPA 24,079 m) with sustained notch/defending geometry — correct defensive awareness at BVR ranges",
+      "SEAD sortie (George slot 3): achieved 75% SAM defeat rate against 4 inbound S-300PS missiles (3 of 4 defeated, CPAs 244–26,316 m) showing improving defensive airmanship under fire"
+     ],
+     "improvements": [
+      "Killed inside the SAM WEZ twice (George slots 2 and 3) — pressed to minimum range 10.1 and 14 nm against an S-300PS without any ARM aboard on the fatal slot (George slot 3 had 0 HARM impacts logged); if you have no suppression available do not enter the WEZ; 151 s and 253 s of WEZ exposure led directly to both deaths",
+      "6 sustained over-G events in the final BFM/AA block including a peak of 12.0 G at FL280 during the A-A defensive phase — this is the highest single-frame G recorded on the entire sortie across all pilots; taxi overspeed 23 s at 39 kt (George slot 2) and 10 s at 37 kt (slot 3); both are named safety items"
+     ],
+     "note": "12.0 G structural exceedance and two WEZ deaths are the immediate grounding concerns; the improving SAM defeat work in George slot 3 shows promise, but standoff discipline must be internalised before the next SEAD ride."
+    },
+    {
+     "callsign": "Sword",
+     "member": true,
+     "squadron": "EFWS \"THE MASTERS\"",
+     "score": 38.0,
+     "grade": "D",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 1,
+     "minutes": 12,
+     "highlights": [
+      "No deck busts across any BFM engagement — basic hard-deck discipline maintained",
+      "Showed appropriate A-A stance management in slot 2 (crank 66 s, notch 17 s, 15 stance changes in 173 s airborne) indicating awareness of defensive geometry even if no shots were taken"
+     ],
+     "improvements": [
+      "Killed by PushMaster's AIM-9 at 1.1 nm in round 4 without having fired a single shot — Sword was defensive the entire BFM portion (43% defensive, 0% offensive in the one scored engagement vs XTC); need to transition from defensive to offensive after surviving the initial merge rather than separating or dying",
+      "2 sustained over-G events (peaks 8.8 G in transit and 8.75 G in BFM) with zero kills; G is being spent for no tactical return — reduce unloaded maneuvering G and direct the energy into a conversion"
+     ],
+     "note": "On the deck for only ~10 minutes total and died without firing — Sword must spend more time in the arena converting defensive positions rather than separating."
+    }
+   ],
+   "pilots": 5,
+   "average": 46.8,
+   "air_kills": 8,
+   "ground_kills": 0,
+   "instructor": "Sword",
+   "patches": [],
+   "report": "reports/op-255d5dd220d5.html"
+  },
   {
    "id": "op-da23c212eebc",
    "date": "2026-12-01",
