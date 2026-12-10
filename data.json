@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T21:03:57+00:00",
+ "generated": "2026-12-10T21:04:56+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -71,8 +71,8 @@
    },
    "rank_order": 1,
    "active_days": 10,
-   "active_hours": 6.3,
-   "active_sorties": 14,
+   "active_hours": 6.2,
+   "active_sorties": 13,
    "active_ops": 9,
    "last_active": "2026-12-09",
    "photo": "https://veaf-app.veaf-2ff4d6.workers.dev/photo/P_20260708193733_285?v=1794279024",
@@ -1901,7 +1901,7 @@
    "active_days": 6,
    "active_hours": 4.5,
    "active_sorties": 22,
-   "active_ops": 5,
+   "active_ops": 6,
    "last_active": "2026-12-10",
    "photo": "",
    "patches": [],
@@ -7193,7 +7193,7 @@
    "active_days": 3,
    "active_hours": 1.8,
    "active_sorties": 5,
-   "active_ops": 1,
+   "active_ops": 2,
    "last_active": "2026-12-10",
    "photo": "",
    "patches": [],
@@ -8395,11 +8395,11 @@
     "insignia": ""
    },
    "rank_order": 11,
-   "active_days": 11,
-   "active_hours": 9.0,
+   "active_days": 12,
+   "active_hours": 9.3,
    "active_sorties": 11,
-   "active_ops": 8,
-   "last_active": "2026-11-30",
+   "active_ops": 9,
+   "last_active": "2026-12-09",
    "photo": "",
    "patches": [],
    "squadron": "",
@@ -8410,7 +8410,10 @@
    "former_element_patches": [],
    "former_squadron_patches": [],
    "joined": "2026-11-04",
-   "aircraft": [],
+   "aircraft": [
+    "F/A-18C Hornet",
+    "Su-33"
+   ],
    "bio": "",
    "missions": 15,
    "score": 838.0,
@@ -8767,16 +8770,16 @@
     }
    ],
    "logbook": {
-    "hours": 14.2,
+    "hours": 14.5,
     "by_aircraft": {
-     "F/A-18C Hornet": 14.2
+     "F/A-18C Hornet": 14.5
     },
     "by_map": {
-     "SinaiMap": 9.7,
+     "SinaiMap": 10.0,
      "Caucasus": 3.6,
      "?": 0.9
     },
-    "flights": 36,
+    "flights": 44,
     "sorties": 23,
     "landings": 2,
     "landing_grades": {
@@ -8788,10 +8791,14 @@
     "aar_fills": 0,
     "air_kills": 2,
     "ground_kills": 8,
-    "deaths": 12,
+    "deaths": 17,
     "ejections": 0,
-    "kd": 0.83,
+    "kd": 0.59,
     "weapons": {
+     "AIM_9": {
+      "shots": 5,
+      "hits": 0
+     },
      "GBU_32_V_2B": {
       "shots": 4,
       "hits": 4
@@ -8800,17 +8807,13 @@
       "shots": 3,
       "hits": 3
      },
-     "AIM_9": {
-      "shots": 2,
-      "hits": 0
-     },
      "AGM_65F": {
       "shots": 2,
       "hits": 2
      }
     },
     "first": "2026-11-04",
-    "last": "2026-11-30"
+    "last": "2026-12-09"
    }
   },
   {
@@ -9513,7 +9516,7 @@
    "active_days": 6,
    "active_hours": 4.7,
    "active_sorties": 11,
-   "active_ops": 7,
+   "active_ops": 8,
    "last_active": "2026-12-10",
    "photo": "",
    "patches": [],
