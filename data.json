@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T02:14:43+00:00",
+ "generated": "2026-12-10T02:15:45+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -7429,7 +7429,7 @@
      },
      "AGM_88": {
       "shots": 8,
-      "hits": 0
+      "hits": 1
      }
     },
     "first": "2026-11-13",
