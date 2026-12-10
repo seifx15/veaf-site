@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T00:15:00+00:00",
+ "generated": "2026-12-10T00:16:01+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -1900,7 +1900,7 @@
    "rank_order": 6,
    "active_days": 6,
    "active_hours": 4.4,
-   "active_sorties": 23,
+   "active_sorties": 22,
    "active_ops": 6,
    "last_active": "2026-12-10",
    "photo": "",
@@ -2548,12 +2548,12 @@
      "F-15E Strike Eagle": 0.2
     },
     "by_map": {
-     "SinaiMap": 5.3,
+     "SinaiMap": 5.4,
      "?": 0.8,
      "Caucasus": 0.8
     },
     "flights": 40,
-    "sorties": 27,
+    "sorties": 26,
     "landings": 3,
     "landing_grades": {
      "B": 1,
@@ -2563,18 +2563,18 @@
     "landing_avg": 77,
     "traps": 0,
     "aar_fills": 2,
-    "air_kills": 11,
+    "air_kills": 12,
     "ground_kills": 1,
     "deaths": 27,
     "ejections": 0,
-    "kd": 0.44,
+    "kd": 0.48,
     "weapons": {
      "AIM_120C": {
       "shots": 24,
       "hits": 12
      },
      "AIM_9": {
-      "shots": 10,
+      "shots": 11,
       "hits": 7
      },
      "AGM_65D": {
@@ -7191,8 +7191,8 @@
    },
    "rank_order": 10,
    "active_days": 3,
-   "active_hours": 1.2,
-   "active_sorties": 2,
+   "active_hours": 1.3,
+   "active_sorties": 1,
    "active_ops": 2,
    "last_active": "2026-12-10",
    "photo": "",
@@ -7403,15 +7403,15 @@
     }
    ],
    "logbook": {
-    "hours": 1.2,
+    "hours": 1.3,
     "by_aircraft": {
-     "F-16C Viper": 1.2
+     "F-16C Viper": 1.3
     },
     "by_map": {
-     "SinaiMap": 1.2
+     "SinaiMap": 1.3
     },
     "flights": 15,
-    "sorties": 2,
+    "sorties": 1,
     "landings": 0,
     "landing_grades": {},
     "landing_avg": null,
@@ -7424,7 +7424,7 @@
     "kd": 0.2,
     "weapons": {
      "AIM_9": {
-      "shots": 3,
+      "shots": 5,
       "hits": 1
      }
     },
@@ -9508,7 +9508,7 @@
    "rank_order": 11,
    "active_days": 6,
    "active_hours": 4.2,
-   "active_sorties": 9,
+   "active_sorties": 8,
    "active_ops": 8,
    "last_active": "2026-12-10",
    "photo": "",
@@ -9706,7 +9706,7 @@
      "SinaiMap": 4.2
     },
     "flights": 31,
-    "sorties": 9,
+    "sorties": 8,
     "landings": 3,
     "landing_grades": {
      "A": 2,
