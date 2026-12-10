@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T22:52:44+00:00",
+ "generated": "2026-12-10T22:53:48+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -71,8 +71,8 @@
    },
    "rank_order": 1,
    "active_days": 11,
-   "active_hours": 5.3,
-   "active_sorties": 12,
+   "active_hours": 5.4,
+   "active_sorties": 11,
    "active_ops": 9,
    "last_active": "2026-12-10",
    "photo": "https://veaf-app.veaf-2ff4d6.workers.dev/photo/P_20260708193733_285?v=1794279024",
@@ -1063,9 +1063,9 @@
     }
    ],
    "logbook": {
-    "hours": 11.6,
+    "hours": 11.7,
     "by_aircraft": {
-     "F-16C Viper": 11.6
+     "F-16C Viper": 11.7
     },
     "by_map": {
      "SinaiMap": 9.3,
@@ -1073,7 +1073,7 @@
      "Caucasus": 1.1
     },
     "flights": 40,
-    "sorties": 21,
+    "sorties": 20,
     "landings": 2,
     "landing_grades": {
      "B": 2
@@ -1927,8 +1927,8 @@
    },
    "rank_order": 6,
    "active_days": 6,
-   "active_hours": 3.8,
-   "active_sorties": 19,
+   "active_hours": 3.9,
+   "active_sorties": 18,
    "active_ops": 5,
    "last_active": "2026-12-10",
    "photo": "",
@@ -2598,9 +2598,9 @@
     }
    ],
    "logbook": {
-    "hours": 6.4,
+    "hours": 6.5,
     "by_aircraft": {
-     "F-16C Viper": 6.1,
+     "F-16C Viper": 6.2,
      "F-15E Strike Eagle": 0.2
     },
     "by_map": {
@@ -2609,7 +2609,7 @@
      "Caucasus": 0.8
     },
     "flights": 40,
-    "sorties": 23,
+    "sorties": 22,
     "landings": 1,
     "landing_grades": {
      "A": 1
