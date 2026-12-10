@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T23:46:53+00:00",
+ "generated": "2026-12-10T23:47:56+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -71,7 +71,7 @@
    },
    "rank_order": 1,
    "active_days": 10,
-   "active_hours": 5.3,
+   "active_hours": 5.5,
    "active_sorties": 10,
    "active_ops": 9,
    "last_active": "2026-12-10",
@@ -1063,12 +1063,12 @@
     }
    ],
    "logbook": {
-    "hours": 12.1,
+    "hours": 12.2,
     "by_aircraft": {
-     "F-16C Viper": 12.1
+     "F-16C Viper": 12.2
     },
     "by_map": {
-     "SinaiMap": 9.7,
+     "SinaiMap": 9.9,
      "?": 1.2,
      "Caucasus": 1.1
     },
@@ -1312,7 +1312,7 @@
    },
    "rank_order": 6,
    "active_days": 4,
-   "active_hours": 3.2,
+   "active_hours": 3.3,
    "active_sorties": 11,
    "active_ops": 4,
    "last_active": "2026-12-10",
@@ -1889,13 +1889,13 @@
     }
    ],
    "logbook": {
-    "hours": 7.5,
+    "hours": 7.6,
     "by_aircraft": {
-     "F-16C Viper": 5.1,
+     "F-16C Viper": 5.3,
      "F/A-18C Hornet": 2.3
     },
     "by_map": {
-     "SinaiMap": 7.2,
+     "SinaiMap": 7.3,
      "Caucasus": 0.3
     },
     "flights": 19,
@@ -1935,7 +1935,7 @@
    },
    "rank_order": 6,
    "active_days": 6,
-   "active_hours": 4.3,
+   "active_hours": 4.5,
    "active_sorties": 19,
    "active_ops": 6,
    "last_active": "2026-12-10",
@@ -2606,13 +2606,13 @@
     }
    ],
    "logbook": {
-    "hours": 6.9,
+    "hours": 7.1,
     "by_aircraft": {
-     "F-16C Viper": 6.6,
+     "F-16C Viper": 6.8,
      "F-15E Strike Eagle": 0.2
     },
     "by_map": {
-     "SinaiMap": 5.2,
+     "SinaiMap": 5.4,
      "?": 0.8,
      "Caucasus": 0.8
     },
@@ -5598,7 +5598,7 @@
    },
    "rank_order": 9,
    "active_days": 11,
-   "active_hours": 9.7,
+   "active_hours": 9.8,
    "active_sorties": 25,
    "active_ops": 12,
    "last_active": "2026-12-10",
@@ -6043,12 +6043,12 @@
     }
    ],
    "logbook": {
-    "hours": 13.9,
+    "hours": 14.1,
     "by_aircraft": {
-     "F-16C Viper": 13.9
+     "F-16C Viper": 14.1
     },
     "by_map": {
-     "SinaiMap": 11.7,
+     "SinaiMap": 11.9,
      "Caucasus": 2.2
     },
     "flights": 81,
