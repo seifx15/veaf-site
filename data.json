@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T00:06:50+00:00",
+ "generated": "2026-12-10T00:07:51+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -2552,7 +2552,7 @@
      "?": 0.8,
      "Caucasus": 0.8
     },
-    "flights": 38,
+    "flights": 39,
     "sorties": 26,
     "landings": 3,
     "landing_grades": {
@@ -2565,9 +2565,9 @@
     "aar_fills": 2,
     "air_kills": 10,
     "ground_kills": 1,
-    "deaths": 25,
+    "deaths": 26,
     "ejections": 0,
-    "kd": 0.44,
+    "kd": 0.42,
     "weapons": {
      "AIM_120C": {
       "shots": 24,
@@ -7410,7 +7410,7 @@
     "by_map": {
      "SinaiMap": 1.2
     },
-    "flights": 13,
+    "flights": 14,
     "sorties": 1,
     "landings": 0,
     "landing_grades": {},
@@ -7419,9 +7419,9 @@
     "aar_fills": 0,
     "air_kills": 1,
     "ground_kills": 0,
-    "deaths": 3,
+    "deaths": 4,
     "ejections": 0,
-    "kd": 0.33,
+    "kd": 0.25,
     "weapons": {
      "AIM_9": {
       "shots": 3,
@@ -9705,7 +9705,7 @@
     "by_map": {
      "SinaiMap": 4.1
     },
-    "flights": 29,
+    "flights": 30,
     "sorties": 8,
     "landings": 3,
     "landing_grades": {
