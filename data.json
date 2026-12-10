@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T23:03:07+00:00",
+ "generated": "2026-12-10T23:04:09+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -6039,7 +6039,7 @@
      "SinaiMap": 11.3,
      "Caucasus": 2.2
     },
-    "flights": 80,
+    "flights": 81,
     "sorties": 37,
     "landings": 3,
     "landing_grades": {
