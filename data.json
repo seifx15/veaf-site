@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T01:15:15+00:00",
+ "generated": "2026-12-10T01:16:18+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -7192,7 +7192,7 @@
    "rank_order": 10,
    "active_days": 3,
    "active_hours": 1.6,
-   "active_sorties": 2,
+   "active_sorties": 3,
    "active_ops": 2,
    "last_active": "2026-12-10",
    "photo": "",
@@ -7411,7 +7411,7 @@
      "SinaiMap": 1.6
     },
     "flights": 20,
-    "sorties": 2,
+    "sorties": 3,
     "landings": 0,
     "landing_grades": {},
     "landing_avg": null,
@@ -9508,7 +9508,7 @@
    "rank_order": 11,
    "active_days": 6,
    "active_hours": 4.5,
-   "active_sorties": 9,
+   "active_sorties": 10,
    "active_ops": 8,
    "last_active": "2026-12-10",
    "photo": "",
@@ -9706,7 +9706,7 @@
      "SinaiMap": 4.5
     },
     "flights": 35,
-    "sorties": 9,
+    "sorties": 10,
     "landings": 3,
     "landing_grades": {
      "A": 2,
@@ -9726,7 +9726,7 @@
       "hits": 12
      },
      "AGM_88": {
-      "shots": 8,
+      "shots": 9,
       "hits": 3
      },
      "AIM_9": {
