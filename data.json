@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T01:35:43+00:00",
+ "generated": "2026-12-11T01:36:43+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -2613,10 +2613,10 @@
     "by_aircraft": {
      "F-16C Viper": 6.9,
      "F-15E Strike Eagle": 0.3,
-     "F/A-18C Hornet": 0.1
+     "F/A-18C Hornet": 0.2
     },
     "by_map": {
-     "SinaiMap": 5.6,
+     "SinaiMap": 5.7,
      "?": 0.8,
      "Caucasus": 0.8
     },
@@ -2632,9 +2632,9 @@
     "aar_fills": 0,
     "air_kills": 12,
     "ground_kills": 1,
-    "deaths": 27,
+    "deaths": 28,
     "ejections": 0,
-    "kd": 0.48,
+    "kd": 0.46,
     "weapons": {
      "AIM_120C": {
       "shots": 26,
@@ -3586,7 +3586,7 @@
     "by_map": {
      "SinaiMap": 0.5
     },
-    "flights": 5,
+    "flights": 6,
     "sorties": 5,
     "landings": 0,
     "landing_grades": {},
@@ -3605,7 +3605,7 @@
      }
     },
     "first": "2026-10-28",
-    "last": "2026-10-28"
+    "last": "2026-12-11"
    }
   },
   {
@@ -6056,7 +6056,7 @@
      "SinaiMap": 12.4,
      "Caucasus": 2.2
     },
-    "flights": 84,
+    "flights": 85,
     "sorties": 38,
     "landings": 5,
     "landing_grades": {
@@ -6069,15 +6069,15 @@
     "landing_avg": 65,
     "traps": 0,
     "aar_fills": 3,
-    "air_kills": 24,
+    "air_kills": 25,
     "ground_kills": 1,
-    "deaths": 62,
+    "deaths": 63,
     "ejections": 0,
-    "kd": 0.4,
+    "kd": 0.41,
     "weapons": {
      "AIM_120C": {
-      "shots": 85,
-      "hits": 26
+      "shots": 87,
+      "hits": 27
      },
      "AIM_9": {
       "shots": 41,
