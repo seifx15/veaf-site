@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T00:02:31+00:00",
+ "generated": "2026-12-11T00:03:33+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -70,11 +70,11 @@
     "insignia": "⚔︎☆☆𖤍"
    },
    "rank_order": 1,
-   "active_days": 10,
+   "active_days": 11,
    "active_hours": 5.6,
-   "active_sorties": 10,
+   "active_sorties": 11,
    "active_ops": 9,
-   "last_active": "2026-12-10",
+   "last_active": "2026-12-11",
    "photo": "https://veaf-app.veaf-2ff4d6.workers.dev/photo/P_20260708193733_285?v=1794279024",
    "patches": [],
    "squadron": "EFWS \"THE MASTERS\"",
@@ -1068,12 +1068,12 @@
      "F-16C Viper": 12.4
     },
     "by_map": {
-     "SinaiMap": 10.0,
+     "SinaiMap": 10.1,
      "?": 1.2,
      "Caucasus": 1.1
     },
     "flights": 41,
-    "sorties": 21,
+    "sorties": 22,
     "landings": 3,
     "landing_grades": {
      "B": 2,
@@ -5601,11 +5601,11 @@
     "insignia": "𓅪☆☆"
    },
    "rank_order": 9,
-   "active_days": 11,
+   "active_days": 12,
    "active_hours": 10.0,
-   "active_sorties": 25,
+   "active_sorties": 26,
    "active_ops": 12,
-   "last_active": "2026-12-10",
+   "last_active": "2026-12-11",
    "photo": "",
    "patches": [],
    "squadron": "292 TFW \"EGYPT SNIPER\"",
@@ -6047,16 +6047,16 @@
     }
    ],
    "logbook": {
-    "hours": 14.2,
+    "hours": 14.3,
     "by_aircraft": {
-     "F-16C Viper": 14.2
+     "F-16C Viper": 14.3
     },
     "by_map": {
      "SinaiMap": 12.1,
      "Caucasus": 2.2
     },
     "flights": 82,
-    "sorties": 38,
+    "sorties": 39,
     "landings": 4,
     "landing_grades": {
      "A": 1,
