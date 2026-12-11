@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T01:47:49+00:00",
+ "generated": "2026-12-11T01:48:49+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -71,7 +71,7 @@
    },
    "rank_order": 1,
    "active_days": 11,
-   "active_hours": 5.8,
+   "active_hours": 5.9,
    "active_sorties": 10,
    "active_ops": 10,
    "last_active": "2026-12-11",
@@ -1063,12 +1063,12 @@
     }
    ],
    "logbook": {
-    "hours": 12.6,
+    "hours": 12.7,
     "by_aircraft": {
-     "F-16C Viper": 12.6
+     "F-16C Viper": 12.7
     },
     "by_map": {
-     "SinaiMap": 10.2,
+     "SinaiMap": 10.4,
      "?": 1.2,
      "Caucasus": 1.1
     },
@@ -1082,15 +1082,15 @@
     "landing_avg": 87,
     "traps": 0,
     "aar_fills": 1,
-    "air_kills": 20,
+    "air_kills": 22,
     "ground_kills": 9,
     "deaths": 19,
     "ejections": 0,
-    "kd": 1.53,
+    "kd": 1.63,
     "weapons": {
      "AIM_120C": {
-      "shots": 46,
-      "hits": 17
+      "shots": 48,
+      "hits": 19
      },
      "HYDRA_70_MK5": {
       "shots": 38,
@@ -1938,7 +1938,7 @@
    },
    "rank_order": 6,
    "active_days": 7,
-   "active_hours": 4.8,
+   "active_hours": 4.9,
    "active_sorties": 20,
    "active_ops": 8,
    "last_active": "2026-12-11",
@@ -2609,14 +2609,14 @@
     }
    ],
    "logbook": {
-    "hours": 7.4,
+    "hours": 7.5,
     "by_aircraft": {
-     "F-16C Viper": 6.9,
+     "F-16C Viper": 7.0,
      "F-15E Strike Eagle": 0.3,
      "F/A-18C Hornet": 0.2
     },
     "by_map": {
-     "SinaiMap": 5.7,
+     "SinaiMap": 5.8,
      "?": 0.8,
      "Caucasus": 0.8
     },
@@ -2637,7 +2637,7 @@
     "kd": 0.45,
     "weapons": {
      "AIM_120C": {
-      "shots": 26,
+      "shots": 28,
       "hits": 12
      },
      "AIM_9": {
@@ -3206,11 +3206,11 @@
     "insignia": "𓅪☆☆☆"
    },
    "rank_order": 8,
-   "active_days": 0,
-   "active_hours": 0.0,
+   "active_days": 1,
+   "active_hours": 0.1,
    "active_sorties": 0,
    "active_ops": 1,
-   "last_active": "2026-10-28",
+   "last_active": "2026-12-11",
    "photo": "",
    "patches": [],
    "squadron": "292 TFW \"EGYPT SNIPER\"",
@@ -3579,12 +3579,12 @@
     }
    ],
    "logbook": {
-    "hours": 0.5,
+    "hours": 0.6,
     "by_aircraft": {
-     "F-16C Viper": 0.5
+     "F-16C Viper": 0.6
     },
     "by_map": {
-     "SinaiMap": 0.5
+     "SinaiMap": 0.6
     },
     "flights": 7,
     "sorties": 5,
@@ -3600,7 +3600,7 @@
     "kd": 0.4,
     "weapons": {
      "AIM_120C": {
-      "shots": 13,
+      "shots": 15,
       "hits": 2
      }
     },
@@ -5603,7 +5603,7 @@
    },
    "rank_order": 9,
    "active_days": 12,
-   "active_hours": 10.3,
+   "active_hours": 10.4,
    "active_sorties": 25,
    "active_ops": 13,
    "last_active": "2026-12-11",
@@ -6076,7 +6076,7 @@
     "kd": 0.41,
     "weapons": {
      "AIM_120C": {
-      "shots": 87,
+      "shots": 88,
       "hits": 27
      },
      "AIM_9": {
