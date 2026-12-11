@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T01:27:42+00:00",
+ "generated": "2026-12-11T01:28:43+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -1937,11 +1937,11 @@
     "insignia": "𓅪☆𖤍"
    },
    "rank_order": 6,
-   "active_days": 6,
+   "active_days": 7,
    "active_hours": 4.6,
    "active_sorties": 19,
-   "active_ops": 6,
-   "last_active": "2026-12-10",
+   "active_ops": 7,
+   "last_active": "2026-12-11",
    "photo": "",
    "patches": [],
    "squadron": "262 TFW",
@@ -2619,7 +2619,7 @@
      "?": 0.8,
      "Caucasus": 0.8
     },
-    "flights": 41,
+    "flights": 42,
     "sorties": 23,
     "landings": 2,
     "landing_grades": {
