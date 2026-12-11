@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T00:05:37+00:00",
+ "generated": "2026-12-11T00:06:41+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -71,8 +71,8 @@
    },
    "rank_order": 1,
    "active_days": 11,
-   "active_hours": 5.6,
-   "active_sorties": 11,
+   "active_hours": 5.7,
+   "active_sorties": 10,
    "active_ops": 9,
    "last_active": "2026-12-11",
    "photo": "https://veaf-app.veaf-2ff4d6.workers.dev/photo/P_20260708193733_285?v=1794279024",
@@ -1073,7 +1073,7 @@
      "Caucasus": 1.1
     },
     "flights": 41,
-    "sorties": 22,
+    "sorties": 21,
     "landings": 3,
     "landing_grades": {
      "B": 2,
@@ -1089,7 +1089,7 @@
     "kd": 1.71,
     "weapons": {
      "AIM_120C": {
-      "shots": 42,
+      "shots": 44,
       "hits": 17
      },
      "HYDRA_70_MK5": {
