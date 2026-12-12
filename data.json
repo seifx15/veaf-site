@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T23:55:48+00:00",
+ "generated": "2026-12-12T23:56:48+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -72,7 +72,7 @@
    "rank_order": 1,
    "active_days": 9,
    "active_hours": 4.0,
-   "active_sorties": 7,
+   "active_sorties": 8,
    "active_ops": 8,
    "last_active": "2026-12-12",
    "photo": "https://veaf-app.veaf-2ff4d6.workers.dev/photo/P_20260708193733_285?v=1794279024",
@@ -1073,7 +1073,7 @@
      "Caucasus": 1.1
     },
     "flights": 40,
-    "sorties": 20,
+    "sorties": 21,
     "landings": 2,
     "landing_grades": {
      "B": 2
@@ -1928,7 +1928,7 @@
    "rank_order": 6,
    "active_days": 6,
    "active_hours": 3.7,
-   "active_sorties": 19,
+   "active_sorties": 20,
    "active_ops": 5,
    "last_active": "2026-12-12",
    "photo": "",
@@ -2600,16 +2600,16 @@
    "logbook": {
     "hours": 7.2,
     "by_aircraft": {
-     "F-16C Viper": 6.9,
+     "F-16C Viper": 7.0,
      "F-15E Strike Eagle": 0.2
     },
     "by_map": {
-     "SinaiMap": 5.5,
+     "SinaiMap": 5.6,
      "?": 0.8,
      "Caucasus": 0.8
     },
     "flights": 40,
-    "sorties": 24,
+    "sorties": 25,
     "landings": 3,
     "landing_grades": {
      "A": 2,
@@ -5587,8 +5587,8 @@
    },
    "rank_order": 9,
    "active_days": 10,
-   "active_hours": 6.6,
-   "active_sorties": 23,
+   "active_hours": 6.7,
+   "active_sorties": 24,
    "active_ops": 10,
    "last_active": "2026-12-12",
    "photo": "",
@@ -6041,7 +6041,7 @@
      "Caucasus": 2.2
     },
     "flights": 68,
-    "sorties": 39,
+    "sorties": 40,
     "landings": 5,
     "landing_grades": {
      "A": 2,
@@ -8490,7 +8490,7 @@
    "rank_order": 11,
    "active_days": 10,
    "active_hours": 5.7,
-   "active_sorties": 6,
+   "active_sorties": 7,
    "active_ops": 8,
    "last_active": "2026-12-12",
    "photo": "",
@@ -8902,7 +8902,7 @@
      "?": 0.9
     },
     "flights": 45,
-    "sorties": 23,
+    "sorties": 24,
     "landings": 2,
     "landing_grades": {
      "D": 1,
