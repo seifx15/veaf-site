@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T23:54:43+00:00",
+ "generated": "2026-12-12T23:55:48+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -6032,9 +6032,9 @@
     }
    ],
    "logbook": {
-    "hours": 13.6,
+    "hours": 13.7,
     "by_aircraft": {
-     "F-16C Viper": 13.6
+     "F-16C Viper": 13.7
     },
     "by_map": {
      "SinaiMap": 11.5,
@@ -8894,10 +8894,10 @@
    "logbook": {
     "hours": 14.6,
     "by_aircraft": {
-     "F/A-18C Hornet": 14.5
+     "F/A-18C Hornet": 14.6
     },
     "by_map": {
-     "SinaiMap": 10.0,
+     "SinaiMap": 10.1,
      "Caucasus": 3.6,
      "?": 0.9
     },
