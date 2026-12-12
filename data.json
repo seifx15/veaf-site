@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T22:52:28+00:00",
+ "generated": "2026-12-12T22:53:31+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -8490,7 +8490,7 @@
    "rank_order": 11,
    "active_days": 10,
    "active_hours": 5.7,
-   "active_sorties": 7,
+   "active_sorties": 6,
    "active_ops": 7,
    "last_active": "2026-12-12",
    "photo": "",
@@ -8894,15 +8894,15 @@
    "logbook": {
     "hours": 14.6,
     "by_aircraft": {
-     "F/A-18C Hornet": 14.5
+     "F/A-18C Hornet": 14.6
     },
     "by_map": {
-     "SinaiMap": 10.0,
+     "SinaiMap": 10.1,
      "Caucasus": 3.6,
      "?": 0.9
     },
     "flights": 45,
-    "sorties": 24,
+    "sorties": 23,
     "landings": 2,
     "landing_grades": {
      "D": 1,
