@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T20:59:20+00:00",
+ "generated": "2026-12-12T21:00:24+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -20532,7 +20532,7 @@
   {
    "id": "op-1b02a6e89c05",
    "op_id": "OP_1b02a6e89c05",
-   "open": true,
+   "open": false,
    "kneeboard": [],
    "date": "2026-12-12",
    "name": "Rolling Take Off and Formation Joining",
