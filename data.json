@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T20:59:49+00:00",
+ "generated": "2026-12-13T21:00:49+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -20729,7 +20729,7 @@
   {
    "id": "op-c1483a251d14",
    "op_id": "OP_c1483a251d14",
-   "open": true,
+   "open": false,
    "kneeboard": [],
    "date": "2026-12-13",
    "name": "BVR Practice",
