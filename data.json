@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T00:25:44+00:00",
+ "generated": "2026-12-13T00:26:48+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -71,7 +71,7 @@
    },
    "rank_order": 1,
    "active_days": 9,
-   "active_hours": 4.3,
+   "active_hours": 4.4,
    "active_sorties": 8,
    "active_ops": 8,
    "last_active": "2026-12-12",
@@ -1068,17 +1068,18 @@
      "F-16C Viper": 12.0
     },
     "by_map": {
-     "SinaiMap": 9.6,
+     "SinaiMap": 9.7,
      "?": 1.2,
      "Caucasus": 1.1
     },
     "flights": 40,
     "sorties": 21,
-    "landings": 2,
+    "landings": 3,
     "landing_grades": {
-     "B": 2
+     "B": 2,
+     "A": 1
     },
-    "landing_avg": 80,
+    "landing_avg": 87,
     "traps": 0,
     "aar_fills": 1,
     "air_kills": 20,
@@ -2604,18 +2605,19 @@
      "F-15E Strike Eagle": 0.2
     },
     "by_map": {
-     "SinaiMap": 5.9,
+     "SinaiMap": 6.0,
      "?": 0.8,
      "Caucasus": 0.8
     },
     "flights": 40,
     "sorties": 25,
-    "landings": 3,
+    "landings": 4,
     "landing_grades": {
      "A": 2,
-     "B": 1
+     "B": 1,
+     "C": 1
     },
-    "landing_avg": 90,
+    "landing_avg": 86,
     "traps": 0,
     "aar_fills": 0,
     "air_kills": 12,
@@ -5587,7 +5589,7 @@
    },
    "rank_order": 9,
    "active_days": 10,
-   "active_hours": 7.0,
+   "active_hours": 7.1,
    "active_sorties": 24,
    "active_ops": 10,
    "last_active": "2026-12-12",
@@ -6032,24 +6034,24 @@
     }
    ],
    "logbook": {
-    "hours": 14.0,
+    "hours": 14.1,
     "by_aircraft": {
-     "F-16C Viper": 14.0
+     "F-16C Viper": 14.1
     },
     "by_map": {
-     "SinaiMap": 11.8,
+     "SinaiMap": 11.9,
      "Caucasus": 2.2
     },
     "flights": 68,
     "sorties": 40,
-    "landings": 5,
+    "landings": 6,
     "landing_grades": {
-     "A": 2,
+     "A": 3,
      "C": 1,
      "D": 1,
      "B": 1
     },
-    "landing_avg": 81,
+    "landing_avg": 82,
     "traps": 0,
     "aar_fills": 3,
     "air_kills": 17,
@@ -8489,7 +8491,7 @@
    },
    "rank_order": 11,
    "active_days": 10,
-   "active_hours": 6.0,
+   "active_hours": 6.1,
    "active_sorties": 7,
    "active_ops": 8,
    "last_active": "2026-12-12",
@@ -8892,23 +8894,23 @@
     }
    ],
    "logbook": {
-    "hours": 14.9,
+    "hours": 15.0,
     "by_aircraft": {
-     "F/A-18C Hornet": 14.9
+     "F/A-18C Hornet": 15.0
     },
     "by_map": {
-     "SinaiMap": 10.4,
+     "SinaiMap": 10.5,
      "Caucasus": 3.6,
      "?": 0.9
     },
     "flights": 45,
     "sorties": 24,
-    "landings": 2,
+    "landings": 3,
     "landing_grades": {
      "D": 1,
-     "F": 1
+     "F": 2
     },
-    "landing_avg": 45,
+    "landing_avg": 39,
     "traps": 0,
     "aar_fills": 0,
     "air_kills": 2,
