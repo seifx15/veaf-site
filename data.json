@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T22:55:07+00:00",
+ "generated": "2026-12-13T22:56:10+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -5624,11 +5624,11 @@
     "insignia": "𓅪☆☆"
    },
    "rank_order": 9,
-   "active_days": 9,
+   "active_days": 10,
    "active_hours": 6.8,
    "active_sorties": 24,
-   "active_ops": 8,
-   "last_active": "2026-12-12",
+   "active_ops": 9,
+   "last_active": "2026-12-13",
    "photo": "",
    "patches": [],
    "squadron": "292 TFW \"EGYPT SNIPER\"",
