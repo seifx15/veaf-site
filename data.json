@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T01:14:43+00:00",
+ "generated": "2026-12-13T01:15:45+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -7,10 +7,10 @@
  },
  "totals": {
   "pilots": 92,
-  "missions": 93,
-  "sorties": 292,
+  "missions": 94,
+  "sorties": 296,
   "qualifications": 37,
-  "hours": 229.1,
+  "hours": 233.4,
   "air_kills": 185,
   "ground_kills": 61
  },
@@ -109,28 +109,28 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 48,
-   "score": 3336.0,
+   "missions": 49,
+   "score": 3404.0,
    "average": 69.6,
    "best": 100.0,
    "air_kills": 37,
    "ground_kills": 19,
    "friendly_kills": 0,
    "deaths": 13,
-   "hours": 39.6,
-   "last_flown": "2026-12-09",
+   "hours": 40.3,
+   "last_flown": "2026-12-12",
    "grades": {
+    "C": 17,
     "D": 3,
     "B": 12,
     "A": 14,
-    "C": 16,
     "F": 3
    },
    "mission_types": {
-    "SEAD": 17,
+    "SEAD": 18,
     "A-A": 12,
     "CCIP": 12,
-    "FORMATION": 7,
+    "FORMATION": 8,
     "BVR": 6,
     "CAS": 6,
     "STRAFE": 5,
@@ -186,7 +186,7 @@
     {
      "name": "Formation",
      "type": "FORMATION",
-     "score": 3.8,
+     "score": 6.8,
      "max": 10,
      "qualified": false
     }
@@ -225,6 +225,24 @@
     }
    ],
    "history": [
+    {
+     "op": "op-b3ea8b1ca7e6",
+     "date": "2026-12-12",
+     "name": "Formation + SEAD · Omar, PushMaster, XTC +1 · 21:50Z",
+     "types": [
+      "FORMATION",
+      "SEAD"
+     ],
+     "training": true,
+     "score": 68.0,
+     "grade": "C",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 41,
+     "highlight": "Clean taxi throughout — peak 29.9 kt, zero overspeed seconds across all 4 taxi legs."
+    },
     {
      "op": "op-255d5dd220d5",
      "date": "2026-12-09",
@@ -1954,30 +1972,30 @@
     "F/A-18C Hornet"
    ],
    "bio": "",
-   "missions": 32,
-   "score": 2217.6,
-   "average": 69.1,
+   "missions": 33,
+   "score": 2277.6,
+   "average": 68.8,
    "best": 108.0,
    "air_kills": 14,
    "ground_kills": 2,
    "friendly_kills": 0,
    "deaths": 17,
-   "hours": 26.3,
-   "last_flown": "2026-12-09",
+   "hours": 27.7,
+   "last_flown": "2026-12-12",
    "grades": {
+    "D": 8,
     "C": 11,
     "A": 7,
     "F": 2,
-    "D": 7,
     "B": 5
    },
    "mission_types": {
     "A-A": 10,
     "TRAINING": 9,
+    "SEAD": 8,
     "CCIP": 8,
-    "SEAD": 7,
+    "FORMATION": 5,
     "BFM": 4,
-    "FORMATION": 4,
     "BVR": 4,
     "CAS": 2,
     "STRAFE": 2,
@@ -2020,16 +2038,16 @@
      "qualified": false
     },
     {
-     "name": "Formation",
-     "type": "FORMATION",
+     "name": "Notching",
+     "type": "A-A",
      "score": 6.2,
      "max": 10,
      "qualified": false
     },
     {
-     "name": "Notching",
-     "type": "A-A",
-     "score": 6.2,
+     "name": "Formation",
+     "type": "FORMATION",
+     "score": 6.0,
      "max": 10,
      "qualified": false
     }
@@ -2052,6 +2070,24 @@
     }
    ],
    "history": [
+    {
+     "op": "op-b3ea8b1ca7e6",
+     "date": "2026-12-12",
+     "name": "Formation + SEAD · Omar, PushMaster, XTC +1 · 21:50Z",
+     "types": [
+      "FORMATION",
+      "SEAD"
+     ],
+     "training": true,
+     "score": 60.0,
+     "grade": "D",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 86,
+     "highlight": "Dominant fingertip station (55% of formation time), 2,102 s scored against Sword, best streak 719 s — longest sustained contact in this flight."
+    },
     {
      "op": "op-255d5dd220d5",
      "date": "2026-12-09",
@@ -5613,34 +5649,41 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 20,
-   "score": 977.2,
-   "average": 51.4,
+   "missions": 21,
+   "score": 1048.2,
+   "average": 52.4,
    "best": 80.0,
    "air_kills": 21,
    "ground_kills": 1,
    "friendly_kills": 0,
    "deaths": 36,
-   "hours": 19.2,
-   "last_flown": "2026-12-01",
+   "hours": 20.7,
+   "last_flown": "2026-12-12",
    "grades": {
+    "B": 3,
     "C": 5,
     "F": 4,
-    "B": 2,
     "D": 8
    },
    "mission_types": {
     "A-A": 10,
+    "SEAD": 7,
     "BVR": 7,
-    "SEAD": 6,
+    "FORMATION": 4,
     "CAS": 3,
-    "FORMATION": 3,
     "CCIP": 3,
     "STRAFE": 3,
     "BFM": 2,
     "AAR": 2
    },
    "skills": [
+    {
+     "name": "Formation",
+     "type": "FORMATION",
+     "score": 7.1,
+     "max": 10,
+     "qualified": false
+    },
     {
      "name": "CCIP Tactical Pattern",
      "type": "CCIP",
@@ -5673,6 +5716,24 @@
    "qualifications": 0,
    "courses": [],
    "history": [
+    {
+     "op": "op-b3ea8b1ca7e6",
+     "date": "2026-12-12",
+     "name": "Formation + SEAD · Omar, PushMaster, XTC +1 · 21:50Z",
+     "types": [
+      "FORMATION",
+      "SEAD"
+     ],
+     "training": true,
+     "score": 71.0,
+     "grade": "B",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 86,
+     "highlight": "Best landing of the session: Jiyanklis slot 2 scored 95/100 (A) with speed SD 3.2 kt, glide deviation 0.5°, centre deviation 0 m, sink 55 fpm — textbook approach."
+    },
     {
      "op": "op-da23c212eebc",
      "date": "2026-12-01",
@@ -8510,27 +8571,27 @@
     "Su-33"
    ],
    "bio": "",
-   "missions": 16,
-   "score": 882.0,
-   "average": 55.1,
+   "missions": 17,
+   "score": 917.0,
+   "average": 53.9,
    "best": 90.0,
    "air_kills": 0,
    "ground_kills": 7,
    "friendly_kills": 0,
    "deaths": 5,
-   "hours": 13.8,
-   "last_flown": "2026-12-09",
+   "hours": 14.5,
+   "last_flown": "2026-12-12",
    "grades": {
+    "F": 4,
     "D": 2,
     "C": 9,
     "B": 1,
-    "F": 3,
     "A": 1
    },
    "mission_types": {
-    "SEAD": 10,
+    "SEAD": 11,
+    "FORMATION": 7,
     "A-A": 7,
-    "FORMATION": 6,
     "CAS": 5,
     "CCIP": 5,
     "BFM": 3,
@@ -8554,13 +8615,6 @@
      "qualified": false
     },
     {
-     "name": "Formation",
-     "type": "FORMATION",
-     "score": 4.4,
-     "max": 10,
-     "qualified": false
-    },
-    {
      "name": "Missile Kinematics",
      "type": "A-A",
      "score": 4.4,
@@ -8571,6 +8625,13 @@
      "name": "Notching",
      "type": "A-A",
      "score": 4.4,
+     "max": 10,
+     "qualified": false
+    },
+    {
+     "name": "Formation",
+     "type": "FORMATION",
+     "score": 3.5,
      "max": 10,
      "qualified": false
     }
@@ -8595,6 +8656,24 @@
     }
    ],
    "history": [
+    {
+     "op": "op-b3ea8b1ca7e6",
+     "date": "2026-12-12",
+     "name": "Formation + SEAD · Omar, PushMaster, XTC +1 · 21:50Z",
+     "types": [
+      "FORMATION",
+      "SEAD"
+     ],
+     "training": true,
+     "score": 35.0,
+     "grade": "F",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 41,
+     "highlight": "Second landing at Jiyanklis showed marginal improvement in approach track (align 0.3°, centre 2.5 m) demonstrating the ability to find the runway centreline."
+    },
     {
      "op": "op-255d5dd220d5",
      "date": "2026-12-09",
@@ -11211,6 +11290,120 @@
   }
  ],
  "operations": [
+  {
+   "id": "op-b3ea8b1ca7e6",
+   "date": "2026-12-12",
+   "name": "Formation + SEAD · Omar, PushMaster, XTC +1 · 21:50Z",
+   "kind": "automatic",
+   "types": [
+    "FORMATION",
+    "SEAD"
+   ],
+   "personal": true,
+   "training": true,
+   "brief": "",
+   "narrative": "This three-hour Sinai training sortie involved five unique pilot slots across four named aircrew flying F-16C and FA-18C aircraft between Cairo West and Jiyanklis Air Base. The mission comprised two distinct waves: an early wave (PushMaster and Omar slot 1, ~01:15Z) and a later wave (XTC/Taha, Sword, Omar slot 2, ~02:11Z onward) that merged into a loose four-ship for the SEAD phase. Formation work was the primary scored event: PushMaster flew wingman to Sword for the entire second wave, accumulating 2,102 scored seconds (35 minutes) with a formation grade of C+ (153/200), dominated by fingertip at 55% and a best streak of 719 s. The danger zone flag of 202 s inside 80 ft is a safety matter that must be addressed — PushMaster was crowding his lead throughout the second wave, suggesting he was chasing position rather than flying references. The single rejoin attempt took 501 seconds, which is eight minutes and completely outside any acceptable standard for a planned formation join. Sword, as the reference aircraft, generated formation breaks immediately after each departure rolling, suggesting he accelerated without regard for his wingman's ability to join. Landing quality was the defining airmanship divide: Omar's second session produced the best approach of the day (95/100, 0 m centre, 0.5° glidepath deviation, 55 fpm sink at Jiyanklis) while XTC produced both the worst approaches (1,464 fpm and 986 fpm hard landings, both flagged as safety events, never stabilised, AoA bracket missed both ways). PushMaster's four landings showed a persistent inability to hold the glidepath (all approaches low by 1.1–1.5°) and speed was unstable on every approach including one with speed SD of 28.4 kt. No SEAD weapons were expended despite all late-wave pilots registering a WEZ zone entry — the squadron approached the SAM environment but no HARMs were shot and no radar was killed, rendering the SEAD phase a training pass-through only. Taxi discipline was flagged for two pilots: Omar at 57 s and PushMaster at 21 s above 30 kt. No G-exceedances were recorded for any pilot. The mission confirms a persistent pattern: landings and formation rejoin discipline remain the squadron's weakest areas.",
+   "lessons": [
+    "FORMATION REJOIN STANDARD: A 501-second (8 min 21 s) rejoin is not a rejoin — it is a lost wingman. The standard is under 60 seconds for a pre-briefed fingertip join. Leads must hold rejoin speed (300 KIAS level) until the wingman calls visual and tucks in; wingmen must drive the closure and not creep.",
+    "GLIDEPATH DISCIPLINE — EVERY APPROACH: Every PushMaster approach was flown below the 3° glidepath by 1.1–1.5°; every XTC approach was flown below by 1.6–1.9°. Flying low on final removes all terrain clearance and shortens decision time. Brief and enforce a stabilised approach gate at 500 ft AGL: on glidepath ±0.5°, on speed ±5 kt, on centreline — or go around.",
+    "TAXI SPEED IS A BRIEFED LIMIT, NOT A SUGGESTION: Two pilots exceeded 30 kt on taxiways (Omar 57 s at 36 kt, PushMaster 21 s at 40 kt). At 36 kt a brake failure leaves zero stopping distance before a collision with ground equipment or personnel. Brief, enforce, and self-police the 30 kt limit on every taxi."
+   ],
+   "card": {},
+   "teams": [],
+   "results": [
+    {
+     "callsign": "Omar",
+     "member": true,
+     "squadron": "292 TFW \"EGYPT SNIPER\"",
+     "score": 71.0,
+     "grade": "B",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 86,
+     "highlights": [
+      "Best landing of the session: Jiyanklis slot 2 scored 95/100 (A) with speed SD 3.2 kt, glide deviation 0.5°, centre deviation 0 m, sink 55 fpm — textbook approach.",
+      "Overall landing average 92 (two A grades) across the second session, a clear step up from previous low scores and the highest landing average in this flight."
+     ],
+     "improvements": [
+      "Taxi overspeed: 57 s above 30 kt (peak 36.4 kt, 3 warnings) during taxi-out — a persistent ground safety issue that has now appeared in multiple sessions and must stop.",
+      "No formation scoring registered across both sessions — Omar flew without an assigned wingman position and generated zero formation ticks, meaning the formation training objective was not met for his slots."
+     ],
+     "note": "Best landing of the session (95/100, Jiyanklis) demonstrates real progress, spoiled only by repeated taxi overspeeds and zero formation participation — solid B with a clear tax to fix on the ground."
+    },
+    {
+     "callsign": "Sword",
+     "member": true,
+     "squadron": "EFWS \"THE MASTERS\"",
+     "score": 68.0,
+     "grade": "C",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 41,
+     "highlights": [
+      "Clean taxi throughout — peak 29.9 kt, zero overspeed seconds across all 4 taxi legs.",
+      "Landing avg score 90 per tracker (A+B on the regraded record) with the Jiyanklis approach showing speed SD only 9.9 kt and centre deviation 6.3 m — tightest approach geometry in the flight."
+     ],
+     "improvements": [
+      "Both landings graded against AoA target 13° but actual AoA was 8.9° and 14.1° — speed discipline on final is inconsistent; glidepath was not held on either pass (bias −1.3° and −1.5°).",
+      "No formation data scored against Sword (he was the reference aircraft) — but as lead, Sword made no detectable effort to hold steady airspeed for his wingman; formation_break events at 03:16:24 and 03:50:59 show Sword breaking spread immediately after airborne."
+     ],
+     "note": "Clean taxi and decent landings as lead, but left his wingman on departure both sorties and flying the glidepath is still not reliable — C."
+    },
+    {
+     "callsign": "Pushmaster",
+     "member": true,
+     "squadron": "262 TFW",
+     "score": 60.0,
+     "grade": "D",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 86,
+     "highlights": [
+      "Dominant fingertip station (55% of formation time), 2,102 s scored against Sword, best streak 719 s — longest sustained contact in this flight.",
+      "Zero G-exceedances across 86 min and 4 sorties; max 4.6 G well within limits."
+     ],
+     "improvements": [
+      "Landing quality is the primary weakness: 3 of 4 landings graded F (avg score 86 per tracker, but raw pre-rgrade scores show F/C/F/F pattern with glidepath never held and speed SD up to 28.4 kt on approach 4); every approach flew 1.1–1.5° below the 3° glidepath.",
+      "202 s inside 80 ft danger zone (10% of scored time) is a collision hazard — closure control at fingertip must improve, and the single rejoin took 501 s (8 min 21 s) which is unacceptably slow for a standard fingertip join."
+     ],
+     "note": "Solid station-keeping time but the 202 s danger-zone, an 8-minute rejoin, and three F-grade landings cap this at a marginal C."
+    },
+    {
+     "callsign": "[EAF] Taha",
+     "member": true,
+     "squadron": "",
+     "score": 35.0,
+     "grade": "F",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 41,
+     "highlights": [
+      "Second landing at Jiyanklis showed marginal improvement in approach track (align 0.3°, centre 2.5 m) demonstrating the ability to find the runway centreline.",
+      "No taxi overspeed, no G-exceedances, survived the SEAD zone entry — baseline airmanship floor is present."
+     ],
+     "improvements": [
+      "Both landings are hard: landing 1 at 1,464 fpm (over 3× the 500 fpm max for a carrier Hornet), landing 2 at 986 fpm — both flagged as safety items. Speed SD 23.4 kt and glidepath deviation 1.9° on approach 1 show no stabilised approach was ever established.",
+      "AoA on landing 1 was 11.6° versus target 8.1° (Hornet on-speed) — flying well above on-speed at touchdown; on landing 2 AoA was only 7.5° (below on-speed), indicating the pilot cannot reliably fly the on-speed bracket."
+     ],
+     "note": "Two hard landings (1,464 and 986 fpm), never stabilised, AoA missed in both directions — landing technique is a safety hazard requiring immediate remedial work before next sortie — F."
+    }
+   ],
+   "pilots": 4,
+   "average": 58.5,
+   "air_kills": 0,
+   "ground_kills": 0,
+   "instructor": "Sword",
+   "patches": [],
+   "report": "reports/op-b3ea8b1ca7e6.html"
+  },
   {
    "id": "op-255d5dd220d5",
    "date": "2026-12-09",
