@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T00:15:19+00:00",
+ "generated": "2026-12-13T00:16:25+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -71,7 +71,7 @@
    },
    "rank_order": 1,
    "active_days": 9,
-   "active_hours": 4.2,
+   "active_hours": 4.3,
    "active_sorties": 8,
    "active_ops": 8,
    "last_active": "2026-12-12",
@@ -1063,12 +1063,12 @@
     }
    ],
    "logbook": {
-    "hours": 11.8,
+    "hours": 12.0,
     "by_aircraft": {
-     "F-16C Viper": 11.8
+     "F-16C Viper": 12.0
     },
     "by_map": {
-     "SinaiMap": 9.5,
+     "SinaiMap": 9.6,
      "?": 1.2,
      "Caucasus": 1.1
     },
@@ -1927,7 +1927,7 @@
    },
    "rank_order": 6,
    "active_days": 6,
-   "active_hours": 3.9,
+   "active_hours": 4.1,
    "active_sorties": 20,
    "active_ops": 5,
    "last_active": "2026-12-12",
@@ -2598,13 +2598,13 @@
     }
    ],
    "logbook": {
-    "hours": 7.4,
+    "hours": 7.6,
     "by_aircraft": {
-     "F-16C Viper": 7.1,
+     "F-16C Viper": 7.3,
      "F-15E Strike Eagle": 0.2
     },
     "by_map": {
-     "SinaiMap": 5.7,
+     "SinaiMap": 5.9,
      "?": 0.8,
      "Caucasus": 0.8
     },
@@ -5587,7 +5587,7 @@
    },
    "rank_order": 9,
    "active_days": 10,
-   "active_hours": 6.8,
+   "active_hours": 7.0,
    "active_sorties": 24,
    "active_ops": 10,
    "last_active": "2026-12-12",
@@ -6032,12 +6032,12 @@
     }
    ],
    "logbook": {
-    "hours": 13.8,
+    "hours": 14.0,
     "by_aircraft": {
-     "F-16C Viper": 13.8
+     "F-16C Viper": 14.0
     },
     "by_map": {
-     "SinaiMap": 11.7,
+     "SinaiMap": 11.8,
      "Caucasus": 2.2
     },
     "flights": 68,
@@ -8489,7 +8489,7 @@
    },
    "rank_order": 11,
    "active_days": 10,
-   "active_hours": 5.9,
+   "active_hours": 6.0,
    "active_sorties": 7,
    "active_ops": 8,
    "last_active": "2026-12-12",
@@ -8892,12 +8892,12 @@
     }
    ],
    "logbook": {
-    "hours": 14.7,
+    "hours": 14.9,
     "by_aircraft": {
-     "F/A-18C Hornet": 14.7
+     "F/A-18C Hornet": 14.9
     },
     "by_map": {
-     "SinaiMap": 10.2,
+     "SinaiMap": 10.4,
      "Caucasus": 3.6,
      "?": 0.9
     },
