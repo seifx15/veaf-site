@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T20:55:33+00:00",
+ "generated": "2026-12-14T20:56:37+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -1947,8 +1947,8 @@
    "rank_order": 6,
    "active_days": 6,
    "active_hours": 3.8,
-   "active_sorties": 21,
-   "active_ops": 4,
+   "active_sorties": 20,
+   "active_ops": 5,
    "last_active": "2026-12-14",
    "photo": "",
    "patches": [],
@@ -2641,12 +2641,12 @@
      "F-15E Strike Eagle": 0.2
     },
     "by_map": {
-     "SinaiMap": 6.2,
+     "SinaiMap": 6.3,
      "?": 0.8,
      "Caucasus": 0.8
     },
     "flights": 41,
-    "sorties": 27,
+    "sorties": 26,
     "landings": 5,
     "landing_grades": {
      "A": 3,
@@ -2669,6 +2669,10 @@
      "AIM_9": {
       "shots": 12,
       "hits": 9
+     },
+     "BDU_50LD": {
+      "shots": 6,
+      "hits": 0
      },
      "AGM_65D": {
       "shots": 1,
