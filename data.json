@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T23:45:09+00:00",
+ "generated": "2026-12-15T23:46:10+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -1090,7 +1090,7 @@
      "Caucasus": 1.8,
      "?": 1.2
     },
-    "flights": 57,
+    "flights": 58,
     "sorties": 31,
     "landings": 4,
     "landing_grades": {
@@ -1138,7 +1138,7 @@
    },
    "rank_order": 3,
    "active_days": 4,
-   "active_hours": 2.6,
+   "active_hours": 2.7,
    "active_sorties": 26,
    "active_ops": 5,
    "last_active": "2026-12-15",
@@ -1160,8 +1160,8 @@
    "joined": "2026-07-28",
    "aircraft": [
     "F-16C Viper",
-    "F-15C",
-    "F/A-18C Hornet"
+    "F/A-18C Hornet",
+    "F-15C"
    ],
    "bio": "",
    "missions": 3,
@@ -1282,7 +1282,7 @@
     }
    ],
    "logbook": {
-    "hours": 2.6,
+    "hours": 2.7,
     "by_aircraft": {
      "F/A-18C Hornet": 1.0,
      "F-15C": 0.9,
@@ -1292,7 +1292,7 @@
      "Caucasus": 2.1,
      "SinaiMap": 0.5
     },
-    "flights": 42,
+    "flights": 43,
     "sorties": 26,
     "landings": 0,
     "landing_grades": {},
@@ -1301,9 +1301,9 @@
     "aar_fills": 0,
     "air_kills": 24,
     "ground_kills": 0,
-    "deaths": 30,
+    "deaths": 31,
     "ejections": 0,
-    "kd": 0.8,
+    "kd": 0.77,
     "weapons": {
      "AIM_120C": {
       "shots": 74,
@@ -6123,7 +6123,7 @@
     "aar_fills": 3,
     "air_kills": 19,
     "ground_kills": 1,
-    "deaths": 55,
+    "deaths": 56,
     "ejections": 0,
     "kd": 0.36,
     "weapons": {
@@ -7322,9 +7322,9 @@
     "aar_fills": 0,
     "air_kills": 2,
     "ground_kills": 0,
-    "deaths": 3,
+    "deaths": 4,
     "ejections": 0,
-    "kd": 0.67,
+    "kd": 0.5,
     "weapons": {
      "AIM_120C": {
       "shots": 18,
@@ -8375,7 +8375,7 @@
     "by_map": {
      "Caucasus": 2.2
     },
-    "flights": 37,
+    "flights": 38,
     "sorties": 29,
     "landings": 0,
     "landing_grades": {},
@@ -9979,9 +9979,9 @@
     },
     "by_map": {
      "SinaiMap": 5.5,
-     "Caucasus": 0.6
+     "Caucasus": 0.7
     },
-    "flights": 54,
+    "flights": 55,
     "sorties": 26,
     "landings": 6,
     "landing_grades": {
