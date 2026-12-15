@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T22:33:28+00:00",
+ "generated": "2026-12-15T22:34:32+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -1140,7 +1140,7 @@
    "active_days": 4,
    "active_hours": 1.7,
    "active_sorties": 15,
-   "active_ops": 4,
+   "active_ops": 5,
    "last_active": "2026-12-15",
    "photo": "",
    "patches": [],
@@ -1292,7 +1292,7 @@
      "Caucasus": 1.2,
      "SinaiMap": 0.5
     },
-    "flights": 30,
+    "flights": 32,
     "sorties": 15,
     "landings": 0,
     "landing_grades": {},
@@ -2647,7 +2647,7 @@
      "Caucasus": 1.1,
      "?": 0.8
     },
-    "flights": 46,
+    "flights": 47,
     "sorties": 30,
     "landings": 6,
     "landing_grades": {
@@ -5107,7 +5107,7 @@
      "SinaiMap": 5.5,
      "Caucasus": 1.8
     },
-    "flights": 24,
+    "flights": 26,
     "sorties": 22,
     "landings": 5,
     "landing_grades": {
@@ -6109,7 +6109,7 @@
      "SinaiMap": 13.0,
      "Caucasus": 2.3
     },
-    "flights": 73,
+    "flights": 74,
     "sorties": 43,
     "landings": 7,
     "landing_grades": {
@@ -8237,7 +8237,7 @@
    },
    "rank_order": 10,
    "active_days": 3,
-   "active_hours": 1.5,
+   "active_hours": 1.6,
    "active_sorties": 20,
    "active_ops": 3,
    "last_active": "2026-12-15",
@@ -8338,14 +8338,14 @@
     }
    ],
    "logbook": {
-    "hours": 1.5,
+    "hours": 1.6,
     "by_aircraft": {
-     "F-16C Viper": 1.5
+     "F-16C Viper": 1.6
     },
     "by_map": {
-     "Caucasus": 1.5
+     "Caucasus": 1.6
     },
-    "flights": 23,
+    "flights": 24,
     "sorties": 20,
     "landings": 0,
     "landing_grades": {},
@@ -9724,7 +9724,7 @@
    "rank_order": 11,
    "active_days": 8,
    "active_hours": 5.6,
-   "active_sorties": 16,
+   "active_sorties": 17,
    "active_ops": 10,
    "last_active": "2026-12-15",
    "photo": "",
@@ -9948,10 +9948,11 @@
      "F-16C Viper": 5.6
     },
     "by_map": {
-     "SinaiMap": 5.5
+     "SinaiMap": 5.5,
+     "Caucasus": 0.1
     },
     "flights": 44,
-    "sorties": 16,
+    "sorties": 17,
     "landings": 6,
     "landing_grades": {
      "A": 2,
