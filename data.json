@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T22:50:25+00:00",
+ "generated": "2026-12-15T22:51:30+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -1292,7 +1292,7 @@
      "Caucasus": 1.4,
      "SinaiMap": 0.5
     },
-    "flights": 34,
+    "flights": 35,
     "sorties": 19,
     "landings": 0,
     "landing_grades": {},
@@ -2637,7 +2637,7 @@
     }
    ],
    "logbook": {
-    "hours": 8.5,
+    "hours": 8.6,
     "by_aircraft": {
      "F-16C Viper": 8.3,
      "F-15E Strike Eagle": 0.2
@@ -2647,7 +2647,7 @@
      "Caucasus": 1.4,
      "?": 0.8
     },
-    "flights": 49,
+    "flights": 50,
     "sorties": 34,
     "landings": 6,
     "landing_grades": {
@@ -2660,9 +2660,9 @@
     "aar_fills": 0,
     "air_kills": 14,
     "ground_kills": 1,
-    "deaths": 34,
+    "deaths": 35,
     "ejections": 0,
-    "kd": 0.44,
+    "kd": 0.43,
     "weapons": {
      "AIM_120C": {
       "shots": 40,
@@ -5120,9 +5120,9 @@
     "aar_fills": 6,
     "air_kills": 3,
     "ground_kills": 11,
-    "deaths": 8,
+    "deaths": 9,
     "ejections": 0,
-    "kd": 1.75,
+    "kd": 1.56,
     "weapons": {
      "AIM_120C": {
       "shots": 33,
@@ -6109,7 +6109,7 @@
      "SinaiMap": 13.0,
      "Caucasus": 2.5
     },
-    "flights": 76,
+    "flights": 77,
     "sorties": 46,
     "landings": 7,
     "landing_grades": {
@@ -8345,7 +8345,7 @@
     "by_map": {
      "Caucasus": 1.8
     },
-    "flights": 26,
+    "flights": 27,
     "sorties": 23,
     "landings": 0,
     "landing_grades": {},
