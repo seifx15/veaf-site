@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T23:42:59+00:00",
+ "generated": "2026-12-15T23:44:03+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -1102,9 +1102,9 @@
     "aar_fills": 1,
     "air_kills": 26,
     "ground_kills": 9,
-    "deaths": 23,
+    "deaths": 24,
     "ejections": 0,
-    "kd": 1.52,
+    "kd": 1.46,
     "weapons": {
      "AIM_120C": {
       "shots": 63,
@@ -6101,13 +6101,13 @@
     }
    ],
    "logbook": {
-    "hours": 15.9,
+    "hours": 16.0,
     "by_aircraft": {
-     "F-16C Viper": 15.9
+     "F-16C Viper": 16.0
     },
     "by_map": {
      "SinaiMap": 13.0,
-     "Caucasus": 2.9
+     "Caucasus": 3.0
     },
     "flights": 85,
     "sorties": 52,
