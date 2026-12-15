@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T23:18:41+00:00",
+ "generated": "2026-12-15T23:19:43+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -1090,7 +1090,7 @@
      "Caucasus": 1.5,
      "?": 1.2
     },
-    "flights": 53,
+    "flights": 54,
     "sorties": 27,
     "landings": 4,
     "landing_grades": {
@@ -1292,7 +1292,7 @@
      "Caucasus": 1.7,
      "SinaiMap": 0.5
     },
-    "flights": 38,
+    "flights": 39,
     "sorties": 22,
     "landings": 0,
     "landing_grades": {},
@@ -2647,7 +2647,7 @@
      "Caucasus": 1.5,
      "?": 0.8
     },
-    "flights": 54,
+    "flights": 55,
     "sorties": 36,
     "landings": 6,
     "landing_grades": {
@@ -6109,7 +6109,7 @@
      "SinaiMap": 13.0,
      "Caucasus": 2.6
     },
-    "flights": 81,
+    "flights": 82,
     "sorties": 48,
     "landings": 7,
     "landing_grades": {
@@ -7313,7 +7313,7 @@
     "by_map": {
      "Caucasus": 0.1
     },
-    "flights": 3,
+    "flights": 4,
     "sorties": 3,
     "landings": 0,
     "landing_grades": {},
@@ -8267,7 +8267,7 @@
    },
    "rank_order": 10,
    "active_days": 3,
-   "active_hours": 2.0,
+   "active_hours": 2.1,
    "active_sorties": 26,
    "active_ops": 3,
    "last_active": "2026-12-15",
@@ -8368,29 +8368,29 @@
     }
    ],
    "logbook": {
-    "hours": 2.0,
+    "hours": 2.1,
     "by_aircraft": {
-     "F-16C Viper": 2.0
+     "F-16C Viper": 2.1
     },
     "by_map": {
-     "Caucasus": 2.0
+     "Caucasus": 2.1
     },
-    "flights": 31,
+    "flights": 32,
     "sorties": 26,
     "landings": 0,
     "landing_grades": {},
     "landing_avg": null,
     "traps": 0,
     "aar_fills": 0,
-    "air_kills": 27,
+    "air_kills": 28,
     "ground_kills": 0,
-    "deaths": 18,
+    "deaths": 19,
     "ejections": 0,
-    "kd": 1.5,
+    "kd": 1.47,
     "weapons": {
      "AIM_120C": {
-      "shots": 79,
-      "hits": 36
+      "shots": 80,
+      "hits": 37
      }
     },
     "first": "2026-11-26",
@@ -9981,7 +9981,7 @@
      "SinaiMap": 5.5,
      "Caucasus": 0.4
     },
-    "flights": 50,
+    "flights": 51,
     "sorties": 22,
     "landings": 6,
     "landing_grades": {
