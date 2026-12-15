@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T22:27:06+00:00",
+ "generated": "2026-12-15T22:28:11+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -1160,7 +1160,8 @@
    "joined": "2026-07-28",
    "aircraft": [
     "F-16C Viper",
-    "F/A-18C Hornet"
+    "F/A-18C Hornet",
+    "F-15C"
    ],
    "bio": "",
    "missions": 3,
@@ -1290,7 +1291,7 @@
      "Caucasus": 1.1,
      "SinaiMap": 0.5
     },
-    "flights": 28,
+    "flights": 29,
     "sorties": 14,
     "landings": 0,
     "landing_grades": {},
@@ -1313,7 +1314,7 @@
      }
     },
     "first": "2026-11-26",
-    "last": "2026-12-14"
+    "last": "2026-12-15"
    }
   },
   {
@@ -4799,11 +4800,11 @@
     "insignia": "𓅪☆☆"
    },
    "rank_order": 9,
-   "active_days": 6,
+   "active_days": 7,
    "active_hours": 5.2,
-   "active_sorties": 18,
-   "active_ops": 8,
-   "last_active": "2026-11-30",
+   "active_sorties": 19,
+   "active_ops": 9,
+   "last_active": "2026-12-15",
    "photo": "https://veaf-app.veaf-2ff4d6.workers.dev/photo/P_031fcc77ecae?v=1795571916",
    "patches": [],
    "squadron": "262 TFW",
@@ -5106,7 +5107,7 @@
      "Caucasus": 1.7
     },
     "flights": 23,
-    "sorties": 20,
+    "sorties": 21,
     "landings": 5,
     "landing_grades": {
      "A": 3,
@@ -6126,7 +6127,7 @@
     "kd": 0.38,
     "weapons": {
      "AIM_120C": {
-      "shots": 65,
+      "shots": 66,
       "hits": 18
      },
      "AIM_9": {
@@ -8234,11 +8235,11 @@
     "insignia": "𓅪☆"
    },
    "rank_order": 10,
-   "active_days": 2,
-   "active_hours": 1.4,
-   "active_sorties": 19,
+   "active_days": 3,
+   "active_hours": 1.5,
+   "active_sorties": 20,
    "active_ops": 3,
-   "last_active": "2026-12-14",
+   "last_active": "2026-12-15",
    "photo": "",
    "patches": [],
    "squadron": "",
@@ -8336,15 +8337,15 @@
     }
    ],
    "logbook": {
-    "hours": 1.4,
+    "hours": 1.5,
     "by_aircraft": {
-     "F-16C Viper": 1.4
+     "F-16C Viper": 1.5
     },
     "by_map": {
-     "Caucasus": 1.4
+     "Caucasus": 1.5
     },
     "flights": 22,
-    "sorties": 19,
+    "sorties": 20,
     "landings": 0,
     "landing_grades": {},
     "landing_avg": null,
@@ -8357,7 +8358,7 @@
     "kd": 1.0,
     "weapons": {
      "AIM_120C": {
-      "shots": 54,
+      "shots": 55,
       "hits": 26
      }
     },
@@ -9948,7 +9949,7 @@
     "by_map": {
      "SinaiMap": 5.5
     },
-    "flights": 42,
+    "flights": 43,
     "sorties": 15,
     "landings": 6,
     "landing_grades": {
@@ -9979,7 +9980,7 @@
      }
     },
     "first": "2026-11-17",
-    "last": "2026-12-14"
+    "last": "2026-12-15"
    }
   },
   {
