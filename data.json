@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T22:52:34+00:00",
+ "generated": "2026-12-15T22:53:40+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -1289,7 +1289,7 @@
      "F-15C": 0.3
     },
     "by_map": {
-     "Caucasus": 1.4,
+     "Caucasus": 1.5,
      "SinaiMap": 0.5
     },
     "flights": 35,
@@ -9724,7 +9724,7 @@
    "rank_order": 11,
    "active_days": 8,
    "active_hours": 5.8,
-   "active_sorties": 20,
+   "active_sorties": 21,
    "active_ops": 10,
    "last_active": "2026-12-15",
    "photo": "",
@@ -9952,7 +9952,7 @@
      "Caucasus": 0.3
     },
     "flights": 48,
-    "sorties": 20,
+    "sorties": 21,
     "landings": 6,
     "landing_grades": {
      "A": 2,
