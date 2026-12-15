@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T23:13:23+00:00",
+ "generated": "2026-12-15T23:14:28+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -1138,7 +1138,7 @@
    },
    "rank_order": 3,
    "active_days": 4,
-   "active_hours": 2.1,
+   "active_hours": 2.2,
    "active_sorties": 22,
    "active_ops": 5,
    "last_active": "2026-12-15",
@@ -1282,7 +1282,7 @@
     }
    ],
    "logbook": {
-    "hours": 2.1,
+    "hours": 2.2,
     "by_aircraft": {
      "F/A-18C Hornet": 1.0,
      "F-16C Viper": 0.8,
@@ -4804,7 +4804,7 @@
    "active_days": 7,
    "active_hours": 5.6,
    "active_sorties": 24,
-   "active_ops": 9,
+   "active_ops": 10,
    "last_active": "2026-12-15",
    "photo": "https://veaf-app.veaf-2ff4d6.workers.dev/photo/P_031fcc77ecae?v=1795571916",
    "patches": [],
@@ -5120,12 +5120,12 @@
     "aar_fills": 6,
     "air_kills": 3,
     "ground_kills": 11,
-    "deaths": 9,
+    "deaths": 10,
     "ejections": 0,
-    "kd": 1.56,
+    "kd": 1.4,
     "weapons": {
      "AIM_120C": {
-      "shots": 33,
+      "shots": 34,
       "hits": 9
      },
      "AGM_65D": {
@@ -6128,7 +6128,7 @@
     "kd": 0.35,
     "weapons": {
      "AIM_120C": {
-      "shots": 74,
+      "shots": 75,
       "hits": 21
      },
      "AIM_9": {
