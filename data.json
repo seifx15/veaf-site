@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T23:47:09+00:00",
+ "generated": "2026-12-15T23:48:12+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -1107,7 +1107,7 @@
     "kd": 1.46,
     "weapons": {
      "AIM_120C": {
-      "shots": 63,
+      "shots": 66,
       "hits": 25
      },
      "HYDRA_70_MK5": {
@@ -1160,8 +1160,8 @@
    "joined": "2026-07-28",
    "aircraft": [
     "F-16C Viper",
-    "F/A-18C Hornet",
-    "F-15C"
+    "F-15C",
+    "F/A-18C Hornet"
    ],
    "bio": "",
    "missions": 3,
@@ -1299,15 +1299,15 @@
     "landing_avg": null,
     "traps": 0,
     "aar_fills": 0,
-    "air_kills": 24,
+    "air_kills": 25,
     "ground_kills": 0,
     "deaths": 31,
     "ejections": 0,
-    "kd": 0.77,
+    "kd": 0.81,
     "weapons": {
      "AIM_120C": {
-      "shots": 74,
-      "hits": 26
+      "shots": 79,
+      "hits": 28
      },
      "AIM_9": {
       "shots": 24,
@@ -2658,15 +2658,15 @@
     "landing_avg": 84,
     "traps": 0,
     "aar_fills": 0,
-    "air_kills": 17,
+    "air_kills": 18,
     "ground_kills": 1,
     "deaths": 39,
     "ejections": 0,
-    "kd": 0.46,
+    "kd": 0.49,
     "weapons": {
      "AIM_120C": {
-      "shots": 58,
-      "hits": 20
+      "shots": 59,
+      "hits": 21
      },
      "AIM_9": {
       "shots": 12,
@@ -6128,8 +6128,8 @@
     "kd": 0.36,
     "weapons": {
      "AIM_120C": {
-      "shots": 82,
-      "hits": 25
+      "shots": 84,
+      "hits": 26
      },
      "AIM_9": {
       "shots": 33,
@@ -7320,15 +7320,15 @@
     "landing_avg": null,
     "traps": 0,
     "aar_fills": 0,
-    "air_kills": 2,
+    "air_kills": 3,
     "ground_kills": 0,
     "deaths": 4,
     "ejections": 0,
-    "kd": 0.5,
+    "kd": 0.75,
     "weapons": {
      "AIM_120C": {
-      "shots": 18,
-      "hits": 5
+      "shots": 23,
+      "hits": 7
      }
     },
     "first": "2026-12-15",
@@ -8382,15 +8382,15 @@
     "landing_avg": null,
     "traps": 0,
     "aar_fills": 0,
-    "air_kills": 29,
+    "air_kills": 30,
     "ground_kills": 0,
     "deaths": 21,
     "ejections": 0,
-    "kd": 1.38,
+    "kd": 1.43,
     "weapons": {
      "AIM_120C": {
-      "shots": 82,
-      "hits": 38
+      "shots": 85,
+      "hits": 39
      }
     },
     "first": "2026-11-26",
@@ -9999,7 +9999,7 @@
     "kd": 1.14,
     "weapons": {
      "AIM_120C": {
-      "shots": 49,
+      "shots": 51,
       "hits": 14
      },
      "AGM_88": {
