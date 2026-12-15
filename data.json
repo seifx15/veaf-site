@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T23:11:19+00:00",
+ "generated": "2026-12-15T23:12:24+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -70,11 +70,11 @@
     "insignia": "⚔︎☆☆𖤍"
    },
    "rank_order": 1,
-   "active_days": 11,
+   "active_days": 12,
    "active_hours": 6.1,
-   "active_sorties": 13,
+   "active_sorties": 14,
    "active_ops": 12,
-   "last_active": "2026-12-14",
+   "last_active": "2026-12-15",
    "photo": "https://veaf-app.veaf-2ff4d6.workers.dev/photo/P_20260708193733_285?v=1794279024",
    "patches": [],
    "squadron": "EFWS \"THE MASTERS\"",
@@ -1091,7 +1091,7 @@
      "?": 1.2
     },
     "flights": 53,
-    "sorties": 26,
+    "sorties": 27,
     "landings": 4,
     "landing_grades": {
      "B": 3,
@@ -1139,7 +1139,7 @@
    "rank_order": 3,
    "active_days": 4,
    "active_hours": 2.1,
-   "active_sorties": 21,
+   "active_sorties": 22,
    "active_ops": 5,
    "last_active": "2026-12-15",
    "photo": "",
@@ -1293,7 +1293,7 @@
      "SinaiMap": 0.5
     },
     "flights": 38,
-    "sorties": 21,
+    "sorties": 22,
     "landings": 0,
     "landing_grades": {},
     "landing_avg": null,
@@ -2637,7 +2637,7 @@
     }
    ],
    "logbook": {
-    "hours": 8.6,
+    "hours": 8.7,
     "by_aircraft": {
      "F-16C Viper": 8.4,
      "F-15E Strike Eagle": 0.2
@@ -2647,7 +2647,7 @@
      "Caucasus": 1.5,
      "?": 0.8
     },
-    "flights": 51,
+    "flights": 53,
     "sorties": 35,
     "landings": 6,
     "landing_grades": {
@@ -5105,9 +5105,9 @@
     },
     "by_map": {
      "SinaiMap": 5.5,
-     "Caucasus": 2.0
+     "Caucasus": 2.1
     },
-    "flights": 28,
+    "flights": 29,
     "sorties": 25,
     "landings": 5,
     "landing_grades": {
@@ -6101,15 +6101,15 @@
     }
    ],
    "logbook": {
-    "hours": 15.5,
+    "hours": 15.6,
     "by_aircraft": {
-     "F-16C Viper": 15.5
+     "F-16C Viper": 15.6
     },
     "by_map": {
      "SinaiMap": 13.0,
      "Caucasus": 2.6
     },
-    "flights": 80,
+    "flights": 81,
     "sorties": 47,
     "landings": 7,
     "landing_grades": {
@@ -7271,7 +7271,7 @@
    },
    "rank_order": 10,
    "active_days": 1,
-   "active_hours": 0.0,
+   "active_hours": 0.1,
    "active_sorties": 2,
    "active_ops": 1,
    "last_active": "2026-12-15",
@@ -7306,10 +7306,14 @@
    "courses": [],
    "history": [],
    "logbook": {
-    "hours": 0.0,
-    "by_aircraft": {},
-    "by_map": {},
-    "flights": 3,
+    "hours": 0.1,
+    "by_aircraft": {
+     "F-16C Viper": 0.1
+    },
+    "by_map": {
+     "Caucasus": 0.1
+    },
+    "flights": 4,
     "sorties": 2,
     "landings": 0,
     "landing_grades": {},
@@ -8259,7 +8263,7 @@
    "rank_order": 10,
    "active_days": 3,
    "active_hours": 1.9,
-   "active_sorties": 25,
+   "active_sorties": 26,
    "active_ops": 3,
    "last_active": "2026-12-15",
    "photo": "",
@@ -8367,7 +8371,7 @@
      "Caucasus": 1.9
     },
     "flights": 31,
-    "sorties": 25,
+    "sorties": 26,
     "landings": 0,
     "landing_grades": {},
     "landing_avg": null,
@@ -9972,7 +9976,7 @@
      "SinaiMap": 5.5,
      "Caucasus": 0.3
     },
-    "flights": 49,
+    "flights": 50,
     "sorties": 21,
     "landings": 6,
     "landing_grades": {
