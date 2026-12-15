@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T23:25:55+00:00",
+ "generated": "2026-12-15T23:26:55+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -1138,7 +1138,7 @@
    },
    "rank_order": 3,
    "active_days": 4,
-   "active_hours": 2.3,
+   "active_hours": 2.4,
    "active_sorties": 23,
    "active_ops": 5,
    "last_active": "2026-12-15",
@@ -1282,7 +1282,7 @@
     }
    ],
    "logbook": {
-    "hours": 2.3,
+    "hours": 2.4,
     "by_aircraft": {
      "F/A-18C Hornet": 1.0,
      "F-16C Viper": 0.8,
@@ -6123,9 +6123,9 @@
     "aar_fills": 3,
     "air_kills": 17,
     "ground_kills": 1,
-    "deaths": 52,
+    "deaths": 53,
     "ejections": 0,
-    "kd": 0.35,
+    "kd": 0.34,
     "weapons": {
      "AIM_120C": {
       "shots": 75,
@@ -7271,7 +7271,7 @@
    },
    "rank_order": 10,
    "active_days": 1,
-   "active_hours": 0.2,
+   "active_hours": 0.3,
    "active_sorties": 4,
    "active_ops": 1,
    "last_active": "2026-12-15",
@@ -7306,12 +7306,12 @@
    "courses": [],
    "history": [],
    "logbook": {
-    "hours": 0.2,
+    "hours": 0.3,
     "by_aircraft": {
-     "F-16C Viper": 0.2
+     "F-16C Viper": 0.3
     },
     "by_map": {
-     "Caucasus": 0.2
+     "Caucasus": 0.3
     },
     "flights": 4,
     "sorties": 4,
