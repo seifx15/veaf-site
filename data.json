@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T23:29:02+00:00",
+ "generated": "2026-12-15T23:30:09+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -71,7 +71,7 @@
    },
    "rank_order": 1,
    "active_days": 12,
-   "active_hours": 6.2,
+   "active_hours": 6.3,
    "active_sorties": 16,
    "active_ops": 12,
    "last_active": "2026-12-15",
@@ -1100,15 +1100,15 @@
     "landing_avg": 85,
     "traps": 0,
     "aar_fills": 1,
-    "air_kills": 25,
+    "air_kills": 26,
     "ground_kills": 9,
     "deaths": 22,
     "ejections": 0,
-    "kd": 1.55,
+    "kd": 1.59,
     "weapons": {
      "AIM_120C": {
-      "shots": 55,
-      "hits": 22
+      "shots": 58,
+      "hits": 23
      },
      "HYDRA_70_MK5": {
       "shots": 38,
@@ -1299,15 +1299,15 @@
     "landing_avg": null,
     "traps": 0,
     "aar_fills": 0,
-    "air_kills": 19,
+    "air_kills": 21,
     "ground_kills": 0,
     "deaths": 28,
     "ejections": 0,
-    "kd": 0.68,
+    "kd": 0.75,
     "weapons": {
      "AIM_120C": {
-      "shots": 57,
-      "hits": 19
+      "shots": 64,
+      "hits": 22
      },
      "AIM_9": {
       "shots": 24,
@@ -2665,8 +2665,8 @@
     "kd": 0.46,
     "weapons": {
      "AIM_120C": {
-      "shots": 47,
-      "hits": 17
+      "shots": 50,
+      "hits": 18
      },
      "AIM_9": {
       "shots": 12,
@@ -6101,9 +6101,9 @@
     }
    ],
    "logbook": {
-    "hours": 15.7,
+    "hours": 15.8,
     "by_aircraft": {
-     "F-16C Viper": 15.7
+     "F-16C Viper": 15.8
     },
     "by_map": {
      "SinaiMap": 13.0,
@@ -6121,15 +6121,15 @@
     "landing_avg": 84,
     "traps": 0,
     "aar_fills": 3,
-    "air_kills": 17,
+    "air_kills": 18,
     "ground_kills": 1,
     "deaths": 53,
     "ejections": 0,
-    "kd": 0.34,
+    "kd": 0.36,
     "weapons": {
      "AIM_120C": {
-      "shots": 75,
-      "hits": 21
+      "shots": 79,
+      "hits": 24
      },
      "AIM_9": {
       "shots": 33,
@@ -7322,13 +7322,13 @@
     "aar_fills": 0,
     "air_kills": 1,
     "ground_kills": 0,
-    "deaths": 1,
+    "deaths": 2,
     "ejections": 0,
-    "kd": 1.0,
+    "kd": 0.5,
     "weapons": {
      "AIM_120C": {
-      "shots": 5,
-      "hits": 3
+      "shots": 12,
+      "hits": 4
      }
     },
     "first": "2026-12-15",
@@ -8389,7 +8389,7 @@
     "kd": 1.47,
     "weapons": {
      "AIM_120C": {
-      "shots": 80,
+      "shots": 81,
       "hits": 37
      }
     },
@@ -9979,7 +9979,7 @@
     },
     "by_map": {
      "SinaiMap": 5.5,
-     "Caucasus": 0.5
+     "Caucasus": 0.6
     },
     "flights": 52,
     "sorties": 24,
@@ -9999,7 +9999,7 @@
     "kd": 1.32,
     "weapons": {
      "AIM_120C": {
-      "shots": 45,
+      "shots": 49,
       "hits": 14
      },
      "AGM_88": {
