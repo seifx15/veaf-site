@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T22:47:12+00:00",
+ "generated": "2026-12-15T22:48:16+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -1299,15 +1299,15 @@
     "landing_avg": null,
     "traps": 0,
     "aar_fills": 0,
-    "air_kills": 15,
+    "air_kills": 16,
     "ground_kills": 0,
     "deaths": 23,
     "ejections": 0,
-    "kd": 0.65,
+    "kd": 0.7,
     "weapons": {
      "AIM_120C": {
-      "shots": 44,
-      "hits": 12
+      "shots": 47,
+      "hits": 14
      },
      "AIM_9": {
       "shots": 24,
@@ -2665,7 +2665,7 @@
     "kd": 0.44,
     "weapons": {
      "AIM_120C": {
-      "shots": 39,
+      "shots": 40,
       "hits": 14
      },
      "AIM_9": {
@@ -5125,7 +5125,7 @@
     "kd": 1.75,
     "weapons": {
      "AIM_120C": {
-      "shots": 31,
+      "shots": 33,
       "hits": 9
      },
      "AGM_65D": {
@@ -6123,12 +6123,12 @@
     "aar_fills": 3,
     "air_kills": 17,
     "ground_kills": 1,
-    "deaths": 50,
+    "deaths": 51,
     "ejections": 0,
-    "kd": 0.36,
+    "kd": 0.35,
     "weapons": {
      "AIM_120C": {
-      "shots": 70,
+      "shots": 72,
       "hits": 20
      },
      "AIM_9": {
@@ -8237,7 +8237,7 @@
    },
    "rank_order": 10,
    "active_days": 3,
-   "active_hours": 1.7,
+   "active_hours": 1.8,
    "active_sorties": 23,
    "active_ops": 3,
    "last_active": "2026-12-15",
@@ -8338,12 +8338,12 @@
     }
    ],
    "logbook": {
-    "hours": 1.7,
+    "hours": 1.8,
     "by_aircraft": {
-     "F-16C Viper": 1.7
+     "F-16C Viper": 1.8
     },
     "by_map": {
-     "Caucasus": 1.7
+     "Caucasus": 1.8
     },
     "flights": 26,
     "sorties": 23,
@@ -8352,14 +8352,14 @@
     "landing_avg": null,
     "traps": 0,
     "aar_fills": 0,
-    "air_kills": 22,
+    "air_kills": 23,
     "ground_kills": 0,
     "deaths": 17,
     "ejections": 0,
-    "kd": 1.29,
+    "kd": 1.35,
     "weapons": {
      "AIM_120C": {
-      "shots": 66,
+      "shots": 68,
       "hits": 31
      }
     },
@@ -9723,7 +9723,7 @@
    },
    "rank_order": 11,
    "active_days": 8,
-   "active_hours": 5.7,
+   "active_hours": 5.8,
    "active_sorties": 20,
    "active_ops": 10,
    "last_active": "2026-12-15",
@@ -9943,9 +9943,9 @@
     }
    ],
    "logbook": {
-    "hours": 5.7,
+    "hours": 5.8,
     "by_aircraft": {
-     "F-16C Viper": 5.7
+     "F-16C Viper": 5.8
     },
     "by_map": {
      "SinaiMap": 5.5,
@@ -9962,15 +9962,15 @@
     "landing_avg": 84,
     "traps": 0,
     "aar_fills": 0,
-    "air_kills": 17,
+    "air_kills": 18,
     "ground_kills": 7,
     "deaths": 15,
     "ejections": 0,
-    "kd": 1.6,
+    "kd": 1.67,
     "weapons": {
      "AIM_120C": {
-      "shots": 38,
-      "hits": 13
+      "shots": 41,
+      "hits": 14
      },
      "AGM_88": {
       "shots": 21,
