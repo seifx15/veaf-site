@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T23:36:31+00:00",
+ "generated": "2026-12-15T23:37:36+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -1102,13 +1102,13 @@
     "aar_fills": 1,
     "air_kills": 26,
     "ground_kills": 9,
-    "deaths": 22,
+    "deaths": 23,
     "ejections": 0,
-    "kd": 1.59,
+    "kd": 1.52,
     "weapons": {
      "AIM_120C": {
-      "shots": 58,
-      "hits": 23
+      "shots": 61,
+      "hits": 24
      },
      "HYDRA_70_MK5": {
       "shots": 38,
@@ -1299,15 +1299,15 @@
     "landing_avg": null,
     "traps": 0,
     "aar_fills": 0,
-    "air_kills": 21,
+    "air_kills": 22,
     "ground_kills": 0,
     "deaths": 29,
     "ejections": 0,
-    "kd": 0.72,
+    "kd": 0.76,
     "weapons": {
      "AIM_120C": {
-      "shots": 64,
-      "hits": 22
+      "shots": 67,
+      "hits": 23
      },
      "AIM_9": {
       "shots": 24,
@@ -1948,7 +1948,7 @@
    },
    "rank_order": 6,
    "active_days": 7,
-   "active_hours": 4.8,
+   "active_hours": 4.9,
    "active_sorties": 33,
    "active_ops": 8,
    "last_active": "2026-12-15",
@@ -2644,7 +2644,7 @@
     },
     "by_map": {
      "SinaiMap": 6.3,
-     "Caucasus": 1.7,
+     "Caucasus": 1.8,
      "?": 0.8
     },
     "flights": 57,
@@ -2658,15 +2658,15 @@
     "landing_avg": 84,
     "traps": 0,
     "aar_fills": 0,
-    "air_kills": 16,
+    "air_kills": 17,
     "ground_kills": 1,
     "deaths": 38,
     "ejections": 0,
-    "kd": 0.45,
+    "kd": 0.47,
     "weapons": {
      "AIM_120C": {
-      "shots": 50,
-      "hits": 18
+      "shots": 56,
+      "hits": 20
      },
      "AIM_9": {
       "shots": 12,
@@ -6121,15 +6121,15 @@
     "landing_avg": 84,
     "traps": 0,
     "aar_fills": 3,
-    "air_kills": 18,
+    "air_kills": 19,
     "ground_kills": 1,
-    "deaths": 54,
+    "deaths": 55,
     "ejections": 0,
-    "kd": 0.35,
+    "kd": 0.36,
     "weapons": {
      "AIM_120C": {
-      "shots": 79,
-      "hits": 24
+      "shots": 81,
+      "hits": 25
      },
      "AIM_9": {
       "shots": 33,
@@ -7327,7 +7327,7 @@
     "kd": 0.5,
     "weapons": {
      "AIM_120C": {
-      "shots": 12,
+      "shots": 17,
       "hits": 4
      }
     },
