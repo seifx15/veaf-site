@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T22:54:15+00:00",
+ "generated": "2026-12-20T23:07:23+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -20791,6 +20791,28 @@
   }
  ],
  "scrims": [
+  {
+   "date": "2026-12-09",
+   "name": "TACT Friendly",
+   "opponent": "Mumblerines",
+   "type": "BVR",
+   "result": "Mumblerines 3-0",
+   "rounds": 3,
+   "kills_us": 1,
+   "kills_them": 12,
+   "pilots": []
+  },
+  {
+   "date": "2026-11-26",
+   "name": "TACT Friendly",
+   "opponent": "Task Force Trident | TFT",
+   "type": "BVR",
+   "result": "Task Force Trident | TFT 3-0",
+   "rounds": 3,
+   "kills_us": 6,
+   "kills_them": 12,
+   "pilots": []
+  },
   {
    "date": "2026-10-15",
    "name": "TACT Friendly",
