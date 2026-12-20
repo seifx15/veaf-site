@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T22:36:15+00:00",
+ "generated": "2026-12-20T22:54:15+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -20741,7 +20741,28 @@
    "brief": "",
    "card": {
     "mission_date": "2026-12-22",
-    "mission_time": "19:30"
+    "mission_time": "19:30",
+    "laser": "1688",
+    "freqs": [
+     {
+      "label": "CHECK-IN",
+      "mhz": ""
+     },
+     {
+      "label": "TACTICAL",
+      "mhz": ""
+     }
+    ],
+    "headings": [
+     {
+      "label": "PUSH",
+      "deg": ""
+     },
+     {
+      "label": "EGRESS",
+      "deg": ""
+     }
+    ]
    },
    "teams": [
     {
