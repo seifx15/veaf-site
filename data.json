@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T23:07:23+00:00",
+ "generated": "2026-12-20T23:08:23+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -20791,6 +20791,17 @@
   }
  ],
  "scrims": [
+  {
+   "date": "2026-12-20",
+   "name": "SATAC Friendly",
+   "opponent": "9g",
+   "type": "BVR",
+   "result": "3-0",
+   "rounds": 3,
+   "kills_us": 0,
+   "kills_them": 18,
+   "pilots": []
+  },
   {
    "date": "2026-12-09",
    "name": "TACT Friendly",
