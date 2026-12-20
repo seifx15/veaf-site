@@ -559,3 +559,6 @@ section.pushband { background: var(--panel); padding-block: 18px; }
   .top .wrap:has(.install-btn:not([hidden])) .brand small { display: none; }
   .top .wrap { gap: 12px; }
 }
+
+/* 9.0: the server runs another mission file than the operation's */
+.mission-warning{background:rgba(245,166,35,.12);border:1px solid rgba(245,166,35,.5);color:#f5c26b;border-radius:8px;padding:10px 14px;margin:10px 0 18px;font-size:.95rem}

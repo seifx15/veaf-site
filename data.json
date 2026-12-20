@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T23:30:44+00:00",
+ "generated": "2026-12-20T22:34:13+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -71,39 +71,26 @@
    },
    "rank_order": 1,
    "active_days": 11,
-   "active_hours": 6.1,
-   "active_sorties": 18,
-   "active_ops": 11,
+   "active_hours": 5.7,
+   "active_sorties": 13,
+   "active_ops": 10,
    "last_active": "2026-12-15",
    "photo": "https://veaf-app.veaf-2ff4d6.workers.dev/photo/P_20260708193733_285?v=1794279024",
    "patches": [],
    "squadron": "EFWS \"THE MASTERS\"",
-   "squadron_patch": "patches/SQ_SQ_50588de3e1ba-0d5d209c.png?v=1795713382",
+   "squadron_patch": "img/logo-192.png",
    "element": "EFWS \"BLACK ACES\"",
-   "element_patch": "patches/EL_SQ_50588de3e1ba-ca57eb8f.png?v=1795713381",
+   "element_patch": "",
    "also": [
     {
      "squadron": "201 AW AIRFORCE ACADEMY",
-     "squadron_patch": "patches/SQ_SQ_835054b42052-4741c4f4.png?v=1795713383",
+     "squadron_patch": "img/logo-192.png",
      "element": "28 SQUADRON",
      "element_patch": ""
     }
    ],
-   "former_element_patches": [
-    {
-     "name": "SILVER STARS AEROBATICS",
-     "squadron": "201 AW AIRFORCE ACADEMY",
-     "image": "patches/EL_SQ_835054b42052-39c66d8a.png?v=1795713381",
-     "until": "2026-11-26"
-    }
-   ],
-   "former_squadron_patches": [
-    {
-     "name": "272 TFW Jyanklis",
-     "image": "patches/SQ_SQ_20260616173911_72-4075ee9f.png?v=1795713382",
-     "until": "2026-11-24"
-    }
-   ],
+   "former_element_patches": [],
+   "former_squadron_patches": [],
    "joined": "2026-07-08",
    "aircraft": [
     "F-16C Viper"
@@ -1081,17 +1068,17 @@
     }
    ],
    "logbook": {
-    "hours": 14.1,
+    "hours": 13.7,
     "by_aircraft": {
-     "F-16C Viper": 14.1
+     "F-16C Viper": 13.7
     },
     "by_map": {
      "SinaiMap": 11.1,
-     "Caucasus": 1.8,
+     "Caucasus": 1.4,
      "?": 1.2
     },
-    "flights": 58,
-    "sorties": 32,
+    "flights": 51,
+    "sorties": 26,
     "landings": 4,
     "landing_grades": {
      "B": 3,
@@ -1100,15 +1087,15 @@
     "landing_avg": 85,
     "traps": 0,
     "aar_fills": 1,
-    "air_kills": 26,
+    "air_kills": 24,
     "ground_kills": 9,
-    "deaths": 24,
+    "deaths": 20,
     "ejections": 0,
-    "kd": 1.46,
+    "kd": 1.65,
     "weapons": {
      "AIM_120C": {
-      "shots": 66,
-      "hits": 25
+      "shots": 54,
+      "hits": 21
      },
      "HYDRA_70_MK5": {
       "shots": 38,
@@ -1124,7 +1111,7 @@
      }
     },
     "first": "2026-10-17",
-    "last": "2026-12-15"
+    "last": "2026-12-14"
    }
   },
   {
@@ -1140,7 +1127,7 @@
    "active_days": 4,
    "active_hours": 2.7,
    "active_sorties": 27,
-   "active_ops": 5,
+   "active_ops": 4,
    "last_active": "2026-12-15",
    "photo": "",
    "patches": [],
@@ -1150,18 +1137,12 @@
    "element_patch": "",
    "also": [],
    "former_element_patches": [],
-   "former_squadron_patches": [
-    {
-     "name": "272 TFW Jyanklis",
-     "image": "patches/SQ_SQ_20260616173911_72-4075ee9f.png?v=1795713382",
-     "until": "2026-11-24"
-    }
-   ],
+   "former_squadron_patches": [],
    "joined": "2026-07-28",
    "aircraft": [
     "F-16C Viper",
-    "F-15C",
-    "F/A-18C Hornet"
+    "F/A-18C Hornet",
+    "F-15C"
    ],
    "bio": "",
    "missions": 3,
@@ -1292,7 +1273,7 @@
      "Caucasus": 2.2,
      "SinaiMap": 0.5
     },
-    "flights": 43,
+    "flights": 42,
     "sorties": 27,
     "landings": 0,
     "landing_grades": {},
@@ -1341,13 +1322,7 @@
    "element_patch": "",
    "also": [],
    "former_element_patches": [],
-   "former_squadron_patches": [
-    {
-     "name": "272 TFW Jyanklis",
-     "image": "patches/SQ_SQ_20260616173911_72-4075ee9f.png?v=1795713382",
-     "until": "2026-11-24"
-    }
-   ],
+   "former_squadron_patches": [],
    "joined": "2026-07-08",
    "aircraft": [
     "F/A-18C Hornet",
@@ -1950,23 +1925,17 @@
    "active_days": 7,
    "active_hours": 4.9,
    "active_sorties": 34,
-   "active_ops": 8,
+   "active_ops": 7,
    "last_active": "2026-12-15",
    "photo": "",
    "patches": [],
    "squadron": "262 TFW",
-   "squadron_patch": "patches/SQ_SQ_285ab6b262cb-77172fe3.png?v=1795713382",
+   "squadron_patch": "img/logo-192.png",
    "element": "64 TFS \"TIGERS\"",
-   "element_patch": "patches/EL_SQ_285ab6b262cb-4dd701ff.png?v=1795713380",
+   "element_patch": "",
    "also": [],
    "former_element_patches": [],
-   "former_squadron_patches": [
-    {
-     "name": "272 TFW Jyanklis",
-     "image": "patches/SQ_SQ_20260616173911_72-4075ee9f.png?v=1795713382",
-     "until": "2026-11-24"
-    }
-   ],
+   "former_squadron_patches": [],
    "joined": "2026-07-08",
    "aircraft": [
     "F-16C Viper",
@@ -2647,7 +2616,7 @@
      "Caucasus": 1.8,
      "?": 0.8
     },
-    "flights": 58,
+    "flights": 57,
     "sorties": 40,
     "landings": 6,
     "landing_grades": {
@@ -2708,13 +2677,7 @@
    "element_patch": "",
    "also": [],
    "former_element_patches": [],
-   "former_squadron_patches": [
-    {
-     "name": "272 TFW Jyanklis",
-     "image": "patches/SQ_SQ_20260616173911_72-4075ee9f.png?v=1795713382",
-     "until": "2026-11-24"
-    }
-   ],
+   "former_squadron_patches": [],
    "joined": "2026-07-08",
    "aircraft": [],
    "bio": "",
@@ -2962,9 +2925,9 @@
    "photo": "",
    "patches": [],
    "squadron": "242 TFW",
-   "squadron_patch": "patches/SQ_SQ_3a3d5fccee50-16097107.png?v=1795713382",
+   "squadron_patch": "img/logo-192.png",
    "element": "68 TFS \"DRAGONS\"",
-   "element_patch": "patches/EL_SQ_3a3d5fccee50-ba8695e9.png?v=1795713381",
+   "element_patch": "",
    "also": [],
    "former_element_patches": [],
    "former_squadron_patches": [],
@@ -3242,18 +3205,12 @@
    "photo": "",
    "patches": [],
    "squadron": "292 TFW \"EGYPT SNIPER\"",
-   "squadron_patch": "patches/SQ_SQ_a134c142b01c-6d92dcc5.png?v=1795713383",
+   "squadron_patch": "img/logo-192.png",
    "element": "97 TFS \"PHARAOHS\"",
-   "element_patch": "patches/EL_SQ_a134c142b01c-7e8fbe20.png?v=1795713382",
+   "element_patch": "",
    "also": [],
    "former_element_patches": [],
-   "former_squadron_patches": [
-    {
-     "name": "272 TFW Jyanklis",
-     "image": "patches/SQ_SQ_20260616173911_72-4075ee9f.png?v=1795713382",
-     "until": "2026-11-24"
-    }
-   ],
+   "former_squadron_patches": [],
    "joined": "2026-07-08",
    "aircraft": [
     "F-16C Viper"
@@ -3654,30 +3611,12 @@
    "photo": "",
    "patches": [],
    "squadron": "272 TFW",
-   "squadron_patch": "patches/SQ_SQ_46124a9f2a37-d96e619e.png?v=1795713382",
+   "squadron_patch": "img/logo-192.png",
    "element": "75 TFS \"VIPERS\"",
-   "element_patch": "patches/EL_SQ_46124a9f2a37-4033ef39.png?v=1795713381",
+   "element_patch": "",
    "also": [],
-   "former_element_patches": [
-    {
-     "name": "68 TFS \"DRAGONS\"",
-     "squadron": "242 TFW",
-     "image": "patches/EL_SQ_3a3d5fccee50-ba8695e9.png?v=1795713381",
-     "until": "2026-11-26"
-    }
-   ],
-   "former_squadron_patches": [
-    {
-     "name": "242 TFW",
-     "image": "patches/SQ_SQ_3a3d5fccee50-16097107.png?v=1795713382",
-     "until": "2026-11-26"
-    },
-    {
-     "name": "272 TFW Jyanklis",
-     "image": "patches/SQ_SQ_20260616173911_72-4075ee9f.png?v=1795713382",
-     "until": "2026-11-24"
-    }
-   ],
+   "former_element_patches": [],
+   "former_squadron_patches": [],
    "joined": "2026-07-08",
    "aircraft": [
     "F-16C Viper"
@@ -4565,13 +4504,7 @@
    "element_patch": "",
    "also": [],
    "former_element_patches": [],
-   "former_squadron_patches": [
-    {
-     "name": "272 TFW Jyanklis",
-     "image": "patches/SQ_SQ_20260616173911_72-4075ee9f.png?v=1795713382",
-     "until": "2026-11-24"
-    }
-   ],
+   "former_squadron_patches": [],
    "joined": "2026-09-25",
    "aircraft": [],
    "bio": "",
@@ -4803,13 +4736,13 @@
    "rank_order": 9,
    "active_days": 6,
    "active_hours": 4.8,
-   "active_sorties": 22,
-   "active_ops": 9,
+   "active_sorties": 21,
+   "active_ops": 8,
    "last_active": "2026-12-15",
    "photo": "https://veaf-app.veaf-2ff4d6.workers.dev/photo/P_031fcc77ecae?v=1795571916",
    "patches": [],
    "squadron": "262 TFW",
-   "squadron_patch": "patches/SQ_SQ_285ab6b262cb-77172fe3.png?v=1795713382",
+   "squadron_patch": "img/logo-192.png",
    "element": "",
    "element_patch": "",
    "also": [],
@@ -5099,16 +5032,16 @@
     }
    ],
    "logbook": {
-    "hours": 7.6,
+    "hours": 7.5,
     "by_aircraft": {
-     "F-16C Viper": 7.6
+     "F-16C Viper": 7.5
     },
     "by_map": {
      "SinaiMap": 5.5,
-     "Caucasus": 2.1
+     "Caucasus": 2.0
     },
-    "flights": 29,
-    "sorties": 26,
+    "flights": 28,
+    "sorties": 25,
     "landings": 5,
     "landing_grades": {
      "A": 3,
@@ -5120,12 +5053,12 @@
     "aar_fills": 6,
     "air_kills": 3,
     "ground_kills": 11,
-    "deaths": 10,
+    "deaths": 9,
     "ejections": 0,
-    "kd": 1.4,
+    "kd": 1.56,
     "weapons": {
      "AIM_120C": {
-      "shots": 34,
+      "shots": 33,
       "hits": 9
      },
      "AGM_65D": {
@@ -5164,13 +5097,7 @@
    "element_patch": "",
    "also": [],
    "former_element_patches": [],
-   "former_squadron_patches": [
-    {
-     "name": "272 TFW Jyanklis",
-     "image": "patches/SQ_SQ_20260616173911_72-4075ee9f.png?v=1795713382",
-     "until": "2026-11-24"
-    }
-   ],
+   "former_squadron_patches": [],
    "joined": "2026-07-08",
    "aircraft": [
     "F-16C Viper"
@@ -5638,18 +5565,12 @@
    "photo": "",
    "patches": [],
    "squadron": "292 TFW \"EGYPT SNIPER\"",
-   "squadron_patch": "patches/SQ_SQ_a134c142b01c-6d92dcc5.png?v=1795713383",
+   "squadron_patch": "img/logo-192.png",
    "element": "97 TFS \"PHARAOHS\"",
-   "element_patch": "patches/EL_SQ_a134c142b01c-7e8fbe20.png?v=1795713382",
+   "element_patch": "",
    "also": [],
    "former_element_patches": [],
-   "former_squadron_patches": [
-    {
-     "name": "272 TFW Jyanklis",
-     "image": "patches/SQ_SQ_20260616173911_72-4075ee9f.png?v=1795713382",
-     "until": "2026-11-24"
-    }
-   ],
+   "former_squadron_patches": [],
    "joined": "2026-07-08",
    "aircraft": [
     "F-16C Viper"
@@ -7118,13 +7039,7 @@
    "element_patch": "",
    "also": [],
    "former_element_patches": [],
-   "former_squadron_patches": [
-    {
-     "name": "272 TFW Jyanklis",
-     "image": "patches/SQ_SQ_20260616173911_72-4075ee9f.png?v=1795713382",
-     "until": "2026-11-24"
-    }
-   ],
+   "former_squadron_patches": [],
    "joined": "2026-07-08",
    "aircraft": [],
    "bio": "",
@@ -7273,7 +7188,7 @@
    "active_days": 1,
    "active_hours": 0.5,
    "active_sorties": 7,
-   "active_ops": 1,
+   "active_ops": 0,
    "last_active": "2026-12-15",
    "photo": "",
    "patches": [],
@@ -7285,9 +7200,7 @@
    "former_element_patches": [],
    "former_squadron_patches": [],
    "joined": "2026-07-08",
-   "aircraft": [
-    "F-16C Viper"
-   ],
+   "aircraft": [],
    "bio": "",
    "missions": 0,
    "score": 0.0,
@@ -7305,35 +7218,7 @@
    "qualifications": 0,
    "courses": [],
    "history": [],
-   "logbook": {
-    "hours": 0.5,
-    "by_aircraft": {
-     "F-16C Viper": 0.5
-    },
-    "by_map": {
-     "Caucasus": 0.5
-    },
-    "flights": 7,
-    "sorties": 7,
-    "landings": 0,
-    "landing_grades": {},
-    "landing_avg": null,
-    "traps": 0,
-    "aar_fills": 0,
-    "air_kills": 3,
-    "ground_kills": 0,
-    "deaths": 4,
-    "ejections": 0,
-    "kd": 0.75,
-    "weapons": {
-     "AIM_120C": {
-      "shots": 23,
-      "hits": 7
-     }
-    },
-    "first": "2026-12-15",
-    "last": "2026-12-15"
-   }
+   "logbook": null
   },
   {
    "id": "P_20260806040629_720",
@@ -7358,13 +7243,7 @@
    "element_patch": "",
    "also": [],
    "former_element_patches": [],
-   "former_squadron_patches": [
-    {
-     "name": "272 TFW Jyanklis",
-     "image": "patches/SQ_SQ_20260616173911_72-4075ee9f.png?v=1795713382",
-     "until": "2026-11-24"
-    }
-   ],
+   "former_squadron_patches": [],
    "joined": "2026-08-06",
    "aircraft": [
     "F-16C Viper"
@@ -7990,13 +7869,7 @@
    "element_patch": "",
    "also": [],
    "former_element_patches": [],
-   "former_squadron_patches": [
-    {
-     "name": "272 TFW Jyanklis",
-     "image": "patches/SQ_SQ_20260616173911_72-4075ee9f.png?v=1795713382",
-     "until": "2026-11-24"
-    }
-   ],
+   "former_squadron_patches": [],
    "joined": "2026-08-17",
    "aircraft": [
     "F-16C Viper"
@@ -8269,7 +8142,7 @@
    "active_days": 3,
    "active_hours": 2.3,
    "active_sorties": 30,
-   "active_ops": 4,
+   "active_ops": 3,
    "last_active": "2026-12-15",
    "photo": "",
    "patches": [],
@@ -8375,7 +8248,7 @@
     "by_map": {
      "Caucasus": 2.3
     },
-    "flights": 38,
+    "flights": 37,
     "sorties": 30,
     "landings": 0,
     "landing_grades": {},
@@ -9123,13 +8996,7 @@
    "element_patch": "",
    "also": [],
    "former_element_patches": [],
-   "former_squadron_patches": [
-    {
-     "name": "272 TFW Jyanklis",
-     "image": "patches/SQ_SQ_20260616173911_72-4075ee9f.png?v=1795713382",
-     "until": "2026-11-24"
-    }
-   ],
+   "former_squadron_patches": [],
    "joined": "2026-10-05",
    "aircraft": [],
    "bio": "",
@@ -9264,13 +9131,7 @@
    "element_patch": "",
    "also": [],
    "former_element_patches": [],
-   "former_squadron_patches": [
-    {
-     "name": "272 TFW Jyanklis",
-     "image": "patches/SQ_SQ_20260616173911_72-4075ee9f.png?v=1795713382",
-     "until": "2026-11-24"
-    }
-   ],
+   "former_squadron_patches": [],
    "joined": "2026-10-09",
    "aircraft": [],
    "bio": "",
@@ -9359,13 +9220,7 @@
    "element_patch": "",
    "also": [],
    "former_element_patches": [],
-   "former_squadron_patches": [
-    {
-     "name": "272 TFW Jyanklis",
-     "image": "patches/SQ_SQ_20260616173911_72-4075ee9f.png?v=1795713382",
-     "until": "2026-11-24"
-    }
-   ],
+   "former_squadron_patches": [],
    "joined": "2026-10-13",
    "aircraft": [],
    "bio": "",
@@ -9973,16 +9828,16 @@
     }
    ],
    "logbook": {
-    "hours": 6.2,
+    "hours": 5.9,
     "by_aircraft": {
-     "F-16C Viper": 6.2
+     "F-16C Viper": 5.9
     },
     "by_map": {
      "SinaiMap": 5.5,
-     "Caucasus": 0.7
+     "Caucasus": 0.4
     },
-    "flights": 55,
-    "sorties": 27,
+    "flights": 49,
+    "sorties": 21,
     "landings": 6,
     "landing_grades": {
      "A": 2,
@@ -9992,15 +9847,15 @@
     "landing_avg": 84,
     "traps": 0,
     "aar_fills": 0,
-    "air_kills": 18,
+    "air_kills": 16,
     "ground_kills": 7,
-    "deaths": 22,
+    "deaths": 17,
     "ejections": 0,
-    "kd": 1.14,
+    "kd": 1.35,
     "weapons": {
      "AIM_120C": {
-      "shots": 51,
-      "hits": 14
+      "shots": 43,
+      "hits": 12
      },
      "AGM_88": {
       "shots": 21,
@@ -10398,13 +10253,7 @@
    "element_patch": "",
    "also": [],
    "former_element_patches": [],
-   "former_squadron_patches": [
-    {
-     "name": "272 TFW Jyanklis",
-     "image": "patches/SQ_SQ_20260616173911_72-4075ee9f.png?v=1795713382",
-     "until": "2026-11-24"
-    }
-   ],
+   "former_squadron_patches": [],
    "joined": "2026-08-13",
    "aircraft": [],
    "bio": "",
@@ -11440,7 +11289,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-b3ea8b1ca7e6.html"
+   "report": ""
   },
   {
    "id": "op-255d5dd220d5",
@@ -11578,7 +11427,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-255d5dd220d5.html"
+   "report": ""
   },
   {
    "id": "op-da23c212eebc",
@@ -11629,7 +11478,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-da23c212eebc.html"
+   "report": ""
   },
   {
    "id": "op-67f83aef4ad4",
@@ -11673,7 +11522,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-67f83aef4ad4.html"
+   "report": ""
   },
   {
    "id": "op-880b062864cf",
@@ -11723,7 +11572,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-880b062864cf.html"
+   "report": ""
   },
   {
    "id": "op-20dcbbbeea3e",
@@ -11860,7 +11709,7 @@
    "ground_kills": 14,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-20dcbbbeea3e.html"
+   "report": ""
   },
   {
    "id": "op-7dd672e41c89",
@@ -11898,7 +11747,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-7dd672e41c89.html"
+   "report": ""
   },
   {
    "id": "op-1bb4a7f59582",
@@ -11949,7 +11798,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-1bb4a7f59582.html"
+   "report": ""
   },
   {
    "id": "op-9c24c254d02d",
@@ -12000,7 +11849,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-9c24c254d02d.html"
+   "report": ""
   },
   {
    "id": "op-58f8dd349766",
@@ -12115,7 +11964,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-58f8dd349766.html"
+   "report": ""
   },
   {
    "id": "op-8ab1b43cc787",
@@ -12313,7 +12162,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-8ab1b43cc787.html"
+   "report": ""
   },
   {
    "id": "op-ae959eb149e0",
@@ -12364,7 +12213,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-ae959eb149e0.html"
+   "report": ""
   },
   {
    "id": "op-55991fe99845",
@@ -12408,7 +12257,7 @@
    "ground_kills": 3,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-55991fe99845.html"
+   "report": ""
   },
   {
    "id": "op-e67c973db6a5",
@@ -12458,7 +12307,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-e67c973db6a5.html"
+   "report": ""
   },
   {
    "id": "op-cbd67fa104f3",
@@ -12507,7 +12356,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-cbd67fa104f3.html"
+   "report": ""
   },
   {
    "id": "op-2c107a0c6515",
@@ -12699,7 +12548,7 @@
    "ground_kills": 2,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-f5b3daf33e7f.html"
+   "report": ""
   },
   {
    "id": "op-6ff61319e5cd",
@@ -12751,7 +12600,7 @@
    "ground_kills": 1,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-6ff61319e5cd.html"
+   "report": ""
   },
   {
    "id": "op-67b5913cfe37",
@@ -12844,7 +12693,7 @@
    "ground_kills": 7,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-67b5913cfe37.html"
+   "report": ""
   },
   {
    "id": "op-240976a622b4",
@@ -12892,7 +12741,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-240976a622b4.html"
+   "report": ""
   },
   {
    "id": "op-71e5cfa72542",
@@ -12965,7 +12814,7 @@
    "ground_kills": 5,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-71e5cfa72542.html"
+   "report": ""
   },
   {
    "id": "op-695251a7673d",
@@ -13073,7 +12922,7 @@
    "ground_kills": 2,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-695251a7673d.html"
+   "report": ""
   },
   {
    "id": "op-33291cd0e4ee",
@@ -13124,7 +12973,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-33291cd0e4ee.html"
+   "report": ""
   },
   {
    "id": "op-5f55d4eb893f",
@@ -13322,7 +13171,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-5f55d4eb893f.html"
+   "report": ""
   },
   {
    "id": "op-37766af98ef2",
@@ -13516,7 +13365,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-37766af98ef2.html"
+   "report": ""
   },
   {
    "id": "op-e479fd5da400",
@@ -13668,7 +13517,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-e479fd5da400.html"
+   "report": ""
   },
   {
    "id": "op-37e02481772a",
@@ -13824,7 +13673,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-37e02481772a.html"
+   "report": ""
   },
   {
    "id": "op-9d71a7b1ec92",
@@ -13869,7 +13718,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-9d71a7b1ec92.html"
+   "report": ""
   },
   {
    "id": "op-7bd80d540cfe",
@@ -13919,7 +13768,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-7bd80d540cfe.html"
+   "report": ""
   },
   {
    "id": "op-6db480fa2dff",
@@ -13974,7 +13823,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-6db480fa2dff.html"
+   "report": ""
   },
   {
    "id": "op-4091a652ca5c",
@@ -14153,7 +14002,7 @@
    "ground_kills": 2,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-4091a652ca5c.html"
+   "report": ""
   },
   {
    "id": "op-241f54c637de",
@@ -14248,7 +14097,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-241f54c637de.html"
+   "report": ""
   },
   {
    "id": "op-4f3087dddc70",
@@ -14299,7 +14148,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-4f3087dddc70.html"
+   "report": ""
   },
   {
    "id": "op-4d6c29bac531",
@@ -14528,7 +14377,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-4d6c29bac531.html"
+   "report": ""
   },
   {
    "id": "op-72776a8d96cc",
@@ -14576,7 +14425,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-72776a8d96cc.html"
+   "report": ""
   },
   {
    "id": "op-f7620a6671c2",
@@ -14624,7 +14473,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-f7620a6671c2.html"
+   "report": ""
   },
   {
    "id": "op-891c2c93dd5d",
@@ -14727,7 +14576,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-891c2c93dd5d.html"
+   "report": ""
   },
   {
    "id": "op-e5b6fbd54e25",
@@ -14878,7 +14727,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-e5b6fbd54e25.html"
+   "report": ""
   },
   {
    "id": "op-5bb514953f4d",
@@ -15037,7 +14886,7 @@
    "ground_kills": 6,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-5bb514953f4d.html"
+   "report": ""
   },
   {
    "id": "op-0cab205f8c87",
@@ -15130,7 +14979,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-0cab205f8c87.html"
+   "report": ""
   },
   {
    "id": "op-2099cdd89279",
@@ -15238,7 +15087,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-2099cdd89279.html"
+   "report": ""
   },
   {
    "id": "op-9ebb4985389e",
@@ -15331,7 +15180,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-9ebb4985389e.html"
+   "report": ""
   },
   {
    "id": "op-c1d496266b86",
@@ -15424,7 +15273,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-c1d496266b86.html"
+   "report": ""
   },
   {
    "id": "op-19612348ae8f",
@@ -15489,7 +15338,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-19612348ae8f.html"
+   "report": ""
   },
   {
    "id": "op-fb1b6102ac47",
@@ -15554,7 +15403,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-fb1b6102ac47.html"
+   "report": ""
   },
   {
    "id": "op-bea6b45cf883",
@@ -15686,7 +15535,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-bea6b45cf883.html"
+   "report": ""
   },
   {
    "id": "op-2910c27004b0",
@@ -15810,7 +15659,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-2910c27004b0.html"
+   "report": ""
   },
   {
    "id": "op-2a7aab20934e",
@@ -15875,7 +15724,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-2a7aab20934e.html"
+   "report": ""
   },
   {
    "id": "op-f8e353d687b7",
@@ -15927,7 +15776,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-f8e353d687b7.html"
+   "report": ""
   },
   {
    "id": "op-d4823c0cccf3",
@@ -15977,7 +15826,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-d4823c0cccf3.html"
+   "report": ""
   },
   {
    "id": "op-087910dbf26d",
@@ -16049,7 +15898,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-087910dbf26d.html"
+   "report": ""
   },
   {
    "id": "op-905dc07d5501",
@@ -16121,7 +15970,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-905dc07d5501.html"
+   "report": ""
   },
   {
    "id": "op-70fa536abf5b",
@@ -16172,7 +16021,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-70fa536abf5b.html"
+   "report": ""
   },
   {
    "id": "op-ad99bd60df15",
@@ -16223,7 +16072,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-ad99bd60df15.html"
+   "report": ""
   },
   {
    "id": "op-5d7ea67f6466",
@@ -16295,7 +16144,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-5d7ea67f6466.html"
+   "report": ""
   },
   {
    "id": "op-8b4461816abe",
@@ -16444,7 +16293,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-8b4461816abe.html"
+   "report": ""
   },
   {
    "id": "auto-pg-80a761d67d76a712d51d",
@@ -16718,7 +16567,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-ff518ba33ce34918b8ba38bc036e467f.html"
+   "report": ""
   },
   {
    "id": "auto-veaf-1791977809-2-pilot-10348",
@@ -17086,7 +16935,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-2c0c7f700204491a86b3924cf5637107.html"
+   "report": ""
   },
   {
    "id": "auto-veaf-1791834878-7-pilot-5304",
@@ -17338,7 +17187,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-798ef509be80458fa3e3aa1de500ae50.html"
+   "report": ""
   },
   {
    "id": "op-3c4b685462884bdea94d555abacbd827",
@@ -17460,7 +17309,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-3c4b685462884bdea94d555abacbd827.html"
+   "report": ""
   },
   {
    "id": "auto-veaf-1791406644-4-pilot-1",
@@ -17600,7 +17449,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-b1364eef060340b09717b759d0797389.html"
+   "report": ""
   },
   {
    "id": "op-597bfabcac0342ee950b27c29b726938",
@@ -17677,7 +17526,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-597bfabcac0342ee950b27c29b726938.html"
+   "report": ""
   },
   {
    "id": "op-6419cb368a3d49dcaa872957a9cf6832",
@@ -17724,7 +17573,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-6419cb368a3d49dcaa872957a9cf6832.html"
+   "report": ""
   },
   {
    "id": "op-0a91dc90c6b34c5a8b9c7ce086b8c7b0",
@@ -17799,7 +17648,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-0a91dc90c6b34c5a8b9c7ce086b8c7b0.html"
+   "report": ""
   },
   {
    "id": "op-d733241c67e34c948db8183724582aad",
@@ -17859,7 +17708,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-d733241c67e34c948db8183724582aad.html"
+   "report": ""
   },
   {
    "id": "op-e85b9e29c99a4a46b2195a684a1fc863",
@@ -17956,7 +17805,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-e85b9e29c99a4a46b2195a684a1fc863.html"
+   "report": ""
   },
   {
    "id": "op-b9136234e29d486fbf41b1adebaba961",
@@ -18048,7 +17897,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-b9136234e29d486fbf41b1adebaba961.html"
+   "report": ""
   },
   {
    "id": "op-11d0988cea6542d2b1cc5404fbb01254",
@@ -18141,7 +17990,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-11d0988cea6542d2b1cc5404fbb01254.html"
+   "report": ""
   },
   {
    "id": "op-f1bdf7c031f8489d8dec83bad06cd9e1",
@@ -18317,7 +18166,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-f1bdf7c031f8489d8dec83bad06cd9e1.html"
+   "report": ""
   },
   {
    "id": "op-1dc14cfad40848d98adb2d32e6412332",
@@ -18446,7 +18295,7 @@
    "ground_kills": 0,
    "instructor": "Sword",
    "patches": [],
-   "report": "reports/op-1dc14cfad40848d98adb2d32e6412332.html"
+   "report": ""
   },
   {
    "id": "op-20260903031718",
@@ -20823,8 +20672,8 @@
  "squadrons": [
   {
    "name": "201 AW AIRFORCE ACADEMY",
-   "patch": "patches/SQ_SQ_835054b42052-4741c4f4.png?v=1795713383",
-   "patch_own": true,
+   "patch": "img/logo-192.png",
+   "patch_own": false,
    "elements": [
     "28 SQUADRON",
     "SILVER STARS AEROBATICS"
@@ -20832,7 +20681,7 @@
    "units": [
     {
      "name": "28 SQUADRON",
-     "patch": "patches/SQ_SQ_835054b42052-4741c4f4.png?v=1795713383",
+     "patch": "img/logo-192.png",
      "patch_own": false,
      "pilots": 1,
      "base": "Bilbeis",
@@ -20842,8 +20691,8 @@
     },
     {
      "name": "SILVER STARS AEROBATICS",
-     "patch": "patches/EL_SQ_835054b42052-39c66d8a.png?v=1795713381",
-     "patch_own": true,
+     "patch": "img/logo-192.png",
+     "patch_own": false,
      "pilots": 0,
      "base": "El Minya",
      "aircraft": "K-8E",
@@ -20862,8 +20711,8 @@
   },
   {
    "name": "242 TFW",
-   "patch": "patches/SQ_SQ_3a3d5fccee50-16097107.png?v=1795713382",
-   "patch_own": true,
+   "patch": "img/logo-192.png",
+   "patch_own": false,
    "elements": [
     "68 TFS \"DRAGONS\"",
     "70 TFS \"PANTHERS\""
@@ -20871,8 +20720,8 @@
    "units": [
     {
      "name": "68 TFS \"DRAGONS\"",
-     "patch": "patches/EL_SQ_3a3d5fccee50-ba8695e9.png?v=1795713381",
-     "patch_own": true,
+     "patch": "img/logo-192.png",
+     "patch_own": false,
      "pilots": 1,
      "base": "Aswan (HESN)",
      "aircraft": "F-16C/D Block 32",
@@ -20881,8 +20730,8 @@
     },
     {
      "name": "70 TFS \"PANTHERS\"",
-     "patch": "patches/EL_SQ_3a3d5fccee50-d54c2924.png?v=1795713381",
-     "patch_own": true,
+     "patch": "img/logo-192.png",
+     "patch_own": false,
      "pilots": 0,
      "base": "Beni Suef (HEBS)",
      "aircraft": "F-16C/D Block 32",
@@ -20901,8 +20750,8 @@
   },
   {
    "name": "262 TFW",
-   "patch": "patches/SQ_SQ_285ab6b262cb-77172fe3.png?v=1795713382",
-   "patch_own": true,
+   "patch": "img/logo-192.png",
+   "patch_own": false,
    "elements": [
     "60 TFS",
     "64 TFS \"TIGERS\""
@@ -20910,8 +20759,8 @@
    "units": [
     {
      "name": "60 TFS",
-     "patch": "patches/EL_SQ_285ab6b262cb-d59c9796.png?v=1795713381",
-     "patch_own": true,
+     "patch": "img/logo-192.png",
+     "patch_own": false,
      "pilots": 0,
      "base": "Abu Suwayr",
      "aircraft": "F-16C/D Block 40",
@@ -20920,8 +20769,8 @@
     },
     {
      "name": "64 TFS \"TIGERS\"",
-     "patch": "patches/EL_SQ_285ab6b262cb-4dd701ff.png?v=1795713380",
-     "patch_own": true,
+     "patch": "img/logo-192.png",
+     "patch_own": false,
      "pilots": 1,
      "base": "Abu Suwayr",
      "aircraft": "F-16C/D Block 40",
@@ -20940,8 +20789,8 @@
   },
   {
    "name": "272 TFW",
-   "patch": "patches/SQ_SQ_46124a9f2a37-d96e619e.png?v=1795713382",
-   "patch_own": true,
+   "patch": "img/logo-192.png",
+   "patch_own": false,
    "elements": [
     "75 TFS \"VIPERS\"",
     "77 TFS \"FIGHTING BATS\"",
@@ -20950,8 +20799,8 @@
    "units": [
     {
      "name": "75 TFS \"VIPERS\"",
-     "patch": "patches/EL_SQ_46124a9f2a37-4033ef39.png?v=1795713381",
-     "patch_own": true,
+     "patch": "img/logo-192.png",
+     "patch_own": false,
      "pilots": 1,
      "base": "Gianaclis (Jiyanklis)",
      "aircraft": "F-16C/D Block 40",
@@ -20960,8 +20809,8 @@
     },
     {
      "name": "77 TFS \"FIGHTING BATS\"",
-     "patch": "patches/EL_SQ_46124a9f2a37-c967e483.png?v=1795713381",
-     "patch_own": true,
+     "patch": "img/logo-192.png",
+     "patch_own": false,
      "pilots": 0,
      "base": "Gianaclis (Jiyanklis)",
      "aircraft": "F-16C/D Block 40",
@@ -20970,8 +20819,8 @@
     },
     {
      "name": "79 TFS",
-     "patch": "patches/EL_SQ_46124a9f2a37-07653dee.png?v=1795713381",
-     "patch_own": true,
+     "patch": "img/logo-192.png",
+     "patch_own": false,
      "pilots": 0,
      "base": "Gianaclis (Jiyanklis)",
      "aircraft": "F-16C/D Block 40",
@@ -20990,8 +20839,8 @@
   },
   {
    "name": "282 TFW",
-   "patch": "patches/SQ_SQ_947377e2aeee-7ba3ad50.png?v=1795713383",
-   "patch_own": true,
+   "patch": "img/logo-192.png",
+   "patch_own": false,
    "elements": [
     "86 TFS \"ASSASSINS\"",
     "88 TFS \"KNIGHTS\""
@@ -20999,8 +20848,8 @@
    "units": [
     {
      "name": "86 TFS \"ASSASSINS\"",
-     "patch": "patches/EL_SQ_947377e2aeee-9aeb9807.png?v=1795713381",
-     "patch_own": true,
+     "patch": "img/logo-192.png",
+     "patch_own": false,
      "pilots": 0,
      "base": "Fayid",
      "aircraft": "F-16C/D Block 40",
@@ -21009,8 +20858,8 @@
     },
     {
      "name": "88 TFS \"KNIGHTS\"",
-     "patch": "patches/EL_SQ_947377e2aeee-f9521b48.png?v=1795713382",
-     "patch_own": true,
+     "patch": "img/logo-192.png",
+     "patch_own": false,
      "pilots": 0,
      "base": "Fayid",
      "aircraft": "F-16C/D Block 40",
@@ -21029,8 +20878,8 @@
   },
   {
    "name": "292 TFW \"EGYPT SNIPER\"",
-   "patch": "patches/SQ_SQ_a134c142b01c-6d92dcc5.png?v=1795713383",
-   "patch_own": true,
+   "patch": "img/logo-192.png",
+   "patch_own": false,
    "elements": [
     "95 TFS \"AGGRESSORS\"",
     "97 TFS \"PHARAOHS\"",
@@ -21039,8 +20888,8 @@
    "units": [
     {
      "name": "95 TFS \"AGGRESSORS\"",
-     "patch": "patches/EL_SQ_a134c142b01c-80cde216.png?v=1795713382",
-     "patch_own": true,
+     "patch": "img/logo-192.png",
+     "patch_own": false,
      "pilots": 0,
      "base": "Cairo West (HECW)",
      "aircraft": "F-16C/D Block 52+",
@@ -21049,8 +20898,8 @@
     },
     {
      "name": "97 TFS \"PHARAOHS\"",
-     "patch": "patches/EL_SQ_a134c142b01c-7e8fbe20.png?v=1795713382",
-     "patch_own": true,
+     "patch": "img/logo-192.png",
+     "patch_own": false,
      "pilots": 2,
      "base": "Cairo West (HECW)",
      "aircraft": "F-16C/D Block 52+",
@@ -21059,7 +20908,7 @@
     },
     {
      "name": "BIR JIFJAFA DETACHMENT",
-     "patch": "patches/SQ_SQ_a134c142b01c-6d92dcc5.png?v=1795713383",
+     "patch": "img/logo-192.png",
      "patch_own": false,
      "pilots": 0,
      "base": "Bir Jifjafa / Malez AB",
@@ -21079,16 +20928,16 @@
   },
   {
    "name": "EFWS \"THE MASTERS\"",
-   "patch": "patches/SQ_SQ_50588de3e1ba-0d5d209c.png?v=1795713382",
-   "patch_own": true,
+   "patch": "img/logo-192.png",
+   "patch_own": false,
    "elements": [
     "EFWS \"BLACK ACES\""
    ],
    "units": [
     {
      "name": "EFWS \"BLACK ACES\"",
-     "patch": "patches/EL_SQ_50588de3e1ba-ca57eb8f.png?v=1795713381",
-     "patch_own": true,
+     "patch": "img/logo-192.png",
+     "patch_own": false,
      "pilots": 1,
      "base": "Cairo West (HECW)",
      "aircraft": "F-16C/D (on loan from 292 TFW)",
@@ -21107,7 +20956,7 @@
   }
  ],
  "app": {
-  "api": "https://veaf-app.veaf-2ff4d6.workers.dev"
+  "api": "https://app.vegyptianairforce.com"
  },
  "gallery": {
   "photos": [],
@@ -21119,13 +20968,13 @@
    "key": "instagram",
    "name": "Instagram",
    "url": "https://www.instagram.com/veaf.egy/",
-   "icon": "img/social-instagram.png?v=07dcd4eb"
+   "icon": ""
   },
   {
    "key": "youtube",
    "name": "YouTube",
    "url": "https://www.youtube.com/@Sword1-1",
-   "icon": "img/social-youtube.png?v=7bc92088"
+   "icon": ""
   }
  ],
  "join_url": "http://dsc.gg/veaf"

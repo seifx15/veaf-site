@@ -657,7 +657,7 @@
     if (!o) return '<section class="band"><div class="wrap">' + back + '<p class="empty">' + esc(t("op_not_found")) + "</p></div></section>";
     var planned = !o.results;
     var c = o.card || {};
-    var html = '<section class="band tight"><div class="wrap">' + back + '<span class="eyebrow">' + esc(planned ? t("upcoming_h") : t("debriefed_h")) + "</span><h1 class=\"op-h\">" + esc(o.name) + "</h1>" +
+    var html = '<section class="band tight"><div class="wrap">' + back + '<span class="eyebrow">' + esc(planned ? t("upcoming_h") : t("debriefed_h")) + "</span><h1 class=\"op-h\">" + esc(o.name) + "</h1>" + (o.mission_warning ? '<p class="mission-warning">&#9888; ' + esc(o.mission_warning) + "</p>" : "") +
       '<p class="op-meta"><span class="mono">' + esc(o.date) + (c.mission_time ? " · " + esc(c.mission_time) + "Z" : "") + "</span> " + typeTags(o) +
       (o.instructor ? ' <span class="muted">· ' + esc(t("debriefed_by")) + " " + esc(o.instructor) + "</span>" : "") + "</p>" +
       (o.report ? '<p><a class="btn primary" href="' + esc(o.report) + '" target="_blank" rel="noopener">' + esc(t("open_full_report")) + "</a></p>" : "");
