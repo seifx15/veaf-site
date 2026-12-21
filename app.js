@@ -28,7 +28,7 @@
       lb_note: "Every flight the tracker recorded, debriefed or not.",
       cs_not_started: "Not started", cs_in_progress: "In progress", cs_ready: "Ready for sign-off", cs_complete: "Complete", instructor_word: "instructor", nav_ops: "Operations", all_ops: "All operations",
       brandsub: "Virtual Egyptian Air Force", menu: "Menu",
-      nav_home: "Home", nav_about: "About", nav_training: "Training", nav_pvp: "PvP", nav_airshow: "Airshow",
+      nav_home: "Home", nav_about: "About", nav_training: "Training", nav_pvp: "Competitive", nav_portal: "Pilot Portal", nav_airshow: "Airshow",
       nav_pilots: "Pilots", nav_board: "Leaderboard", nav_join: "Join us", lang_other: "العربية",
       sign_in: "Sign in", sign_in_discord: "Sign in with Discord", sign_out: "Sign out", my_profile: "My profile",
       nm_h: "You're not in the squadron yet", nm_p: "You signed in with Discord as {u}, but that account isn't on the EAF roster. Join our Discord and ask for a pilot slot. Once an instructor adds you, sign-ups, your profile and your photo unlock here. Already a pilot? Ask an instructor to check your Discord account on the roster.",
@@ -62,13 +62,13 @@
       f_lang: "Language", f_lang_v: "Arabic on comms, standard English brevity",
       f_focus: "Focus", f_focus_v: "Air-to-ground, BVR, ACM, SEAD/DEAD, BFM",
       f_who: "Who", f_who_v: "Any age, any experience. We teach from the first takeoff.",
-      f_comp: "Competition", f_comp_v: "PvP missions and BVR tournaments against other squadrons",
+      f_comp: "Competitive", f_comp_v: "Competitive missions and BVR tournaments against other squadrons",
       train_eyebrow: "Specialisations", train_h: "What we train",
       train_intro: "Six programmes make up the syllabus. Each one ends in a check flight; pass it and the qualification shows on your pilot profile.",
       all_programmes: "All programmes",
-      pvp_eyebrow: "Competition", pvp_h: "PvP missions and BVR tournaments",
-      pvp_intro: "Training is half of it. We test it against real opponents: squadron-versus-squadron scrims, round-based BVR tournaments and open PvP missions.",
-      pvp_missions: "PvP missions", pvp_missions_p: "Two sides, one theatre, live opponents. Strike packages, CAP and escort against another squadron, planned and briefed like any operation.",
+      pvp_eyebrow: "Competitive", pvp_h: "Competitive missions and BVR tournaments",
+      pvp_intro: "Training is half of it. We test it against real opponents: squadron-versus-squadron scrims, round-based BVR tournaments and open competitive missions.",
+      pvp_missions: "Competitive missions", pvp_missions_p: "Two sides, one theatre, live opponents. Strike packages, CAP and escort against another squadron, planned and briefed like any operation.",
       bvr_t: "BVR tournaments", bvr_t_p: "Round-based BVR fights, 2v2 up to 6v6. Every round is recorded; kills, losses and the final score are posted after the event.",
       recent_results: "Recent results", no_results: "No scrim results published yet.",
       vs: "vs", rounds: "rounds", kills: "kills",
@@ -118,7 +118,7 @@
       lb_note: "كل طلعة سجّلها المتتبع، سواء قُيّمت أم لا.",
       cs_not_started: "لم تبدأ", cs_in_progress: "قيد التقدم", cs_ready: "جاهز للاعتماد", cs_complete: "مكتملة", instructor_word: "المدرب", nav_ops: "العمليات", all_ops: "كل العمليات",
       brandsub: "القوات الجوية المصرية الافتراضية", menu: "القائمة",
-      nav_home: "الرئيسية", nav_about: "من نحن", nav_training: "التدريب", nav_pvp: "المنافسات", nav_airshow: "العروض الجوية",
+      nav_home: "الرئيسية", nav_about: "من نحن", nav_training: "التدريب", nav_pvp: "المنافسات", nav_portal: "بوابة الطيارين", nav_airshow: "العروض الجوية",
       nav_pilots: "الطيارون", nav_board: "الترتيب", nav_join: "انضم إلينا", lang_other: "English",
       sign_in: "تسجيل الدخول", sign_in_discord: "الدخول عبر ديسكورد", sign_out: "تسجيل الخروج", my_profile: "ملفي",
       nm_h: "أنت لست في السرب بعد", nm_p: "دخلت عبر ديسكورد باسم {u}، لكن هذا الحساب غير موجود في قائمة طياري EAF. انضم إلى الديسكورد واطلب مكانًا كطيار. بعد أن يضيفك أحد المدربين ستتمكن هنا من التسجيل في العمليات وتعديل ملفك وصورتك. إذا كنت طيارًا بالفعل، اطلب من أحد المدربين مراجعة حساب ديسكورد الخاص بك في القائمة.",
@@ -152,13 +152,13 @@
       f_lang: "اللغة", f_lang_v: "العربية على اللاسلكي مع المصطلحات الإنجليزية القياسية",
       f_focus: "التخصص", f_focus_v: "جو-أرض، BVR، ACM، SEAD/DEAD، BFM",
       f_who: "من يمكنه الانضمام", f_who_v: "أي عمر وأي مستوى خبرة. نعلّمك من أول إقلاع.",
-      f_comp: "المنافسات", f_comp_v: "مهمات PvP وبطولات BVR ضد أسراب أخرى",
+      f_comp: "المنافسات", f_comp_v: "مهمات تنافسية وبطولات BVR ضد أسراب أخرى",
       train_eyebrow: "التخصصات", train_h: "ماذا نتدرب",
       train_intro: "يتكون المنهج من ستة برامج. ينتهي كل برنامج بطلعة اختبار؛ عند اجتيازها يظهر المؤهل في ملفك.",
       all_programmes: "كل البرامج",
-      pvp_eyebrow: "المنافسات", pvp_h: "مهمات PvP وبطولات BVR",
-      pvp_intro: "التدريب نصف العمل. نختبره أمام خصوم حقيقيين: مواجهات بين الأسراب، وبطولات BVR بالجولات، ومهمات PvP مفتوحة.",
-      pvp_missions: "مهمات PvP", pvp_missions_p: "طرفان ومسرح عمليات واحد وخصوم أحياء. حزم ضرب ودوريات جوية ومرافقة ضد سرب آخر، بتخطيط وإيجاز كأي عملية.",
+      pvp_eyebrow: "المنافسات", pvp_h: "المهمات التنافسية وبطولات BVR",
+      pvp_intro: "التدريب نصف العمل. نختبره أمام خصوم حقيقيين: مواجهات بين الأسراب، وبطولات BVR بالجولات، ومهمات تنافسية مفتوحة.",
+      pvp_missions: "المهمات التنافسية", pvp_missions_p: "طرفان ومسرح عمليات واحد وخصوم أحياء. حزم ضرب ودوريات جوية ومرافقة ضد سرب آخر، بتخطيط وإيجاز كأي عملية.",
       bvr_t: "بطولات BVR", bvr_t_p: "قتال BVR بالجولات من 2 ضد 2 حتى 6 ضد 6. كل جولة مسجلة، وتُنشر الإسقاطات والخسائر والنتيجة بعد الحدث.",
       recent_results: "أحدث النتائج", no_results: "لا توجد نتائج منشورة بعد.",
       vs: "ضد", rounds: "جولات", kills: "إسقاطات",
@@ -300,7 +300,7 @@
       '<section class="band"><div class="wrap"><span class="eyebrow">' + esc(t("train_eyebrow")) + "</span><h2>" + esc(t("train_h")) + '</h2><p class="intro">' +
       esc(t("train_intro")) + '</p><div class="programs">' + PROGRAMMES.map(function (p) { return prog(p); }).join("") + "</div></div></section>" +
       '<section class="band"><div class="wrap split">' + img("alexandria-break", "A pair breaking over Alexandria") + "<div><span class=\"eyebrow\">" + esc(t("pvp_eyebrow")) +
-      "</span><h2>" + esc(t("pvp_h")) + "</h2><p>" + esc(t("pvp_intro")) + '</p><div class="cta-row"><a class="btn" href="#pvp">' + esc(t("nav_pvp")) + '</a><a class="btn" href="#leaderboard">' +
+      "</span><h2>" + esc(t("pvp_h")) + "</h2><p>" + esc(t("pvp_intro")) + '</p><div class="cta-row"><a class="btn" href="#competitive">' + esc(t("nav_pvp")) + '</a><a class="btn" href="#leaderboard">' +
       esc(t("nav_board")) + "</a></div></div></div></section>" + films() + homeOps() + joinBand();
   }
   function heroMedia() {
@@ -383,7 +383,7 @@
         (m.opponent ? esc(t("vs")) + " " + esc(m.opponent) : "") + (m.rounds ? " · " + fmt(m.rounds) + " " + esc(t("rounds")) : "") + k + '</div><span class="score">' + esc(m.result || "") + "</span></div>";
     }).join("") : '<p class="empty">' + esc(t("no_results")) + "</p>";
     return head(t("pvp_eyebrow"), t("pvp_h"), t("pvp_intro")) + '<section class="band"><div class="wrap"><div class="programs">' +
-      '<article class="prog">' + img("alexandria-break", t("pvp_missions")) + '<div class="body"><span class="code">PVP</span><h3>' + esc(t("pvp_missions")) + "</h3><p>" + esc(t("pvp_missions_p")) + "</p></div></article>" +
+      '<article class="prog">' + img("alexandria-break", t("pvp_missions")) + '<div class="body"><span class="code">COMP</span><h3>' + esc(t("pvp_missions")) + "</h3><p>" + esc(t("pvp_missions_p")) + "</p></div></article>" +
       '<article class="prog">' + img("close-formation", t("bvr_t")) + '<div class="body"><span class="code">BVR</span><h3>' + esc(t("bvr_t")) + "</h3><p>" + esc(t("bvr_t_p")) + "</p></div></article>" +
       '<article class="prog">' + img("cockpit-formation", "ACM") + '<div class="body"><span class="code">ACM · BFM</span><h3>' + esc(PROGRAMMES[3][LANG][0]) + "</h3><p>" + esc(PROGRAMMES[3][LANG][1]) + "</p></div></article>" +
       '</div></div></section><section class="band"><div class="wrap"><h2>' + esc(t("recent_results")) + '</h2><div class="results">' + rows + "</div></div></section>";
@@ -841,6 +841,8 @@
     if (pending().length) POLL = setTimeout(loadMe, 15000);
   }
   function drawUser() {
+    var pl = document.getElementById("portal-link");          // 9.1: the Pilot Portal on the squadron's server
+    if (pl && api()) pl.href = api() + "/portal";
     var slot = document.getElementById("user-slot");
     if (!slot) return;
     if (!api()) { slot.innerHTML = ""; return; }
@@ -1064,7 +1066,7 @@
   })();
 
   /* -------------------------------------------------------------- router */
-  var ROUTES = { home: pageHome, about: pageAbout, training: pageTraining, pvp: pagePvp, airshow: pageAirshow, gallery: pageGallery, pilots: pagePilots, leaderboard: pageBoard, operations: pageOps, join: pageJoin };
+  var ROUTES = { home: pageHome, about: pageAbout, training: pageTraining, pvp: pagePvp, competitive: pagePvp, airshow: pageAirshow, gallery: pageGallery, pilots: pagePilots, leaderboard: pageBoard, operations: pageOps, join: pageJoin };
   function route() {
     var h = (location.hash || "").replace(/^#/, "") || "home";
     var main = document.getElementById("main");
