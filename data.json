@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T00:45:03+00:00",
+ "generated": "2026-12-21T02:25:50+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -7,8 +7,8 @@
  },
  "totals": {
   "pilots": 92,
-  "missions": 94,
-  "sorties": 296,
+  "missions": 95,
+  "sorties": 302,
   "qualifications": 37,
   "hours": 233.4,
   "air_kills": 185,
@@ -109,9 +109,9 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 49,
-   "score": 3404.0,
-   "average": 69.6,
+   "missions": 50,
+   "score": 3504.0,
+   "average": 70.2,
    "best": 100.0,
    "air_kills": 37,
    "ground_kills": 19,
@@ -122,25 +122,33 @@
    "grades": {
     "C": 17,
     "D": 3,
+    "A": 15,
     "B": 12,
-    "A": 14,
     "F": 3
    },
    "mission_types": {
-    "SEAD": 18,
-    "A-A": 12,
-    "CCIP": 12,
-    "FORMATION": 8,
-    "BVR": 6,
-    "CAS": 6,
+    "SEAD": 19,
+    "A-A": 13,
+    "CCIP": 13,
+    "FORMATION": 9,
+    "BVR": 7,
+    "CAS": 7,
     "STRAFE": 5,
     "TRAINING": 5,
     "BFM": 3,
+    "STRIKE": 2,
     "AAR": 2,
     "BSA": 2,
-    "STRIKE": 1
+    "ACM": 1
    },
    "skills": [
+    {
+     "name": "CCIP Tactical Pattern",
+     "type": "CCIP",
+     "score": 10.0,
+     "max": 10,
+     "qualified": true
+    },
     {
      "name": "Communications",
      "type": "GENERAL",
@@ -156,9 +164,16 @@
      "qualified": true
     },
     {
-     "name": "CCIP Tactical Pattern",
-     "type": "CCIP",
-     "score": 9.0,
+     "name": "Missile Kinematics",
+     "type": "A-A",
+     "score": 10.0,
+     "max": 10,
+     "qualified": true
+    },
+    {
+     "name": "Notching",
+     "type": "A-A",
+     "score": 10.0,
      "max": 10,
      "qualified": true
     },
@@ -170,23 +185,9 @@
      "qualified": true
     },
     {
-     "name": "Missile Kinematics",
-     "type": "A-A",
-     "score": 3.8,
-     "max": 10,
-     "qualified": true
-    },
-    {
-     "name": "Notching",
-     "type": "A-A",
-     "score": 3.8,
-     "max": 10,
-     "qualified": true
-    },
-    {
      "name": "Formation",
      "type": "FORMATION",
-     "score": 6.8,
+     "score": 10.0,
      "max": 10,
      "qualified": false
     }
@@ -263,6 +264,30 @@
      "deaths": 1,
      "minutes": 12,
      "highlight": "No deck busts across any BFM engagement — basic hard-deck discipline maintained"
+    },
+    {
+     "op": "op-18d54cda8dcf",
+     "date": "2026-12-07",
+     "name": "Red Flag 2026",
+     "types": [
+      "CCIP",
+      "A-A",
+      "SEAD",
+      "STRIKE",
+      "BVR",
+      "ACM",
+      "CAS",
+      "FORMATION"
+     ],
+     "training": false,
+     "score": 100.0,
+     "grade": "A",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 0,
+     "highlight": ""
     },
     {
      "op": "op-20dcbbbeea3e",
@@ -1353,37 +1378,46 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 28,
-   "score": 1692.8,
-   "average": 59.7,
-   "best": 98.0,
+   "missions": 29,
+   "score": 1792.8,
+   "average": 61.1,
+   "best": 100.0,
    "air_kills": 5,
    "ground_kills": 8,
    "friendly_kills": 0,
    "deaths": 3,
    "hours": 19.5,
-   "last_flown": "2026-11-26",
+   "last_flown": "2026-12-07",
    "grades": {
+    "A": 3,
     "B": 9,
     "F": 3,
     "C": 7,
-    "D": 6,
-    "A": 2
+    "D": 6
    },
    "mission_types": {
-    "SEAD": 9,
-    "CCIP": 8,
-    "BVR": 4,
+    "SEAD": 10,
+    "CCIP": 9,
+    "BVR": 5,
+    "A-A": 4,
+    "CAS": 4,
     "STRAFE": 4,
-    "A-A": 3,
-    "CAS": 3,
+    "FORMATION": 3,
     "TRAINING": 3,
-    "FORMATION": 2,
     "BFM": 2,
+    "STRIKE": 1,
+    "ACM": 1,
     "AAR": 1,
     "BSA": 1
    },
    "skills": [
+    {
+     "name": "CCIP Tactical Pattern",
+     "type": "CCIP",
+     "score": 10.0,
+     "max": 10,
+     "qualified": true
+    },
     {
      "name": "Datalink",
      "type": "GENERAL",
@@ -1399,23 +1433,23 @@
      "qualified": true
     },
     {
-     "name": "CCIP Tactical Pattern",
-     "type": "CCIP",
-     "score": 4.0,
+     "name": "Formation",
+     "type": "FORMATION",
+     "score": 10.0,
      "max": 10,
-     "qualified": true
+     "qualified": false
     },
     {
      "name": "Missile Kinematics",
      "type": "A-A",
-     "score": 6.2,
+     "score": 10.0,
      "max": 10,
      "qualified": false
     },
     {
      "name": "Notching",
      "type": "A-A",
-     "score": 6.2,
+     "score": 10.0,
      "max": 10,
      "qualified": false
     },
@@ -1434,9 +1468,41 @@
      "code": "SAT-1",
      "status": "in_progress",
      "instructors": []
+    },
+    {
+     "title": "Beyond Visual Range",
+     "code": "BVR-1",
+     "status": "ready",
+     "instructors": [
+      "Mazen Sameh"
+     ]
     }
    ],
    "history": [
+    {
+     "op": "op-18d54cda8dcf",
+     "date": "2026-12-07",
+     "name": "Red Flag 2026",
+     "types": [
+      "CCIP",
+      "A-A",
+      "SEAD",
+      "STRIKE",
+      "BVR",
+      "ACM",
+      "CAS",
+      "FORMATION"
+     ],
+     "training": false,
+     "score": 100.0,
+     "grade": "A",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 0,
+     "highlight": ""
+    },
     {
      "op": "op-8ab1b43cc787",
      "date": "2026-11-26",
@@ -1973,9 +2039,9 @@
     "F/A-18C Hornet"
    ],
    "bio": "",
-   "missions": 33,
-   "score": 2277.6,
-   "average": 68.8,
+   "missions": 34,
+   "score": 2377.6,
+   "average": 69.8,
    "best": 108.0,
    "air_kills": 14,
    "ground_kills": 2,
@@ -1986,23 +2052,31 @@
    "grades": {
     "D": 8,
     "C": 11,
-    "A": 7,
+    "A": 8,
     "F": 2,
     "B": 5
    },
    "mission_types": {
-    "A-A": 10,
+    "A-A": 11,
+    "SEAD": 9,
+    "CCIP": 9,
     "TRAINING": 9,
-    "SEAD": 8,
-    "CCIP": 8,
-    "FORMATION": 5,
+    "FORMATION": 6,
+    "BVR": 5,
     "BFM": 4,
-    "BVR": 4,
-    "CAS": 2,
+    "CAS": 3,
+    "STRIKE": 2,
     "STRAFE": 2,
-    "STRIKE": 1
+    "ACM": 1
    },
    "skills": [
+    {
+     "name": "CCIP Tactical Pattern",
+     "type": "CCIP",
+     "score": 10.0,
+     "max": 10,
+     "qualified": true
+    },
     {
      "name": "Communications",
      "type": "GENERAL",
@@ -2018,37 +2092,30 @@
      "qualified": true
     },
     {
-     "name": "CCIP Tactical Pattern",
-     "type": "CCIP",
-     "score": 7.5,
-     "max": 10,
-     "qualified": true
-    },
-    {
      "name": "Missile Kinematics",
      "type": "A-A",
-     "score": 6.2,
+     "score": 10.0,
      "max": 10,
      "qualified": true
     },
     {
-     "name": "Basic Fighter Maneuver (BFM)",
-     "type": "BFM",
-     "score": 6.2,
+     "name": "Formation",
+     "type": "FORMATION",
+     "score": 10.0,
      "max": 10,
      "qualified": false
     },
     {
      "name": "Notching",
      "type": "A-A",
-     "score": 6.2,
+     "score": 10.0,
      "max": 10,
      "qualified": false
     },
     {
-     "name": "Formation",
-     "type": "FORMATION",
-     "score": 6.0,
+     "name": "Basic Fighter Maneuver (BFM)",
+     "type": "BFM",
+     "score": 6.2,
      "max": 10,
      "qualified": false
     }
@@ -2109,6 +2176,30 @@
      "deaths": 2,
      "minutes": 56,
      "highlight": "Tracker-confirmed 5 BFM wins across the session including back-to-back kills on Neo in rounds 5 and 6; AIM-9 employment at 0.8–2.4 nm was disciplined and produced a 50–100% Pk on the rounds that splashed"
+    },
+    {
+     "op": "op-18d54cda8dcf",
+     "date": "2026-12-07",
+     "name": "Red Flag 2026",
+     "types": [
+      "CCIP",
+      "A-A",
+      "SEAD",
+      "STRIKE",
+      "BVR",
+      "ACM",
+      "CAS",
+      "FORMATION"
+     ],
+     "training": false,
+     "score": 100.0,
+     "grade": "A",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 0,
+     "highlight": ""
     },
     {
      "op": "op-20dcbbbeea3e",
@@ -3678,37 +3769,45 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 42,
-   "score": 2674.0,
-   "average": 63.6,
+   "missions": 43,
+   "score": 2774.0,
+   "average": 64.4,
    "best": 104.0,
    "air_kills": 30,
    "ground_kills": 3,
    "friendly_kills": 0,
    "deaths": 30,
    "hours": 29.0,
-   "last_flown": "2026-11-27",
+   "last_flown": "2026-12-07",
    "grades": {
+    "A": 5,
     "B": 8,
     "C": 17,
     "D": 9,
-    "F": 4,
-    "A": 4
+    "F": 4
    },
    "mission_types": {
+    "CCIP": 11,
+    "A-A": 11,
+    "SEAD": 11,
     "BFM": 11,
-    "A-A": 10,
-    "SEAD": 10,
-    "CCIP": 10,
     "TRAINING": 8,
+    "FORMATION": 5,
     "STRAFE": 5,
-    "FORMATION": 4,
-    "BVR": 3,
-    "CAS": 3,
+    "BVR": 4,
+    "CAS": 4,
+    "STRIKE": 2,
     "BSA": 2,
-    "STRIKE": 1
+    "ACM": 1
    },
    "skills": [
+    {
+     "name": "CCIP Tactical Pattern",
+     "type": "CCIP",
+     "score": 10.0,
+     "max": 10,
+     "qualified": true
+    },
     {
      "name": "Communications",
      "type": "GENERAL",
@@ -3726,27 +3825,27 @@
     {
      "name": "Missile Kinematics",
      "type": "A-A",
-     "score": 8.2,
+     "score": 10.0,
      "max": 10,
      "qualified": true
     },
     {
-     "name": "CCIP Tactical Pattern",
-     "type": "CCIP",
-     "score": 8.0,
-     "max": 10,
-     "qualified": true
-    },
-    {
-     "name": "Basic Fighter Maneuver (BFM)",
-     "type": "BFM",
-     "score": 8.2,
+     "name": "Formation",
+     "type": "FORMATION",
+     "score": 10.0,
      "max": 10,
      "qualified": false
     },
     {
      "name": "Notching",
      "type": "A-A",
+     "score": 10.0,
+     "max": 10,
+     "qualified": false
+    },
+    {
+     "name": "Basic Fighter Maneuver (BFM)",
+     "type": "BFM",
      "score": 8.2,
      "max": 10,
      "qualified": false
@@ -3755,18 +3854,18 @@
    "qualifications": 4,
    "courses": [
     {
-     "title": "Surface Attack Tactics",
-     "code": "SAT-1",
-     "status": "in_progress",
-     "instructors": []
-    },
-    {
      "title": "Basic Fighter Maneuver",
      "code": "BFM-1",
      "status": "ready",
      "instructors": [
       "Sword"
      ]
+    },
+    {
+     "title": "Surface Attack Tactics",
+     "code": "SAT-1",
+     "status": "in_progress",
+     "instructors": []
     },
     {
      "title": "Beyond Visual Range",
@@ -3778,6 +3877,30 @@
     }
    ],
    "history": [
+    {
+     "op": "op-18d54cda8dcf",
+     "date": "2026-12-07",
+     "name": "Red Flag 2026",
+     "types": [
+      "CCIP",
+      "A-A",
+      "SEAD",
+      "STRIKE",
+      "BVR",
+      "ACM",
+      "CAS",
+      "FORMATION"
+     ],
+     "training": false,
+     "score": 100.0,
+     "grade": "A",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 0,
+     "highlight": ""
+    },
     {
      "op": "op-58f8dd349766",
      "date": "2026-11-27",
@@ -5650,10 +5773,10 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 21,
-   "score": 1048.2,
-   "average": 52.4,
-   "best": 80.0,
+   "missions": 22,
+   "score": 1148.2,
+   "average": 54.7,
+   "best": 100.0,
    "air_kills": 21,
    "ground_kills": 1,
    "friendly_kills": 0,
@@ -5662,33 +5785,50 @@
    "last_flown": "2026-12-12",
    "grades": {
     "B": 3,
+    "A": 1,
     "C": 5,
     "F": 4,
     "D": 8
    },
    "mission_types": {
-    "A-A": 10,
-    "SEAD": 7,
-    "BVR": 7,
-    "FORMATION": 4,
-    "CAS": 3,
-    "CCIP": 3,
+    "A-A": 11,
+    "SEAD": 8,
+    "BVR": 8,
+    "FORMATION": 5,
+    "CCIP": 4,
+    "CAS": 4,
     "STRAFE": 3,
     "BFM": 2,
-    "AAR": 2
+    "AAR": 2,
+    "STRIKE": 1,
+    "ACM": 1
    },
    "skills": [
     {
-     "name": "Formation",
-     "type": "FORMATION",
-     "score": 7.1,
+     "name": "CCIP Tactical Pattern",
+     "type": "CCIP",
+     "score": 10.0,
      "max": 10,
      "qualified": false
     },
     {
-     "name": "CCIP Tactical Pattern",
-     "type": "CCIP",
-     "score": 4.2,
+     "name": "Formation",
+     "type": "FORMATION",
+     "score": 10.0,
+     "max": 10,
+     "qualified": false
+    },
+    {
+     "name": "Missile Kinematics",
+     "type": "A-A",
+     "score": 10.0,
+     "max": 10,
+     "qualified": false
+    },
+    {
+     "name": "Notching",
+     "type": "A-A",
+     "score": 10.0,
      "max": 10,
      "qualified": false
     },
@@ -5698,24 +5838,25 @@
      "score": 4.0,
      "max": 10,
      "qualified": false
-    },
-    {
-     "name": "Missile Kinematics",
-     "type": "A-A",
-     "score": 4.0,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "Notching",
-     "type": "A-A",
-     "score": 4.0,
-     "max": 10,
-     "qualified": false
     }
    ],
    "qualifications": 0,
-   "courses": [],
+   "courses": [
+    {
+     "title": "Beyond Visual Range",
+     "code": "BVR-1",
+     "status": "ready",
+     "instructors": [
+      "Mazen Sameh"
+     ]
+    },
+    {
+     "title": "Surface Attack Tactics",
+     "code": "SAT-1",
+     "status": "in_progress",
+     "instructors": []
+    }
+   ],
    "history": [
     {
      "op": "op-b3ea8b1ca7e6",
@@ -5734,6 +5875,30 @@
      "deaths": 0,
      "minutes": 86,
      "highlight": "Best landing of the session: Jiyanklis slot 2 scored 95/100 (A) with speed SD 3.2 kt, glide deviation 0.5°, centre deviation 0 m, sink 55 fpm — textbook approach."
+    },
+    {
+     "op": "op-18d54cda8dcf",
+     "date": "2026-12-07",
+     "name": "Red Flag 2026",
+     "types": [
+      "CCIP",
+      "A-A",
+      "SEAD",
+      "STRIKE",
+      "BVR",
+      "ACM",
+      "CAS",
+      "FORMATION"
+     ],
+     "training": false,
+     "score": 100.0,
+     "grade": "A",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 0,
+     "highlight": ""
     },
     {
      "op": "op-da23c212eebc",
@@ -8572,10 +8737,10 @@
     "Su-33"
    ],
    "bio": "",
-   "missions": 17,
-   "score": 917.0,
-   "average": 53.9,
-   "best": 90.0,
+   "missions": 18,
+   "score": 1017.0,
+   "average": 56.5,
+   "best": 100.0,
    "air_kills": 0,
    "ground_kills": 7,
    "friendly_kills": 0,
@@ -8585,26 +8750,49 @@
    "grades": {
     "F": 4,
     "D": 2,
+    "A": 2,
     "C": 9,
-    "B": 1,
-    "A": 1
+    "B": 1
    },
    "mission_types": {
-    "SEAD": 11,
-    "FORMATION": 7,
-    "A-A": 7,
-    "CAS": 5,
-    "CCIP": 5,
+    "SEAD": 12,
+    "FORMATION": 8,
+    "A-A": 8,
+    "CCIP": 6,
+    "CAS": 6,
     "BFM": 3,
     "STRAFE": 3,
-    "BVR": 1,
+    "BVR": 2,
+    "STRIKE": 1,
+    "ACM": 1,
     "AAR": 1
    },
    "skills": [
     {
      "name": "CCIP Tactical Pattern",
      "type": "CCIP",
-     "score": 5.2,
+     "score": 10.0,
+     "max": 10,
+     "qualified": false
+    },
+    {
+     "name": "Formation",
+     "type": "FORMATION",
+     "score": 10.0,
+     "max": 10,
+     "qualified": false
+    },
+    {
+     "name": "Missile Kinematics",
+     "type": "A-A",
+     "score": 10.0,
+     "max": 10,
+     "qualified": false
+    },
+    {
+     "name": "Notching",
+     "type": "A-A",
+     "score": 10.0,
      "max": 10,
      "qualified": false
     },
@@ -8612,27 +8800,6 @@
      "name": "Basic Fighter Maneuver (BFM)",
      "type": "BFM",
      "score": 4.4,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "Missile Kinematics",
-     "type": "A-A",
-     "score": 4.4,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "Notching",
-     "type": "A-A",
-     "score": 4.4,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "Formation",
-     "type": "FORMATION",
-     "score": 3.5,
      "max": 10,
      "qualified": false
     }
@@ -8654,6 +8821,12 @@
      "instructors": [
       "Mazen Sameh"
      ]
+    },
+    {
+     "title": "Surface Attack Tactics",
+     "code": "SAT-1",
+     "status": "in_progress",
+     "instructors": []
     }
    ],
    "history": [
@@ -8695,6 +8868,30 @@
      "deaths": 1,
      "minutes": 17,
      "highlight": "In slot 7 (round 3), XTC successfully defeated one inbound AIM-9 (CPA 1,093 m) with a timely notch/break — the only confirmed missile defeat credited to XTC this sortie"
+    },
+    {
+     "op": "op-18d54cda8dcf",
+     "date": "2026-12-07",
+     "name": "Red Flag 2026",
+     "types": [
+      "CCIP",
+      "A-A",
+      "SEAD",
+      "STRIKE",
+      "BVR",
+      "ACM",
+      "CAS",
+      "FORMATION"
+     ],
+     "training": false,
+     "score": 100.0,
+     "grade": "A",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 0,
+     "highlight": ""
     },
     {
      "op": "op-20dcbbbeea3e",
@@ -11542,6 +11739,184 @@
    "instructor": "Sword",
    "patches": [],
    "report": "reports/op-255d5dd220d5.html"
+  },
+  {
+   "id": "op-18d54cda8dcf",
+   "date": "2026-12-07",
+   "name": "Red Flag 2026",
+   "kind": "manual",
+   "types": [
+    "CCIP",
+    "A-A",
+    "SEAD",
+    "STRIKE",
+    "BVR",
+    "ACM",
+    "CAS",
+    "FORMATION"
+   ],
+   "personal": false,
+   "training": false,
+   "brief": "",
+   "narrative": "",
+   "lessons": [],
+   "card": {
+    "mission_date": "2026-12-07",
+    "mission_time": "18:30",
+    "dep_rwy": "29L",
+    "arr_rwy": "29L",
+    "altn": "HEBA",
+    "laser": "1688",
+    "bingo": "2000",
+    "datalink": "010-024",
+    "loadout": "AIM-120C (1, 9) · GBU-10 (4, 6) · HTS pod (5L) · 300 gal tank (5) · Sniper (AAQ-33) (5R)",
+    "freqs": [
+     {
+      "label": "Jyanklis",
+      "mhz": "251.00"
+     },
+     {
+      "label": "Tactical (AWACS)",
+      "mhz": "253.00"
+     },
+     {
+      "label": "Tanker",
+      "mhz": "256.00"
+     }
+    ],
+    "headings": [
+     {
+      "label": "PUSH",
+      "deg": ""
+     },
+     {
+      "label": "EGRESS",
+      "deg": ""
+     }
+    ]
+   },
+   "teams": [
+    {
+     "name": "Viper",
+     "task": "TRAINING",
+     "size": 4,
+     "pilots": [
+      "Blacksky",
+      "Sword",
+      "mannan2349",
+      "Ibraheem"
+     ]
+    },
+    {
+     "name": "Cobra",
+     "task": "TRAINING",
+     "size": 4,
+     "pilots": [
+      "Megatron",
+      "[EAF] Taha",
+      "Omar"
+     ]
+    }
+   ],
+   "results": [
+    {
+     "callsign": "Pushmaster",
+     "member": true,
+     "squadron": "262 TFW",
+     "score": 100.0,
+     "grade": "A",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 0,
+     "highlights": [],
+     "improvements": [],
+     "note": ""
+    },
+    {
+     "callsign": "Sword",
+     "member": true,
+     "squadron": "EFWS \"THE MASTERS\"",
+     "score": 100.0,
+     "grade": "A",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 0,
+     "highlights": [],
+     "improvements": [],
+     "note": ""
+    },
+    {
+     "callsign": "Megatron",
+     "member": true,
+     "squadron": "272 TFW",
+     "score": 100.0,
+     "grade": "A",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 0,
+     "highlights": [],
+     "improvements": [],
+     "note": ""
+    },
+    {
+     "callsign": "Ibraheem",
+     "member": true,
+     "squadron": "",
+     "score": 100.0,
+     "grade": "A",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 0,
+     "highlights": [],
+     "improvements": [],
+     "note": ""
+    },
+    {
+     "callsign": "[EAF] Taha",
+     "member": true,
+     "squadron": "",
+     "score": 100.0,
+     "grade": "A",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 0,
+     "highlights": [],
+     "improvements": [],
+     "note": ""
+    },
+    {
+     "callsign": "Omar",
+     "member": true,
+     "squadron": "292 TFW \"EGYPT SNIPER\"",
+     "score": 100.0,
+     "grade": "A",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 0,
+     "highlights": [],
+     "improvements": [],
+     "note": ""
+    }
+   ],
+   "pilots": 6,
+   "average": 100.0,
+   "air_kills": 0,
+   "ground_kills": 0,
+   "instructor": "Sword",
+   "patches": [],
+   "report": ""
   },
   {
    "id": "op-da23c212eebc",
