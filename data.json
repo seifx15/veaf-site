@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T10:32:38+00:00",
+ "generated": "2026-12-21T11:38:13+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -6970,6 +6970,277 @@
    "logbook": null
   },
   {
+   "id": "P_7b64e69c8003",
+   "callsign": "Gmbekhit",
+   "rank": {
+    "full": "ملازم | Lieutenant | 𓅪☆",
+    "ar": "ملازم",
+    "en": "Lieutenant",
+    "insignia": "𓅪☆"
+   },
+   "rank_order": 10,
+   "active_days": 5,
+   "active_hours": 4.1,
+   "active_sorties": 9,
+   "active_ops": 7,
+   "last_active": "2026-12-10",
+   "photo": "",
+   "patches": [],
+   "squadron": "",
+   "squadron_patch": "",
+   "element": "",
+   "element_patch": "",
+   "also": [],
+   "former_element_patches": [],
+   "former_squadron_patches": [],
+   "joined": "2026-11-17",
+   "aircraft": [
+    "F-16C Viper"
+   ],
+   "bio": "",
+   "missions": 8,
+   "score": 418.0,
+   "average": 52.2,
+   "best": 70.0,
+   "air_kills": 16,
+   "ground_kills": 3,
+   "friendly_kills": 0,
+   "deaths": 11,
+   "hours": 5.0,
+   "last_flown": "2026-12-09",
+   "grades": {
+    "D": 3,
+    "C": 5
+   },
+   "mission_types": {
+    "A-A": 5,
+    "SEAD": 4,
+    "BFM": 2,
+    "FORMATION": 2,
+    "BVR": 1,
+    "AAR": 1,
+    "CAS": 1
+   },
+   "skills": [
+    {
+     "name": "Basic Fighter Maneuver (BFM)",
+     "type": "BFM",
+     "score": 4.2,
+     "max": 10,
+     "qualified": false
+    },
+    {
+     "name": "Formation",
+     "type": "FORMATION",
+     "score": 4.2,
+     "max": 10,
+     "qualified": false
+    },
+    {
+     "name": "Missile Kinematics",
+     "type": "A-A",
+     "score": 4.2,
+     "max": 10,
+     "qualified": false
+    },
+    {
+     "name": "Notching",
+     "type": "A-A",
+     "score": 4.2,
+     "max": 10,
+     "qualified": false
+    }
+   ],
+   "qualifications": 0,
+   "courses": [],
+   "history": [
+    {
+     "op": "op-255d5dd220d5",
+     "date": "2026-12-09",
+     "name": "BFM practice 3v5 · 23:05Z",
+     "types": [
+      "BFM",
+      "A-A",
+      "FORMATION",
+      "SEAD",
+      "BVR"
+     ],
+     "training": true,
+     "score": 42.0,
+     "grade": "D",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 3,
+     "minutes": 40,
+     "highlight": "In round 8 (A-A arena) gmbekhit successfully defeated 2 inbound AIM-9s fired by Neo at 13.5 and 17.3 nm (avgDefeatCPA 24,079 m) with sustained notch/defending geometry — correct defensive awareness at BVR ranges"
+    },
+    {
+     "op": "op-67f83aef4ad4",
+     "date": "2026-12-01",
+     "name": "gmbekhit · Air-to-air · 04:48Z",
+     "types": [
+      "A-A"
+     ],
+     "training": true,
+     "score": 60.0,
+     "grade": "C",
+     "air_kills": 3,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 3,
+     "minutes": 29,
+     "highlight": ""
+    },
+    {
+     "op": "op-880b062864cf",
+     "date": "2026-12-01",
+     "name": "gmbekhit · Air-to-air · 00:31Z",
+     "types": [
+      "A-A"
+     ],
+     "training": true,
+     "score": 68.0,
+     "grade": "C",
+     "air_kills": 11,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 4,
+     "minutes": 40,
+     "highlight": "Best kill efficiency in final slot (PVP_F16_BVR_R-1 / Round 15): 2 F-15ESE kills from 4 shots at 26.3–27.0 nm with CPA 7–231 m; simultaneously defeated 7 of 8 inbound missiles at avg CPA 5,607 m — best defensive performance of the sortie."
+    },
+    {
+     "op": "op-1bb4a7f59582",
+     "date": "2026-11-28",
+     "name": "gmbekhit · SEAD · 03:29Z",
+     "types": [
+      "SEAD",
+      "A-A"
+     ],
+     "training": true,
+     "score": 52.0,
+     "grade": "C",
+     "air_kills": 2,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 1,
+     "minutes": 41,
+     "highlight": "Defeated both SA-2 missiles fired at him (2/2, 100% defeat rate; CPAs 18,611 m and 19,072 m) while maintaining zero WEZ penetration — solid SEAD self-protection discipline on this occasion."
+    },
+    {
+     "op": "op-55991fe99845",
+     "date": "2026-11-26",
+     "name": "gmbekhit · Free flight · 02:51Z",
+     "types": [
+      "SEAD"
+     ],
+     "training": true,
+     "score": 70.0,
+     "grade": "C",
+     "air_kills": 0,
+     "ground_kills": 3,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 37,
+     "highlight": ""
+    },
+    {
+     "op": "op-cbd67fa104f3",
+     "date": "2026-11-25",
+     "name": "gmbekhit · BFM · 04:07Z",
+     "types": [
+      "BFM",
+      "A-A"
+     ],
+     "training": true,
+     "score": 32.0,
+     "grade": "D",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 34,
+     "highlight": "Demonstrated basic BFM awareness post-shots with notch/crank/cold defensive transitions at 2.4–2.8 nm, showing rudimentary situational awareness at close range."
+    },
+    {
+     "op": "op-2c107a0c6515",
+     "date": "2026-11-25",
+     "name": "Flight (4) · Refuelling + Formation · 00:18Z",
+     "types": [
+      "AAR",
+      "FORMATION"
+     ],
+     "training": true,
+     "score": 50.0,
+     "grade": "C",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 50,
+     "highlight": ""
+    },
+    {
+     "op": "op-695251a7673d",
+     "date": "2026-11-17",
+     "name": "CAS · 23:00Z",
+     "types": [
+      "CAS",
+      "SEAD"
+     ],
+     "training": true,
+     "score": 44.0,
+     "grade": "D",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 31,
+     "highlight": "Demonstrated positive formation participation — 63% of tracked time in a named formation (trail dominant at 22%, wedge 8%, spread 11%, route 9%), with 40 formation changes showing active position management during the first slot."
+    }
+   ],
+   "logbook": {
+    "hours": 4.7,
+    "by_aircraft": {
+     "F-16C Viper": 4.7
+    },
+    "by_map": {
+     "SinaiMap": 4.7
+    },
+    "flights": 37,
+    "sorties": 11,
+    "landings": 3,
+    "landing_grades": {
+     "A": 2,
+     "C": 1
+    },
+    "landing_avg": 85,
+    "traps": 0,
+    "aar_fills": 0,
+    "air_kills": 16,
+    "ground_kills": 3,
+    "deaths": 12,
+    "ejections": 0,
+    "kd": 1.58,
+    "weapons": {
+     "AIM_120C": {
+      "shots": 35,
+      "hits": 12
+     },
+     "AGM_88": {
+      "shots": 9,
+      "hits": 3
+     },
+     "AIM_9": {
+      "shots": 2,
+      "hits": 0
+     }
+    },
+    "first": "2026-11-17",
+    "last": "2026-12-10"
+   }
+  },
+  {
    "id": "P_20260712010732_566",
    "callsign": "H",
    "rank": {
@@ -8573,6 +8844,516 @@
    "logbook": null
   },
   {
+   "id": "P_8783963eb255",
+   "callsign": "XTC",
+   "rank": {
+    "full": "ملازم | Lieutenant | 𓅪☆",
+    "ar": "ملازم",
+    "en": "Lieutenant",
+    "insignia": "𓅪☆"
+   },
+   "rank_order": 10,
+   "active_days": 7,
+   "active_hours": 4.7,
+   "active_sorties": 5,
+   "active_ops": 6,
+   "last_active": "2026-12-12",
+   "photo": "",
+   "patches": [],
+   "squadron": "",
+   "squadron_patch": "",
+   "element": "",
+   "element_patch": "",
+   "also": [],
+   "former_element_patches": [],
+   "former_squadron_patches": [],
+   "joined": "2026-11-04",
+   "aircraft": [
+    "F/A-18C Hornet",
+    "Su-33"
+   ],
+   "bio": "",
+   "missions": 18,
+   "score": 1017.0,
+   "average": 56.5,
+   "best": 100.0,
+   "air_kills": 0,
+   "ground_kills": 7,
+   "friendly_kills": 0,
+   "deaths": 5,
+   "hours": 14.5,
+   "last_flown": "2026-12-12",
+   "grades": {
+    "F": 4,
+    "D": 2,
+    "A": 2,
+    "C": 9,
+    "B": 1
+   },
+   "mission_types": {
+    "SEAD": 12,
+    "FORMATION": 8,
+    "A-A": 8,
+    "CCIP": 6,
+    "CAS": 6,
+    "BFM": 3,
+    "STRAFE": 3,
+    "BVR": 2,
+    "STRIKE": 1,
+    "ACM": 1,
+    "AAR": 1
+   },
+   "skills": [
+    {
+     "name": "CCIP Tactical Pattern",
+     "type": "CCIP",
+     "score": 10.0,
+     "max": 10,
+     "qualified": false
+    },
+    {
+     "name": "Formation",
+     "type": "FORMATION",
+     "score": 10.0,
+     "max": 10,
+     "qualified": false
+    },
+    {
+     "name": "Missile Kinematics",
+     "type": "A-A",
+     "score": 10.0,
+     "max": 10,
+     "qualified": false
+    },
+    {
+     "name": "Notching",
+     "type": "A-A",
+     "score": 10.0,
+     "max": 10,
+     "qualified": false
+    },
+    {
+     "name": "Basic Fighter Maneuver (BFM)",
+     "type": "BFM",
+     "score": 4.4,
+     "max": 10,
+     "qualified": false
+    }
+   ],
+   "qualifications": 0,
+   "courses": [
+    {
+     "title": "Basic Fighter Maneuver",
+     "code": "BFM-1",
+     "status": "ready",
+     "instructors": [
+      "Sword"
+     ]
+    },
+    {
+     "title": "Beyond Visual Range",
+     "code": "BVR-1",
+     "status": "ready",
+     "instructors": [
+      "Mazen Sameh"
+     ]
+    },
+    {
+     "title": "Surface Attack Tactics",
+     "code": "SAT-1",
+     "status": "in_progress",
+     "instructors": []
+    }
+   ],
+   "history": [
+    {
+     "op": "op-b3ea8b1ca7e6",
+     "date": "2026-12-12",
+     "name": "Formation + SEAD · Omar, PushMaster, XTC +1 · 21:50Z",
+     "types": [
+      "FORMATION",
+      "SEAD"
+     ],
+     "training": true,
+     "score": 35.0,
+     "grade": "F",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 41,
+     "highlight": "Second landing at Jiyanklis showed marginal improvement in approach track (align 0.3°, centre 2.5 m) demonstrating the ability to find the runway centreline."
+    },
+    {
+     "op": "op-255d5dd220d5",
+     "date": "2026-12-09",
+     "name": "BFM practice 3v5 · 23:05Z",
+     "types": [
+      "BFM",
+      "A-A",
+      "FORMATION",
+      "SEAD",
+      "BVR"
+     ],
+     "training": true,
+     "score": 44.0,
+     "grade": "D",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 1,
+     "minutes": 17,
+     "highlight": "In slot 7 (round 3), XTC successfully defeated one inbound AIM-9 (CPA 1,093 m) with a timely notch/break — the only confirmed missile defeat credited to XTC this sortie"
+    },
+    {
+     "op": "op-18d54cda8dcf",
+     "date": "2026-12-07",
+     "name": "Red Flag 2026",
+     "types": [
+      "CCIP",
+      "A-A",
+      "SEAD",
+      "STRIKE",
+      "BVR",
+      "ACM",
+      "CAS",
+      "FORMATION"
+     ],
+     "training": false,
+     "score": 100.0,
+     "grade": "A",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 0,
+     "highlight": ""
+    },
+    {
+     "op": "op-20dcbbbeea3e",
+     "date": "2026-11-30",
+     "name": "9g flight (6) · Air-to-air + CAS + Formation · 21:17Z",
+     "types": [
+      "A-A",
+      "CAS",
+      "FORMATION",
+      "SEAD"
+     ],
+     "training": true,
+     "score": 58.0,
+     "grade": "C",
+     "air_kills": 0,
+     "ground_kills": 4,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 105,
+     "highlight": "Best precision CAS of the flight: 4x GBU-32 and 2x AGM-65F all direct hits (mean miss 0.0 m), 4 ground kills including 3 Leopard/armor-class targets — 100 % weapon effectiveness with zero fratricide and minimum threat exposure (14 s)."
+    },
+    {
+     "op": "op-9c24c254d02d",
+     "date": "2026-11-27",
+     "name": "XTC · BFM · 23:04Z",
+     "types": [
+      "BFM",
+      "A-A"
+     ],
+     "training": true,
+     "score": 50.0,
+     "grade": "C",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 9,
+     "highlight": "No deck busts recorded across the 9.3-minute sortie — the pilot kept the engagement above 3,230 ft AGL throughout, which is the one clean box to tick today."
+    },
+    {
+     "op": "op-2c107a0c6515",
+     "date": "2026-11-25",
+     "name": "Flight (4) · Refuelling + Formation · 00:18Z",
+     "types": [
+      "AAR",
+      "FORMATION"
+     ],
+     "training": true,
+     "score": 50.0,
+     "grade": "B",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 65,
+     "highlight": "Logged 37 AAR contacts across a 44-minute refuelling window, demonstrating persistent effort on the tanker"
+    },
+    {
+     "op": "op-6ff61319e5cd",
+     "date": "2026-11-23",
+     "name": "Maverick flight · 23:21Z",
+     "types": [
+      "CAS",
+      "SEAD",
+      "STRAFE"
+     ],
+     "training": true,
+     "score": 62.0,
+     "grade": "C",
+     "air_kills": 0,
+     "ground_kills": 1,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 47,
+     "highlight": "Logged 47 minutes of productive flying across two slots (slot 2: 30.8 min, slot 3: 16.3 min), survived all engagements, and scored the sortie's only confirmed ground kill — a BMP-1 IFV at 01:10:17 via gun."
+    },
+    {
+     "op": "op-695251a7673d",
+     "date": "2026-11-17",
+     "name": "CAS · 23:00Z",
+     "types": [
+      "CAS",
+      "SEAD"
+     ],
+     "training": true,
+     "score": 62.0,
+     "grade": "C",
+     "air_kills": 0,
+     "ground_kills": 2,
+     "friendly_kills": 0,
+     "deaths": 1,
+     "minutes": 29,
+     "highlight": "Only pilot to generate kills — 2× SOFT targets (GAZ-3308 and Ural-4320T) across two separate CAS tasks, with the Maverick/gun combination demonstrating initiative to press the attack when the AGM-65F missed."
+    },
+    {
+     "op": "op-5f55d4eb893f",
+     "date": "2026-11-13",
+     "name": "Tactical Pattern and Airmanship",
+     "types": [
+      "A-A",
+      "CCIP",
+      "SEAD"
+     ],
+     "training": true,
+     "score": 52.0,
+     "grade": "C",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 1,
+     "minutes": 30,
+     "highlight": "Best single pass of the BDU-45 runs: Run 1 at 15.2 m CEP (10 m left, 11 m short) is very close to shack territory — solid first-pass technique."
+    },
+    {
+     "op": "op-37766af98ef2",
+     "date": "2026-11-12",
+     "name": "vFS F-16 Staffeltraining",
+     "types": [
+      "CCIP",
+      "CAS",
+      "FORMATION"
+     ],
+     "training": false,
+     "score": 40.0,
+     "grade": "F",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 0,
+     "highlight": ""
+    },
+    {
+     "op": "op-e479fd5da400",
+     "date": "2026-11-11",
+     "name": "Strafe · 19:22Z",
+     "types": [
+      "STRAFE",
+      "SEAD"
+     ],
+     "training": true,
+     "score": 42.0,
+     "grade": "D",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 161,
+     "highlight": "AGM-65F 25% hit rate (1/4) with one confirmed impact at 0.2 nm CPA 132 m shows some sensor employment."
+    },
+    {
+     "op": "op-37e02481772a",
+     "date": "2026-11-10",
+     "name": "Strafe · 21:04Z",
+     "types": [
+      "STRAFE",
+      "CCIP",
+      "SEAD"
+     ],
+     "training": true,
+     "score": 50.0,
+     "grade": "F",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 58,
+     "highlight": "Rejoined formation once in 59 s (best join) — when motivated, the pilot can close to position acceptably."
+    },
+    {
+     "op": "op-9d71a7b1ec92",
+     "date": "2026-11-10",
+     "name": "Air-to-air · 11:44Z",
+     "types": [
+      "A-A",
+      "SEAD"
+     ],
+     "training": true,
+     "score": 70.0,
+     "grade": "C",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 1,
+     "minutes": 76,
+     "highlight": ""
+    },
+    {
+     "op": "op-6db480fa2dff",
+     "date": "2026-11-09",
+     "name": "EAF Caucasus Training | Taha",
+     "types": [
+      "A-A",
+      "SEAD"
+     ],
+     "training": true,
+     "score": 50.0,
+     "grade": "C",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 111,
+     "highlight": ""
+    },
+    {
+     "op": "op-4091a652ca5c",
+     "date": "2026-11-08",
+     "name": "Destruction of Enemy Air Defences",
+     "types": [
+      "SEAD",
+      "FORMATION",
+      "CAS"
+     ],
+     "training": true,
+     "score": 50.0,
+     "grade": "C",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 1,
+     "minutes": 21,
+     "highlight": "Slot appeared late in the mission — no telemetry data sufficient for grading."
+    },
+    {
+     "op": "op-241f54c637de",
+     "date": "2026-11-07",
+     "name": "Basic Fighter Maneuver",
+     "types": [
+      "BFM"
+     ],
+     "training": true,
+     "score": 90.0,
+     "grade": "A",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 0,
+     "highlight": ""
+    },
+    {
+     "op": "op-891c2c93dd5d",
+     "date": "2026-11-05",
+     "name": "Basic Surface Attack | Tactical Pattern",
+     "types": [
+      "A-A",
+      "CCIP"
+     ],
+     "training": true,
+     "score": 62.0,
+     "grade": "C",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 44,
+     "highlight": "Longest continuous presence on the server (43.5 min), providing a stable element for the other pilots joining throughout the session — consistent energy management with zero timeEnergyPoor events across 2,612 telemetry samples."
+    },
+    {
+     "op": "op-e5b6fbd54e25",
+     "date": "2026-11-05",
+     "name": "Basic Surface Attack | Tactical Pattern",
+     "types": [
+      "CCIP",
+      "FORMATION"
+     ],
+     "training": true,
+     "score": 50.0,
+     "grade": "F",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 54,
+     "highlight": "Flew the FA-18C for 53.5 minutes with no deaths — sortie completion without attrition is a baseline positive."
+    }
+   ],
+   "logbook": {
+    "hours": 15.2,
+    "by_aircraft": {
+     "F/A-18C Hornet": 15.2
+    },
+    "by_map": {
+     "SinaiMap": 10.7,
+     "Caucasus": 3.6,
+     "?": 0.9
+    },
+    "flights": 45,
+    "sorties": 25,
+    "landings": 4,
+    "landing_grades": {
+     "D": 2,
+     "F": 2
+    },
+    "landing_avg": 45,
+    "traps": 0,
+    "aar_fills": 0,
+    "air_kills": 2,
+    "ground_kills": 8,
+    "deaths": 17,
+    "ejections": 0,
+    "kd": 0.59,
+    "weapons": {
+     "AIM_9": {
+      "shots": 5,
+      "hits": 0
+     },
+     "GBU_32_V_2B": {
+      "shots": 4,
+      "hits": 4
+     },
+     "AIM_120C": {
+      "shots": 3,
+      "hits": 3
+     },
+     "AGM_65F": {
+      "shots": 2,
+      "hits": 2
+     }
+    },
+    "first": "2026-11-04",
+    "last": "2026-12-12"
+   }
+  },
+  {
    "id": "P_ea29ef53c2ba",
    "callsign": "'Aresdin 👁️",
    "rank": {
@@ -9393,277 +10174,6 @@
    "courses": [],
    "history": [],
    "logbook": null
-  },
-  {
-   "id": "P_7b64e69c8003",
-   "callsign": "Gmbekhit",
-   "rank": {
-    "full": "طالب | Student",
-    "ar": "طالب",
-    "en": "Student",
-    "insignia": ""
-   },
-   "rank_order": 11,
-   "active_days": 5,
-   "active_hours": 4.1,
-   "active_sorties": 9,
-   "active_ops": 7,
-   "last_active": "2026-12-10",
-   "photo": "",
-   "patches": [],
-   "squadron": "",
-   "squadron_patch": "",
-   "element": "",
-   "element_patch": "",
-   "also": [],
-   "former_element_patches": [],
-   "former_squadron_patches": [],
-   "joined": "2026-11-17",
-   "aircraft": [
-    "F-16C Viper"
-   ],
-   "bio": "",
-   "missions": 8,
-   "score": 418.0,
-   "average": 52.2,
-   "best": 70.0,
-   "air_kills": 16,
-   "ground_kills": 3,
-   "friendly_kills": 0,
-   "deaths": 11,
-   "hours": 5.0,
-   "last_flown": "2026-12-09",
-   "grades": {
-    "D": 3,
-    "C": 5
-   },
-   "mission_types": {
-    "A-A": 5,
-    "SEAD": 4,
-    "BFM": 2,
-    "FORMATION": 2,
-    "BVR": 1,
-    "AAR": 1,
-    "CAS": 1
-   },
-   "skills": [
-    {
-     "name": "Basic Fighter Maneuver (BFM)",
-     "type": "BFM",
-     "score": 4.2,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "Formation",
-     "type": "FORMATION",
-     "score": 4.2,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "Missile Kinematics",
-     "type": "A-A",
-     "score": 4.2,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "Notching",
-     "type": "A-A",
-     "score": 4.2,
-     "max": 10,
-     "qualified": false
-    }
-   ],
-   "qualifications": 0,
-   "courses": [],
-   "history": [
-    {
-     "op": "op-255d5dd220d5",
-     "date": "2026-12-09",
-     "name": "BFM practice 3v5 · 23:05Z",
-     "types": [
-      "BFM",
-      "A-A",
-      "FORMATION",
-      "SEAD",
-      "BVR"
-     ],
-     "training": true,
-     "score": 42.0,
-     "grade": "D",
-     "air_kills": 0,
-     "ground_kills": 0,
-     "friendly_kills": 0,
-     "deaths": 3,
-     "minutes": 40,
-     "highlight": "In round 8 (A-A arena) gmbekhit successfully defeated 2 inbound AIM-9s fired by Neo at 13.5 and 17.3 nm (avgDefeatCPA 24,079 m) with sustained notch/defending geometry — correct defensive awareness at BVR ranges"
-    },
-    {
-     "op": "op-67f83aef4ad4",
-     "date": "2026-12-01",
-     "name": "gmbekhit · Air-to-air · 04:48Z",
-     "types": [
-      "A-A"
-     ],
-     "training": true,
-     "score": 60.0,
-     "grade": "C",
-     "air_kills": 3,
-     "ground_kills": 0,
-     "friendly_kills": 0,
-     "deaths": 3,
-     "minutes": 29,
-     "highlight": ""
-    },
-    {
-     "op": "op-880b062864cf",
-     "date": "2026-12-01",
-     "name": "gmbekhit · Air-to-air · 00:31Z",
-     "types": [
-      "A-A"
-     ],
-     "training": true,
-     "score": 68.0,
-     "grade": "C",
-     "air_kills": 11,
-     "ground_kills": 0,
-     "friendly_kills": 0,
-     "deaths": 4,
-     "minutes": 40,
-     "highlight": "Best kill efficiency in final slot (PVP_F16_BVR_R-1 / Round 15): 2 F-15ESE kills from 4 shots at 26.3–27.0 nm with CPA 7–231 m; simultaneously defeated 7 of 8 inbound missiles at avg CPA 5,607 m — best defensive performance of the sortie."
-    },
-    {
-     "op": "op-1bb4a7f59582",
-     "date": "2026-11-28",
-     "name": "gmbekhit · SEAD · 03:29Z",
-     "types": [
-      "SEAD",
-      "A-A"
-     ],
-     "training": true,
-     "score": 52.0,
-     "grade": "C",
-     "air_kills": 2,
-     "ground_kills": 0,
-     "friendly_kills": 0,
-     "deaths": 1,
-     "minutes": 41,
-     "highlight": "Defeated both SA-2 missiles fired at him (2/2, 100% defeat rate; CPAs 18,611 m and 19,072 m) while maintaining zero WEZ penetration — solid SEAD self-protection discipline on this occasion."
-    },
-    {
-     "op": "op-55991fe99845",
-     "date": "2026-11-26",
-     "name": "gmbekhit · Free flight · 02:51Z",
-     "types": [
-      "SEAD"
-     ],
-     "training": true,
-     "score": 70.0,
-     "grade": "C",
-     "air_kills": 0,
-     "ground_kills": 3,
-     "friendly_kills": 0,
-     "deaths": 0,
-     "minutes": 37,
-     "highlight": ""
-    },
-    {
-     "op": "op-cbd67fa104f3",
-     "date": "2026-11-25",
-     "name": "gmbekhit · BFM · 04:07Z",
-     "types": [
-      "BFM",
-      "A-A"
-     ],
-     "training": true,
-     "score": 32.0,
-     "grade": "D",
-     "air_kills": 0,
-     "ground_kills": 0,
-     "friendly_kills": 0,
-     "deaths": 0,
-     "minutes": 34,
-     "highlight": "Demonstrated basic BFM awareness post-shots with notch/crank/cold defensive transitions at 2.4–2.8 nm, showing rudimentary situational awareness at close range."
-    },
-    {
-     "op": "op-2c107a0c6515",
-     "date": "2026-11-25",
-     "name": "Flight (4) · Refuelling + Formation · 00:18Z",
-     "types": [
-      "AAR",
-      "FORMATION"
-     ],
-     "training": true,
-     "score": 50.0,
-     "grade": "C",
-     "air_kills": 0,
-     "ground_kills": 0,
-     "friendly_kills": 0,
-     "deaths": 0,
-     "minutes": 50,
-     "highlight": ""
-    },
-    {
-     "op": "op-695251a7673d",
-     "date": "2026-11-17",
-     "name": "CAS · 23:00Z",
-     "types": [
-      "CAS",
-      "SEAD"
-     ],
-     "training": true,
-     "score": 44.0,
-     "grade": "D",
-     "air_kills": 0,
-     "ground_kills": 0,
-     "friendly_kills": 0,
-     "deaths": 0,
-     "minutes": 31,
-     "highlight": "Demonstrated positive formation participation — 63% of tracked time in a named formation (trail dominant at 22%, wedge 8%, spread 11%, route 9%), with 40 formation changes showing active position management during the first slot."
-    }
-   ],
-   "logbook": {
-    "hours": 4.7,
-    "by_aircraft": {
-     "F-16C Viper": 4.7
-    },
-    "by_map": {
-     "SinaiMap": 4.7
-    },
-    "flights": 37,
-    "sorties": 11,
-    "landings": 3,
-    "landing_grades": {
-     "A": 2,
-     "C": 1
-    },
-    "landing_avg": 85,
-    "traps": 0,
-    "aar_fills": 0,
-    "air_kills": 16,
-    "ground_kills": 3,
-    "deaths": 12,
-    "ejections": 0,
-    "kd": 1.58,
-    "weapons": {
-     "AIM_120C": {
-      "shots": 35,
-      "hits": 12
-     },
-     "AGM_88": {
-      "shots": 9,
-      "hits": 3
-     },
-     "AIM_9": {
-      "shots": 2,
-      "hits": 0
-     }
-    },
-    "first": "2026-11-17",
-    "last": "2026-12-10"
-   }
   },
   {
    "id": "P_0cc142cf178c",
@@ -10840,516 +11350,6 @@
    "courses": [],
    "history": [],
    "logbook": null
-  },
-  {
-   "id": "P_8783963eb255",
-   "callsign": "XTC",
-   "rank": {
-    "full": "طالب | Student",
-    "ar": "طالب",
-    "en": "Student",
-    "insignia": ""
-   },
-   "rank_order": 11,
-   "active_days": 7,
-   "active_hours": 4.7,
-   "active_sorties": 5,
-   "active_ops": 6,
-   "last_active": "2026-12-12",
-   "photo": "",
-   "patches": [],
-   "squadron": "",
-   "squadron_patch": "",
-   "element": "",
-   "element_patch": "",
-   "also": [],
-   "former_element_patches": [],
-   "former_squadron_patches": [],
-   "joined": "2026-11-04",
-   "aircraft": [
-    "F/A-18C Hornet",
-    "Su-33"
-   ],
-   "bio": "",
-   "missions": 18,
-   "score": 1017.0,
-   "average": 56.5,
-   "best": 100.0,
-   "air_kills": 0,
-   "ground_kills": 7,
-   "friendly_kills": 0,
-   "deaths": 5,
-   "hours": 14.5,
-   "last_flown": "2026-12-12",
-   "grades": {
-    "F": 4,
-    "D": 2,
-    "A": 2,
-    "C": 9,
-    "B": 1
-   },
-   "mission_types": {
-    "SEAD": 12,
-    "FORMATION": 8,
-    "A-A": 8,
-    "CCIP": 6,
-    "CAS": 6,
-    "BFM": 3,
-    "STRAFE": 3,
-    "BVR": 2,
-    "STRIKE": 1,
-    "ACM": 1,
-    "AAR": 1
-   },
-   "skills": [
-    {
-     "name": "CCIP Tactical Pattern",
-     "type": "CCIP",
-     "score": 10.0,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "Formation",
-     "type": "FORMATION",
-     "score": 10.0,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "Missile Kinematics",
-     "type": "A-A",
-     "score": 10.0,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "Notching",
-     "type": "A-A",
-     "score": 10.0,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "Basic Fighter Maneuver (BFM)",
-     "type": "BFM",
-     "score": 4.4,
-     "max": 10,
-     "qualified": false
-    }
-   ],
-   "qualifications": 0,
-   "courses": [
-    {
-     "title": "Basic Fighter Maneuver",
-     "code": "BFM-1",
-     "status": "ready",
-     "instructors": [
-      "Sword"
-     ]
-    },
-    {
-     "title": "Beyond Visual Range",
-     "code": "BVR-1",
-     "status": "ready",
-     "instructors": [
-      "Mazen Sameh"
-     ]
-    },
-    {
-     "title": "Surface Attack Tactics",
-     "code": "SAT-1",
-     "status": "in_progress",
-     "instructors": []
-    }
-   ],
-   "history": [
-    {
-     "op": "op-b3ea8b1ca7e6",
-     "date": "2026-12-12",
-     "name": "Formation + SEAD · Omar, PushMaster, XTC +1 · 21:50Z",
-     "types": [
-      "FORMATION",
-      "SEAD"
-     ],
-     "training": true,
-     "score": 35.0,
-     "grade": "F",
-     "air_kills": 0,
-     "ground_kills": 0,
-     "friendly_kills": 0,
-     "deaths": 0,
-     "minutes": 41,
-     "highlight": "Second landing at Jiyanklis showed marginal improvement in approach track (align 0.3°, centre 2.5 m) demonstrating the ability to find the runway centreline."
-    },
-    {
-     "op": "op-255d5dd220d5",
-     "date": "2026-12-09",
-     "name": "BFM practice 3v5 · 23:05Z",
-     "types": [
-      "BFM",
-      "A-A",
-      "FORMATION",
-      "SEAD",
-      "BVR"
-     ],
-     "training": true,
-     "score": 44.0,
-     "grade": "D",
-     "air_kills": 0,
-     "ground_kills": 0,
-     "friendly_kills": 0,
-     "deaths": 1,
-     "minutes": 17,
-     "highlight": "In slot 7 (round 3), XTC successfully defeated one inbound AIM-9 (CPA 1,093 m) with a timely notch/break — the only confirmed missile defeat credited to XTC this sortie"
-    },
-    {
-     "op": "op-18d54cda8dcf",
-     "date": "2026-12-07",
-     "name": "Red Flag 2026",
-     "types": [
-      "CCIP",
-      "A-A",
-      "SEAD",
-      "STRIKE",
-      "BVR",
-      "ACM",
-      "CAS",
-      "FORMATION"
-     ],
-     "training": false,
-     "score": 100.0,
-     "grade": "A",
-     "air_kills": 0,
-     "ground_kills": 0,
-     "friendly_kills": 0,
-     "deaths": 0,
-     "minutes": 0,
-     "highlight": ""
-    },
-    {
-     "op": "op-20dcbbbeea3e",
-     "date": "2026-11-30",
-     "name": "9g flight (6) · Air-to-air + CAS + Formation · 21:17Z",
-     "types": [
-      "A-A",
-      "CAS",
-      "FORMATION",
-      "SEAD"
-     ],
-     "training": true,
-     "score": 58.0,
-     "grade": "C",
-     "air_kills": 0,
-     "ground_kills": 4,
-     "friendly_kills": 0,
-     "deaths": 0,
-     "minutes": 105,
-     "highlight": "Best precision CAS of the flight: 4x GBU-32 and 2x AGM-65F all direct hits (mean miss 0.0 m), 4 ground kills including 3 Leopard/armor-class targets — 100 % weapon effectiveness with zero fratricide and minimum threat exposure (14 s)."
-    },
-    {
-     "op": "op-9c24c254d02d",
-     "date": "2026-11-27",
-     "name": "XTC · BFM · 23:04Z",
-     "types": [
-      "BFM",
-      "A-A"
-     ],
-     "training": true,
-     "score": 50.0,
-     "grade": "C",
-     "air_kills": 0,
-     "ground_kills": 0,
-     "friendly_kills": 0,
-     "deaths": 0,
-     "minutes": 9,
-     "highlight": "No deck busts recorded across the 9.3-minute sortie — the pilot kept the engagement above 3,230 ft AGL throughout, which is the one clean box to tick today."
-    },
-    {
-     "op": "op-2c107a0c6515",
-     "date": "2026-11-25",
-     "name": "Flight (4) · Refuelling + Formation · 00:18Z",
-     "types": [
-      "AAR",
-      "FORMATION"
-     ],
-     "training": true,
-     "score": 50.0,
-     "grade": "B",
-     "air_kills": 0,
-     "ground_kills": 0,
-     "friendly_kills": 0,
-     "deaths": 0,
-     "minutes": 65,
-     "highlight": "Logged 37 AAR contacts across a 44-minute refuelling window, demonstrating persistent effort on the tanker"
-    },
-    {
-     "op": "op-6ff61319e5cd",
-     "date": "2026-11-23",
-     "name": "Maverick flight · 23:21Z",
-     "types": [
-      "CAS",
-      "SEAD",
-      "STRAFE"
-     ],
-     "training": true,
-     "score": 62.0,
-     "grade": "C",
-     "air_kills": 0,
-     "ground_kills": 1,
-     "friendly_kills": 0,
-     "deaths": 0,
-     "minutes": 47,
-     "highlight": "Logged 47 minutes of productive flying across two slots (slot 2: 30.8 min, slot 3: 16.3 min), survived all engagements, and scored the sortie's only confirmed ground kill — a BMP-1 IFV at 01:10:17 via gun."
-    },
-    {
-     "op": "op-695251a7673d",
-     "date": "2026-11-17",
-     "name": "CAS · 23:00Z",
-     "types": [
-      "CAS",
-      "SEAD"
-     ],
-     "training": true,
-     "score": 62.0,
-     "grade": "C",
-     "air_kills": 0,
-     "ground_kills": 2,
-     "friendly_kills": 0,
-     "deaths": 1,
-     "minutes": 29,
-     "highlight": "Only pilot to generate kills — 2× SOFT targets (GAZ-3308 and Ural-4320T) across two separate CAS tasks, with the Maverick/gun combination demonstrating initiative to press the attack when the AGM-65F missed."
-    },
-    {
-     "op": "op-5f55d4eb893f",
-     "date": "2026-11-13",
-     "name": "Tactical Pattern and Airmanship",
-     "types": [
-      "A-A",
-      "CCIP",
-      "SEAD"
-     ],
-     "training": true,
-     "score": 52.0,
-     "grade": "C",
-     "air_kills": 0,
-     "ground_kills": 0,
-     "friendly_kills": 0,
-     "deaths": 1,
-     "minutes": 30,
-     "highlight": "Best single pass of the BDU-45 runs: Run 1 at 15.2 m CEP (10 m left, 11 m short) is very close to shack territory — solid first-pass technique."
-    },
-    {
-     "op": "op-37766af98ef2",
-     "date": "2026-11-12",
-     "name": "vFS F-16 Staffeltraining",
-     "types": [
-      "CCIP",
-      "CAS",
-      "FORMATION"
-     ],
-     "training": false,
-     "score": 40.0,
-     "grade": "F",
-     "air_kills": 0,
-     "ground_kills": 0,
-     "friendly_kills": 0,
-     "deaths": 0,
-     "minutes": 0,
-     "highlight": ""
-    },
-    {
-     "op": "op-e479fd5da400",
-     "date": "2026-11-11",
-     "name": "Strafe · 19:22Z",
-     "types": [
-      "STRAFE",
-      "SEAD"
-     ],
-     "training": true,
-     "score": 42.0,
-     "grade": "D",
-     "air_kills": 0,
-     "ground_kills": 0,
-     "friendly_kills": 0,
-     "deaths": 0,
-     "minutes": 161,
-     "highlight": "AGM-65F 25% hit rate (1/4) with one confirmed impact at 0.2 nm CPA 132 m shows some sensor employment."
-    },
-    {
-     "op": "op-37e02481772a",
-     "date": "2026-11-10",
-     "name": "Strafe · 21:04Z",
-     "types": [
-      "STRAFE",
-      "CCIP",
-      "SEAD"
-     ],
-     "training": true,
-     "score": 50.0,
-     "grade": "F",
-     "air_kills": 0,
-     "ground_kills": 0,
-     "friendly_kills": 0,
-     "deaths": 0,
-     "minutes": 58,
-     "highlight": "Rejoined formation once in 59 s (best join) — when motivated, the pilot can close to position acceptably."
-    },
-    {
-     "op": "op-9d71a7b1ec92",
-     "date": "2026-11-10",
-     "name": "Air-to-air · 11:44Z",
-     "types": [
-      "A-A",
-      "SEAD"
-     ],
-     "training": true,
-     "score": 70.0,
-     "grade": "C",
-     "air_kills": 0,
-     "ground_kills": 0,
-     "friendly_kills": 0,
-     "deaths": 1,
-     "minutes": 76,
-     "highlight": ""
-    },
-    {
-     "op": "op-6db480fa2dff",
-     "date": "2026-11-09",
-     "name": "EAF Caucasus Training | Taha",
-     "types": [
-      "A-A",
-      "SEAD"
-     ],
-     "training": true,
-     "score": 50.0,
-     "grade": "C",
-     "air_kills": 0,
-     "ground_kills": 0,
-     "friendly_kills": 0,
-     "deaths": 0,
-     "minutes": 111,
-     "highlight": ""
-    },
-    {
-     "op": "op-4091a652ca5c",
-     "date": "2026-11-08",
-     "name": "Destruction of Enemy Air Defences",
-     "types": [
-      "SEAD",
-      "FORMATION",
-      "CAS"
-     ],
-     "training": true,
-     "score": 50.0,
-     "grade": "C",
-     "air_kills": 0,
-     "ground_kills": 0,
-     "friendly_kills": 0,
-     "deaths": 1,
-     "minutes": 21,
-     "highlight": "Slot appeared late in the mission — no telemetry data sufficient for grading."
-    },
-    {
-     "op": "op-241f54c637de",
-     "date": "2026-11-07",
-     "name": "Basic Fighter Maneuver",
-     "types": [
-      "BFM"
-     ],
-     "training": true,
-     "score": 90.0,
-     "grade": "A",
-     "air_kills": 0,
-     "ground_kills": 0,
-     "friendly_kills": 0,
-     "deaths": 0,
-     "minutes": 0,
-     "highlight": ""
-    },
-    {
-     "op": "op-891c2c93dd5d",
-     "date": "2026-11-05",
-     "name": "Basic Surface Attack | Tactical Pattern",
-     "types": [
-      "A-A",
-      "CCIP"
-     ],
-     "training": true,
-     "score": 62.0,
-     "grade": "C",
-     "air_kills": 0,
-     "ground_kills": 0,
-     "friendly_kills": 0,
-     "deaths": 0,
-     "minutes": 44,
-     "highlight": "Longest continuous presence on the server (43.5 min), providing a stable element for the other pilots joining throughout the session — consistent energy management with zero timeEnergyPoor events across 2,612 telemetry samples."
-    },
-    {
-     "op": "op-e5b6fbd54e25",
-     "date": "2026-11-05",
-     "name": "Basic Surface Attack | Tactical Pattern",
-     "types": [
-      "CCIP",
-      "FORMATION"
-     ],
-     "training": true,
-     "score": 50.0,
-     "grade": "F",
-     "air_kills": 0,
-     "ground_kills": 0,
-     "friendly_kills": 0,
-     "deaths": 0,
-     "minutes": 54,
-     "highlight": "Flew the FA-18C for 53.5 minutes with no deaths — sortie completion without attrition is a baseline positive."
-    }
-   ],
-   "logbook": {
-    "hours": 15.2,
-    "by_aircraft": {
-     "F/A-18C Hornet": 15.2
-    },
-    "by_map": {
-     "SinaiMap": 10.7,
-     "Caucasus": 3.6,
-     "?": 0.9
-    },
-    "flights": 45,
-    "sorties": 25,
-    "landings": 4,
-    "landing_grades": {
-     "D": 2,
-     "F": 2
-    },
-    "landing_avg": 45,
-    "traps": 0,
-    "aar_fills": 0,
-    "air_kills": 2,
-    "ground_kills": 8,
-    "deaths": 17,
-    "ejections": 0,
-    "kd": 0.59,
-    "weapons": {
-     "AIM_9": {
-      "shots": 5,
-      "hits": 0
-     },
-     "GBU_32_V_2B": {
-      "shots": 4,
-      "hits": 4
-     },
-     "AIM_120C": {
-      "shots": 3,
-      "hits": 3
-     },
-     "AGM_65F": {
-      "shots": 2,
-      "hits": 2
-     }
-    },
-    "first": "2026-11-04",
-    "last": "2026-12-12"
-   }
   },
   {
    "id": "P_151866fac6f3",
