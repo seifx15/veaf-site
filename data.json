@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T02:26:51+00:00",
+ "generated": "2026-12-21T02:27:52+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -21162,6 +21162,31 @@
     "Omar",
     "Ibraheem"
    ],
+   "reserves": []
+  },
+  {
+   "id": "op-329a98f9fe68",
+   "op_id": "OP_329a98f9fe68",
+   "open": true,
+   "kneeboard": [],
+   "date": "2026-12-26",
+   "name": "Student Saturdays",
+   "types": [],
+   "patches": [],
+   "brief": "",
+   "card": {
+    "mission_date": "2026-12-26",
+    "mission_time": "19:30"
+   },
+   "teams": [
+    {
+     "name": "Viper",
+     "task": "TRAINING",
+     "size": 4,
+     "pilots": []
+    }
+   ],
+   "signed": [],
    "reserves": []
   }
  ],
