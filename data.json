@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T22:41:55+00:00",
+ "generated": "2026-12-22T22:42:55+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -72,7 +72,7 @@
    "rank_order": 1,
    "active_days": 9,
    "active_hours": 4.7,
-   "active_sorties": 9,
+   "active_sorties": 8,
    "active_ops": 9,
    "last_active": "2026-12-22",
    "photo": "https://veaf-app.veaf-2ff4d6.workers.dev/photo/P_20260708193733_285?v=1794279024",
@@ -1111,12 +1111,12 @@
      "F-16C Viper": 12.7
     },
     "by_map": {
-     "SinaiMap": 10.3,
+     "SinaiMap": 10.4,
      "?": 1.2,
      "Caucasus": 1.1
     },
     "flights": 48,
-    "sorties": 23,
+    "sorties": 22,
     "landings": 4,
     "landing_grades": {
      "B": 3,
@@ -1132,8 +1132,8 @@
     "kd": 1.58,
     "weapons": {
      "AIM_120C": {
-      "shots": 61,
-      "hits": 26
+      "shots": 63,
+      "hits": 27
      },
      "HYDRA_70_MK5": {
       "shots": 38,
@@ -3737,7 +3737,7 @@
    },
    "rank_order": 8,
    "active_days": 3,
-   "active_hours": 1.4,
+   "active_hours": 1.5,
    "active_sorties": 0,
    "active_ops": 3,
    "last_active": "2026-12-22",
@@ -5275,8 +5275,8 @@
    "rank_order": 9,
    "active_days": 2,
    "active_hours": 1.1,
-   "active_sorties": 1,
-   "active_ops": 1,
+   "active_sorties": 0,
+   "active_ops": 2,
    "last_active": "2026-12-22",
    "photo": "",
    "patches": [],
@@ -5670,7 +5670,7 @@
      "SinaiMap": 4.0
     },
     "flights": 13,
-    "sorties": 10,
+    "sorties": 9,
     "landings": 1,
     "landing_grades": {
      "A": 1
@@ -5685,7 +5685,7 @@
     "kd": 0.83,
     "weapons": {
      "AIM_120C": {
-      "shots": 19,
+      "shots": 21,
       "hits": 2
      },
      "AIM_9": {
