@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T22:22:40+00:00",
+ "generated": "2026-12-22T22:23:40+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -73,7 +73,7 @@
    "active_days": 9,
    "active_hours": 4.4,
    "active_sorties": 8,
-   "active_ops": 8,
+   "active_ops": 9,
    "last_active": "2026-12-22",
    "photo": "https://veaf-app.veaf-2ff4d6.workers.dev/photo/P_20260708193733_285?v=1794279024",
    "patches": [],
@@ -4638,7 +4638,7 @@
      "SinaiMap": 11.6,
      "?": 0.8
     },
-    "flights": 56,
+    "flights": 55,
     "sorties": 24,
     "landings": 0,
     "landing_grades": {},
