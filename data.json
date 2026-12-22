@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T19:55:39+00:00",
+ "generated": "2026-12-22T19:56:40+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -1111,11 +1111,11 @@
      "F-16C Viper": 12.3
     },
     "by_map": {
-     "SinaiMap": 9.9,
+     "SinaiMap": 10.0,
      "?": 1.2,
      "Caucasus": 1.1
     },
-    "flights": 42,
+    "flights": 43,
     "sorties": 22,
     "landings": 4,
     "landing_grades": {
@@ -1980,7 +1980,7 @@
      "SinaiMap": 6.8,
      "Caucasus": 0.3
     },
-    "flights": 25,
+    "flights": 26,
     "sorties": 15,
     "landings": 0,
     "landing_grades": {},
@@ -3734,7 +3734,7 @@
    "rank_order": 8,
    "active_days": 3,
    "active_hours": 1.2,
-   "active_sorties": 1,
+   "active_sorties": 0,
    "active_ops": 2,
    "last_active": "2026-12-22",
    "photo": "",
@@ -4626,34 +4626,34 @@
     }
    ],
    "logbook": {
-    "hours": 12.3,
+    "hours": 12.4,
     "by_aircraft": {
-     "F-16C Viper": 12.3
+     "F-16C Viper": 12.4
     },
     "by_map": {
      "SinaiMap": 11.5,
      "?": 0.8
     },
-    "flights": 51,
-    "sorties": 25,
+    "flights": 53,
+    "sorties": 24,
     "landings": 0,
     "landing_grades": {},
     "landing_avg": null,
     "traps": 0,
     "aar_fills": 0,
-    "air_kills": 31,
+    "air_kills": 32,
     "ground_kills": 2,
     "deaths": 30,
     "ejections": 0,
-    "kd": 1.1,
+    "kd": 1.13,
     "weapons": {
      "AIM_9": {
       "shots": 87,
       "hits": 1
      },
      "AIM_120C": {
-      "shots": 36,
-      "hits": 4
+      "shots": 39,
+      "hits": 5
      }
     },
     "first": "2026-10-17",
@@ -8855,7 +8855,7 @@
    "rank_order": 10,
    "active_days": 8,
    "active_hours": 4.8,
-   "active_sorties": 6,
+   "active_sorties": 5,
    "active_ops": 7,
    "last_active": "2026-12-22",
    "photo": "",
@@ -9316,8 +9316,8 @@
      "Caucasus": 3.6,
      "?": 0.9
     },
-    "flights": 48,
-    "sorties": 26,
+    "flights": 49,
+    "sorties": 25,
     "landings": 4,
     "landing_grades": {
      "D": 2,
@@ -9326,15 +9326,15 @@
     "landing_avg": 45,
     "traps": 0,
     "aar_fills": 0,
-    "air_kills": 3,
+    "air_kills": 4,
     "ground_kills": 8,
-    "deaths": 18,
+    "deaths": 19,
     "ejections": 0,
-    "kd": 0.61,
+    "kd": 0.63,
     "weapons": {
      "AIM_120C": {
-      "shots": 7,
-      "hits": 4
+      "shots": 8,
+      "hits": 5
      },
      "AIM_9": {
       "shots": 5,
