@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T19:44:25+00:00",
+ "generated": "2026-12-22T19:45:27+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -8855,8 +8855,8 @@
    "rank_order": 10,
    "active_days": 8,
    "active_hours": 4.8,
-   "active_sorties": 6,
-   "active_ops": 6,
+   "active_sorties": 5,
+   "active_ops": 7,
    "last_active": "2026-12-22",
    "photo": "",
    "patches": [],
@@ -9307,7 +9307,7 @@
     }
    ],
    "logbook": {
-    "hours": 15.2,
+    "hours": 15.3,
     "by_aircraft": {
      "F/A-18C Hornet": 15.2
     },
@@ -9317,7 +9317,7 @@
      "?": 0.9
     },
     "flights": 46,
-    "sorties": 26,
+    "sorties": 25,
     "landings": 4,
     "landing_grades": {
      "D": 2,
@@ -9328,10 +9328,14 @@
     "aar_fills": 0,
     "air_kills": 2,
     "ground_kills": 8,
-    "deaths": 17,
+    "deaths": 18,
     "ejections": 0,
-    "kd": 0.59,
+    "kd": 0.56,
     "weapons": {
+     "AIM_120C": {
+      "shots": 6,
+      "hits": 3
+     },
      "AIM_9": {
       "shots": 5,
       "hits": 0
@@ -9339,10 +9343,6 @@
      "GBU_32_V_2B": {
       "shots": 4,
       "hits": 4
-     },
-     "AIM_120C": {
-      "shots": 3,
-      "hits": 3
      },
      "AGM_65F": {
       "shots": 2,
