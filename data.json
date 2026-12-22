@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T23:17:53+00:00",
+ "generated": "2026-12-22T23:18:54+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -3738,7 +3738,7 @@
    "rank_order": 8,
    "active_days": 3,
    "active_hours": 1.9,
-   "active_sorties": 1,
+   "active_sorties": 0,
    "active_ops": 3,
    "last_active": "2026-12-22",
    "photo": "",
@@ -4639,7 +4639,7 @@
      "?": 0.8
     },
     "flights": 63,
-    "sorties": 25,
+    "sorties": 24,
     "landings": 0,
     "landing_grades": {},
     "landing_avg": null,
@@ -4647,16 +4647,16 @@
     "aar_fills": 0,
     "air_kills": 32,
     "ground_kills": 2,
-    "deaths": 36,
+    "deaths": 37,
     "ejections": 0,
-    "kd": 0.94,
+    "kd": 0.92,
     "weapons": {
      "AIM_9": {
       "shots": 87,
       "hits": 1
      },
      "AIM_120C": {
-      "shots": 56,
+      "shots": 57,
       "hits": 7
      }
     },
@@ -8859,7 +8859,7 @@
    "rank_order": 10,
    "active_days": 8,
    "active_hours": 5.4,
-   "active_sorties": 6,
+   "active_sorties": 5,
    "active_ops": 9,
    "last_active": "2026-12-22",
    "photo": "",
@@ -9321,7 +9321,7 @@
      "?": 0.9
     },
     "flights": 63,
-    "sorties": 26,
+    "sorties": 25,
     "landings": 4,
     "landing_grades": {
      "D": 2,
@@ -9337,7 +9337,7 @@
     "kd": 0.65,
     "weapons": {
      "AIM_120C": {
-      "shots": 22,
+      "shots": 27,
       "hits": 6
      },
      "AIM_9": {
