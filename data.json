@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T23:55:00+00:00",
+ "generated": "2026-12-22T23:56:03+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -3737,7 +3737,7 @@
    },
    "rank_order": 8,
    "active_days": 3,
-   "active_hours": 2.4,
+   "active_hours": 2.5,
    "active_sorties": 0,
    "active_ops": 3,
    "last_active": "2026-12-22",
@@ -4638,7 +4638,7 @@
      "SinaiMap": 12.7,
      "?": 0.8
     },
-    "flights": 69,
+    "flights": 70,
     "sorties": 24,
     "landings": 0,
     "landing_grades": {},
@@ -5669,7 +5669,7 @@
     "by_map": {
      "SinaiMap": 4.2
     },
-    "flights": 15,
+    "flights": 16,
     "sorties": 9,
     "landings": 1,
     "landing_grades": {
@@ -6986,7 +6986,7 @@
    "active_days": 5,
    "active_hours": 4.1,
    "active_sorties": 9,
-   "active_ops": 7,
+   "active_ops": 8,
    "last_active": "2026-12-10",
    "photo": "",
    "patches": [],
@@ -9313,14 +9313,14 @@
    "logbook": {
     "hours": 16.4,
     "by_aircraft": {
-     "F/A-18C Hornet": 16.3
+     "F/A-18C Hornet": 16.4
     },
     "by_map": {
      "SinaiMap": 11.8,
      "Caucasus": 3.6,
      "?": 0.9
     },
-    "flights": 69,
+    "flights": 70,
     "sorties": 25,
     "landings": 4,
     "landing_grades": {
