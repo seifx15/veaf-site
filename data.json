@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T21:40:03+00:00",
+ "generated": "2026-12-22T21:41:08+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -1971,7 +1971,7 @@
     }
    ],
    "logbook": {
-    "hours": 7.2,
+    "hours": 7.3,
     "by_aircraft": {
      "F-16C Viper": 4.6,
      "F/A-18C Hornet": 2.6
