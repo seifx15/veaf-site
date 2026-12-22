@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T20:00:43+00:00",
+ "generated": "2026-12-22T20:01:43+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -1353,8 +1353,8 @@
    },
    "rank_order": 6,
    "active_days": 3,
-   "active_hours": 1.2,
-   "active_sorties": 6,
+   "active_hours": 1.3,
+   "active_sorties": 7,
    "active_ops": 3,
    "last_active": "2026-12-22",
    "photo": "",
@@ -1981,7 +1981,7 @@
      "Caucasus": 0.3
     },
     "flights": 28,
-    "sorties": 15,
+    "sorties": 16,
     "landings": 0,
     "landing_grades": {},
     "landing_avg": null,
@@ -3738,7 +3738,7 @@
    "rank_order": 8,
    "active_days": 3,
    "active_hours": 1.3,
-   "active_sorties": 0,
+   "active_sorties": 1,
    "active_ops": 2,
    "last_active": "2026-12-22",
    "photo": "",
@@ -4635,11 +4635,11 @@
      "F-16C Viper": 12.4
     },
     "by_map": {
-     "SinaiMap": 11.5,
+     "SinaiMap": 11.6,
      "?": 0.8
     },
     "flights": 55,
-    "sorties": 24,
+    "sorties": 25,
     "landings": 0,
     "landing_grades": {},
     "landing_avg": null,
@@ -5752,11 +5752,11 @@
     "insignia": "𓅪☆☆"
    },
    "rank_order": 9,
-   "active_days": 9,
+   "active_days": 10,
    "active_hours": 6.8,
-   "active_sorties": 24,
+   "active_sorties": 25,
    "active_ops": 8,
-   "last_active": "2026-12-12",
+   "last_active": "2026-12-22",
    "photo": "",
    "patches": [],
    "squadron": "292 TFW \"EGYPT SNIPER\"",
@@ -6274,7 +6274,7 @@
      "Caucasus": 2.2
     },
     "flights": 69,
-    "sorties": 41,
+    "sorties": 42,
     "landings": 7,
     "landing_grades": {
      "A": 4,
@@ -8859,7 +8859,7 @@
    "rank_order": 10,
    "active_days": 8,
    "active_hours": 4.9,
-   "active_sorties": 5,
+   "active_sorties": 6,
    "active_ops": 7,
    "last_active": "2026-12-22",
    "photo": "",
@@ -9321,7 +9321,7 @@
      "?": 0.9
     },
     "flights": 51,
-    "sorties": 25,
+    "sorties": 26,
     "landings": 4,
     "landing_grades": {
      "D": 2,
