@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T19:56:40+00:00",
+ "generated": "2026-12-22T19:57:41+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -72,7 +72,7 @@
    "rank_order": 1,
    "active_days": 9,
    "active_hours": 4.3,
-   "active_sorties": 8,
+   "active_sorties": 9,
    "active_ops": 8,
    "last_active": "2026-12-22",
    "photo": "https://veaf-app.veaf-2ff4d6.workers.dev/photo/P_20260708193733_285?v=1794279024",
@@ -1116,7 +1116,7 @@
      "Caucasus": 1.1
     },
     "flights": 43,
-    "sorties": 22,
+    "sorties": 23,
     "landings": 4,
     "landing_grades": {
      "B": 3,
@@ -1354,7 +1354,7 @@
    "rank_order": 6,
    "active_days": 3,
    "active_hours": 1.2,
-   "active_sorties": 6,
+   "active_sorties": 7,
    "active_ops": 3,
    "last_active": "2026-12-22",
    "photo": "",
@@ -1977,11 +1977,11 @@
      "F/A-18C Hornet": 2.5
     },
     "by_map": {
-     "SinaiMap": 6.8,
+     "SinaiMap": 6.9,
      "Caucasus": 0.3
     },
     "flights": 26,
-    "sorties": 15,
+    "sorties": 16,
     "landings": 0,
     "landing_grades": {},
     "landing_avg": null,
@@ -3733,8 +3733,8 @@
    },
    "rank_order": 8,
    "active_days": 3,
-   "active_hours": 1.2,
-   "active_sorties": 0,
+   "active_hours": 1.3,
+   "active_sorties": 1,
    "active_ops": 2,
    "last_active": "2026-12-22",
    "photo": "",
@@ -4635,7 +4635,7 @@
      "?": 0.8
     },
     "flights": 53,
-    "sorties": 24,
+    "sorties": 25,
     "landings": 0,
     "landing_grades": {},
     "landing_avg": null,
@@ -8854,8 +8854,8 @@
    },
    "rank_order": 10,
    "active_days": 8,
-   "active_hours": 4.8,
-   "active_sorties": 5,
+   "active_hours": 4.9,
+   "active_sorties": 6,
    "active_ops": 7,
    "last_active": "2026-12-22",
    "photo": "",
@@ -9317,7 +9317,7 @@
      "?": 0.9
     },
     "flights": 49,
-    "sorties": 25,
+    "sorties": 26,
     "landings": 4,
     "landing_grades": {
      "D": 2,
