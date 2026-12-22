@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T19:52:35+00:00",
+ "generated": "2026-12-22T19:53:38+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -70,11 +70,11 @@
     "insignia": "⚔︎☆☆𖤍"
    },
    "rank_order": 1,
-   "active_days": 8,
+   "active_days": 9,
    "active_hours": 4.3,
    "active_sorties": 8,
-   "active_ops": 7,
-   "last_active": "2026-12-12",
+   "active_ops": 8,
+   "last_active": "2026-12-22",
    "photo": "https://veaf-app.veaf-2ff4d6.workers.dev/photo/P_20260708193733_285?v=1794279024",
    "patches": [],
    "squadron": "EFWS \"THE MASTERS\"",
@@ -1115,7 +1115,7 @@
      "?": 1.2,
      "Caucasus": 1.1
     },
-    "flights": 41,
+    "flights": 42,
     "sorties": 22,
     "landings": 4,
     "landing_grades": {
@@ -1127,12 +1127,12 @@
     "aar_fills": 1,
     "air_kills": 20,
     "ground_kills": 9,
-    "deaths": 17,
+    "deaths": 18,
     "ejections": 0,
-    "kd": 1.71,
+    "kd": 1.61,
     "weapons": {
      "AIM_120C": {
-      "shots": 42,
+      "shots": 44,
       "hits": 17
      },
      "HYDRA_70_MK5": {
@@ -1980,7 +1980,7 @@
      "SinaiMap": 6.8,
      "Caucasus": 0.3
     },
-    "flights": 24,
+    "flights": 25,
     "sorties": 15,
     "landings": 0,
     "landing_grades": {},
@@ -1989,12 +1989,12 @@
     "aar_fills": 0,
     "air_kills": 4,
     "ground_kills": 4,
-    "deaths": 2,
+    "deaths": 3,
     "ejections": 0,
-    "kd": 4.0,
+    "kd": 2.67,
     "weapons": {
      "AIM_120C": {
-      "shots": 16,
+      "shots": 19,
       "hits": 5
      }
     },
@@ -3734,7 +3734,7 @@
    "rank_order": 8,
    "active_days": 3,
    "active_hours": 1.2,
-   "active_sorties": 1,
+   "active_sorties": 0,
    "active_ops": 2,
    "last_active": "2026-12-22",
    "photo": "",
@@ -4634,8 +4634,8 @@
      "SinaiMap": 11.5,
      "?": 0.8
     },
-    "flights": 50,
-    "sorties": 25,
+    "flights": 51,
+    "sorties": 24,
     "landings": 0,
     "landing_grades": {},
     "landing_avg": null,
@@ -4652,7 +4652,7 @@
       "hits": 1
      },
      "AIM_120C": {
-      "shots": 35,
+      "shots": 36,
       "hits": 4
      }
     },
@@ -8855,7 +8855,7 @@
    "rank_order": 10,
    "active_days": 8,
    "active_hours": 4.8,
-   "active_sorties": 6,
+   "active_sorties": 5,
    "active_ops": 7,
    "last_active": "2026-12-22",
    "photo": "",
@@ -9316,8 +9316,8 @@
      "Caucasus": 3.6,
      "?": 0.9
     },
-    "flights": 47,
-    "sorties": 26,
+    "flights": 48,
+    "sorties": 25,
     "landings": 4,
     "landing_grades": {
      "D": 2,
@@ -9326,15 +9326,15 @@
     "landing_avg": 45,
     "traps": 0,
     "aar_fills": 0,
-    "air_kills": 2,
+    "air_kills": 3,
     "ground_kills": 8,
     "deaths": 18,
     "ejections": 0,
-    "kd": 0.56,
+    "kd": 0.61,
     "weapons": {
      "AIM_120C": {
-      "shots": 6,
-      "hits": 3
+      "shots": 7,
+      "hits": 4
      },
      "AIM_9": {
       "shots": 5,
