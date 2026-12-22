@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T23:49:52+00:00",
+ "generated": "2026-12-22T23:50:54+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -9320,7 +9320,7 @@
      "Caucasus": 3.6,
      "?": 0.9
     },
-    "flights": 68,
+    "flights": 69,
     "sorties": 25,
     "landings": 4,
     "landing_grades": {
