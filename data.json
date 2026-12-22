@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T19:49:29+00:00",
+ "generated": "2026-12-22T19:50:29+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -1980,7 +1980,7 @@
      "SinaiMap": 6.8,
      "Caucasus": 0.3
     },
-    "flights": 22,
+    "flights": 23,
     "sorties": 15,
     "landings": 0,
     "landing_grades": {},
@@ -1989,12 +1989,12 @@
     "aar_fills": 0,
     "air_kills": 4,
     "ground_kills": 4,
-    "deaths": 1,
+    "deaths": 2,
     "ejections": 0,
-    "kd": 8.0,
+    "kd": 4.0,
     "weapons": {
      "AIM_120C": {
-      "shots": 14,
+      "shots": 16,
       "hits": 5
      }
     },
@@ -3732,11 +3732,11 @@
     "insignia": "𓅪☆☆☆"
    },
    "rank_order": 8,
-   "active_days": 2,
+   "active_days": 3,
    "active_hours": 1.2,
    "active_sorties": 0,
    "active_ops": 2,
-   "last_active": "2026-11-28",
+   "last_active": "2026-12-22",
    "photo": "",
    "patches": [],
    "squadron": "272 TFW",
@@ -4641,9 +4641,9 @@
     "landing_avg": null,
     "traps": 0,
     "aar_fills": 0,
-    "air_kills": 30,
+    "air_kills": 31,
     "ground_kills": 2,
-    "deaths": 28,
+    "deaths": 29,
     "ejections": 0,
     "kd": 1.14,
     "weapons": {
@@ -4652,8 +4652,8 @@
       "hits": 1
      },
      "AIM_120C": {
-      "shots": 34,
-      "hits": 3
+      "shots": 35,
+      "hits": 4
      }
     },
     "first": "2026-10-17",
