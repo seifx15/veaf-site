@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T00:27:03+00:00",
+ "generated": "2026-12-23T00:29:09+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -72,7 +72,7 @@
    "rank_order": 1,
    "active_days": 10,
    "active_hours": 4.9,
-   "active_sorties": 9,
+   "active_sorties": 8,
    "active_ops": 10,
    "last_active": "2026-12-23",
    "photo": "https://veaf-app.veaf-2ff4d6.workers.dev/photo/P_20260708193733_285?v=1794279024",
@@ -1116,7 +1116,7 @@
      "Caucasus": 1.1
     },
     "flights": 52,
-    "sorties": 23,
+    "sorties": 22,
     "landings": 4,
     "landing_grades": {
      "B": 3,
@@ -1125,15 +1125,15 @@
     "landing_avg": 85,
     "traps": 0,
     "aar_fills": 1,
-    "air_kills": 29,
+    "air_kills": 31,
     "ground_kills": 9,
     "deaths": 25,
     "ejections": 0,
-    "kd": 1.52,
+    "kd": 1.6,
     "weapons": {
      "AIM_120C": {
-      "shots": 64,
-      "hits": 27
+      "shots": 67,
+      "hits": 29
      },
      "HYDRA_70_MK5": {
       "shots": 38,
@@ -6986,7 +6986,7 @@
    "rank_order": 10,
    "active_days": 6,
    "active_hours": 4.2,
-   "active_sorties": 10,
+   "active_sorties": 9,
    "active_ops": 9,
    "last_active": "2026-12-23",
    "photo": "",
@@ -7213,7 +7213,7 @@
      "SinaiMap": 4.8
     },
     "flights": 40,
-    "sorties": 12,
+    "sorties": 11,
     "landings": 3,
     "landing_grades": {
      "A": 2,
@@ -7229,7 +7229,7 @@
     "kd": 1.54,
     "weapons": {
      "AIM_120C": {
-      "shots": 36,
+      "shots": 39,
       "hits": 13
      },
      "AGM_88": {
