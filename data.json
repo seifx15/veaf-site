@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T02:41:20+00:00",
+ "generated": "2026-12-23T02:42:21+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -10198,8 +10198,8 @@
    "last_active": "",
    "photo": "",
    "patches": [],
-   "squadron": "",
-   "squadron_patch": "",
+   "squadron": "EFWS \"THE MASTERS\"",
+   "squadron_patch": "patches/SQ_SQ_50588de3e1ba-0d5d209c.png?v=1795713382",
    "element": "",
    "element_patch": "",
    "also": [],
@@ -21218,12 +21218,14 @@
      "task": "Cobra",
      "size": 4,
      "pilots": [
-      "Sword"
+      "Sword",
+      "XTC"
      ]
     }
    ],
    "signed": [
-    "Sword"
+    "Sword",
+    "XTC"
    ],
    "reserves": []
   },
@@ -21590,7 +21592,7 @@
     }
    ],
    "competitive": false,
-   "pilots": 1,
+   "pilots": 2,
    "full_name": "Egyptian Fighter Weapons School",
    "base": "Cairo West (HECW)",
    "division": "139 Air Division",
