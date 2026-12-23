@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T01:02:39+00:00",
+ "generated": "2026-12-23T02:40:16+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -21198,6 +21198,31 @@
   }
  ],
  "upcoming": [
+  {
+   "id": "op-b55ede4a2794",
+   "op_id": "OP_b55ede4a2794",
+   "open": true,
+   "kneeboard": [],
+   "date": "2026-12-23",
+   "name": "SEAD Practice",
+   "types": [],
+   "patches": [],
+   "brief": "",
+   "card": {
+    "mission_date": "2026-12-23",
+    "mission_time": "21:30"
+   },
+   "teams": [
+    {
+     "name": "Viper",
+     "task": "Cobra",
+     "size": 4,
+     "pilots": []
+    }
+   ],
+   "signed": [],
+   "reserves": []
+  },
   {
    "id": "op-329a98f9fe68",
    "op_id": "OP_329a98f9fe68",
