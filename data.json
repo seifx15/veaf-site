@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T00:33:18+00:00",
+ "generated": "2026-12-23T00:34:25+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -72,7 +72,7 @@
    "rank_order": 1,
    "active_days": 10,
    "active_hours": 5.0,
-   "active_sorties": 8,
+   "active_sorties": 9,
    "active_ops": 10,
    "last_active": "2026-12-23",
    "photo": "https://veaf-app.veaf-2ff4d6.workers.dev/photo/P_20260708193733_285?v=1794279024",
@@ -1111,12 +1111,12 @@
      "F-16C Viper": 13.0
     },
     "by_map": {
-     "SinaiMap": 10.6,
+     "SinaiMap": 10.7,
      "?": 1.2,
      "Caucasus": 1.1
     },
     "flights": 54,
-    "sorties": 22,
+    "sorties": 23,
     "landings": 4,
     "landing_grades": {
      "B": 3,
@@ -4638,7 +4638,7 @@
      "SinaiMap": 13.0,
      "?": 0.8
     },
-    "flights": 76,
+    "flights": 77,
     "sorties": 24,
     "landings": 0,
     "landing_grades": {},
@@ -5275,7 +5275,7 @@
    "rank_order": 9,
    "active_days": 3,
    "active_hours": 1.6,
-   "active_sorties": 0,
+   "active_sorties": 1,
    "active_ops": 2,
    "last_active": "2026-12-23",
    "photo": "",
@@ -5670,7 +5670,7 @@
      "SinaiMap": 4.5
     },
     "flights": 22,
-    "sorties": 9,
+    "sorties": 10,
     "landings": 2,
     "landing_grades": {
      "A": 1,
@@ -6986,7 +6986,7 @@
    "rank_order": 10,
    "active_days": 6,
    "active_hours": 4.3,
-   "active_sorties": 9,
+   "active_sorties": 10,
    "active_ops": 9,
    "last_active": "2026-12-23",
    "photo": "",
@@ -7205,15 +7205,15 @@
     }
    ],
    "logbook": {
-    "hours": 4.8,
+    "hours": 4.9,
     "by_aircraft": {
-     "F-16C Viper": 4.8
+     "F-16C Viper": 4.9
     },
     "by_map": {
-     "SinaiMap": 4.8
+     "SinaiMap": 4.9
     },
     "flights": 42,
-    "sorties": 11,
+    "sorties": 12,
     "landings": 3,
     "landing_grades": {
      "A": 2,
@@ -8860,7 +8860,7 @@
    "rank_order": 10,
    "active_days": 9,
    "active_hours": 6.2,
-   "active_sorties": 5,
+   "active_sorties": 6,
    "active_ops": 9,
    "last_active": "2026-12-23",
    "photo": "",
@@ -9322,7 +9322,7 @@
      "?": 0.9
     },
     "flights": 76,
-    "sorties": 25,
+    "sorties": 26,
     "landings": 4,
     "landing_grades": {
      "D": 2,
