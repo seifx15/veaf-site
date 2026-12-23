@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T19:53:17+00:00",
+ "generated": "2026-12-23T21:30:07+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -21201,7 +21201,7 @@
   {
    "id": "op-b55ede4a2794",
    "op_id": "OP_b55ede4a2794",
-   "open": true,
+   "open": false,
    "kneeboard": [],
    "date": "2026-12-23",
    "name": "SEAD Practice",
