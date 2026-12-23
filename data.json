@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T22:43:38+00:00",
+ "generated": "2026-12-23T22:44:39+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -5276,7 +5276,7 @@
    "rank_order": 9,
    "active_days": 3,
    "active_hours": 2.1,
-   "active_sorties": 0,
+   "active_sorties": 1,
    "active_ops": 4,
    "last_active": "2026-12-23",
    "photo": "",
