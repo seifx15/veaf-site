@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T00:38:35+00:00",
+ "generated": "2026-12-23T00:41:36+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -1111,7 +1111,7 @@
      "F-16C Viper": 13.1
     },
     "by_map": {
-     "SinaiMap": 10.7,
+     "SinaiMap": 10.8,
      "?": 1.2,
      "Caucasus": 1.1
     },
@@ -1127,9 +1127,9 @@
     "aar_fills": 1,
     "air_kills": 33,
     "ground_kills": 9,
-    "deaths": 27,
+    "deaths": 28,
     "ejections": 0,
-    "kd": 1.56,
+    "kd": 1.5,
     "weapons": {
      "AIM_120C": {
       "shots": 73,
@@ -1140,7 +1140,7 @@
       "hits": 5
      },
      "AIM_9": {
-      "shots": 23,
+      "shots": 24,
       "hits": 3
      },
      "AGM_65D": {
@@ -7205,12 +7205,12 @@
     }
    ],
    "logbook": {
-    "hours": 4.9,
+    "hours": 5.0,
     "by_aircraft": {
-     "F-16C Viper": 4.9
+     "F-16C Viper": 5.0
     },
     "by_map": {
-     "SinaiMap": 4.9
+     "SinaiMap": 5.0
     },
     "flights": 42,
     "sorties": 11,
@@ -7222,15 +7222,15 @@
     "landing_avg": 85,
     "traps": 0,
     "aar_fills": 0,
-    "air_kills": 18,
+    "air_kills": 19,
     "ground_kills": 3,
     "deaths": 14,
     "ejections": 0,
-    "kd": 1.5,
+    "kd": 1.57,
     "weapons": {
      "AIM_120C": {
-      "shots": 42,
-      "hits": 14
+      "shots": 44,
+      "hits": 15
      },
      "AGM_88": {
       "shots": 9,
@@ -9314,10 +9314,10 @@
    "logbook": {
     "hours": 16.8,
     "by_aircraft": {
-     "F/A-18C Hornet": 16.7
+     "F/A-18C Hornet": 16.8
     },
     "by_map": {
-     "SinaiMap": 12.2,
+     "SinaiMap": 12.3,
      "Caucasus": 3.6,
      "?": 0.9
     },
@@ -9333,16 +9333,16 @@
     "aar_fills": 0,
     "air_kills": 8,
     "ground_kills": 8,
-    "deaths": 24,
+    "deaths": 25,
     "ejections": 0,
-    "kd": 0.67,
+    "kd": 0.64,
     "weapons": {
      "AIM_120C": {
       "shots": 61,
       "hits": 10
      },
      "AIM_9": {
-      "shots": 8,
+      "shots": 10,
       "hits": 1
      },
      "GBU_32_V_2B": {
