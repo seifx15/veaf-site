@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T21:50:56+00:00",
+ "generated": "2026-12-23T21:51:56+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -2737,7 +2737,7 @@
      "F-15E Strike Eagle": 0.2
     },
     "by_map": {
-     "SinaiMap": 6.2,
+     "SinaiMap": 6.3,
      "?": 0.8,
      "Caucasus": 0.8
     },
