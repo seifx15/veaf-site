@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T08:46:00+00:00",
+ "generated": "2026-12-23T13:14:20+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -21231,7 +21231,9 @@
     "[U777] Golden_Pilot",
     "Omar"
    ],
-   "reserves": []
+   "reserves": [
+    "Pushmaster"
+   ]
   },
   {
    "id": "op-329a98f9fe68",
