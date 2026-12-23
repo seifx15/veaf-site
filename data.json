@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T00:15:33+00:00",
+ "generated": "2026-12-23T00:17:40+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -1111,11 +1111,11 @@
      "F-16C Viper": 12.8
     },
     "by_map": {
-     "SinaiMap": 10.4,
+     "SinaiMap": 10.5,
      "?": 1.2,
      "Caucasus": 1.1
     },
-    "flights": 50,
+    "flights": 51,
     "sorties": 22,
     "landings": 4,
     "landing_grades": {
@@ -4638,7 +4638,7 @@
      "SinaiMap": 12.9,
      "?": 0.8
     },
-    "flights": 73,
+    "flights": 74,
     "sorties": 24,
     "landings": 0,
     "landing_grades": {},
@@ -4661,7 +4661,7 @@
      }
     },
     "first": "2026-10-17",
-    "last": "2026-12-22"
+    "last": "2026-12-23"
    }
   },
   {
@@ -5669,7 +5669,7 @@
     "by_map": {
      "SinaiMap": 4.3
     },
-    "flights": 17,
+    "flights": 18,
     "sorties": 9,
     "landings": 1,
     "landing_grades": {
@@ -5694,7 +5694,7 @@
      }
     },
     "first": "2026-10-28",
-    "last": "2026-12-22"
+    "last": "2026-12-23"
    }
   },
   {
@@ -7211,7 +7211,7 @@
     "by_map": {
      "SinaiMap": 4.7
     },
-    "flights": 38,
+    "flights": 39,
     "sorties": 11,
     "landings": 3,
     "landing_grades": {
@@ -7241,7 +7241,7 @@
      }
     },
     "first": "2026-11-17",
-    "last": "2026-12-22"
+    "last": "2026-12-23"
    }
   },
   {
@@ -9320,7 +9320,7 @@
      "Caucasus": 3.6,
      "?": 0.9
     },
-    "flights": 72,
+    "flights": 73,
     "sorties": 25,
     "landings": 4,
     "landing_grades": {
@@ -9354,7 +9354,7 @@
      }
     },
     "first": "2026-11-04",
-    "last": "2026-12-22"
+    "last": "2026-12-23"
    }
   },
   {
