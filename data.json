@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T03:59:38+00:00",
+ "generated": "2026-12-23T04:01:41+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -6986,7 +6986,7 @@
    "rank_order": 10,
    "active_days": 6,
    "active_hours": 4.7,
-   "active_sorties": 10,
+   "active_sorties": 9,
    "active_ops": 9,
    "last_active": "2026-12-23",
    "photo": "",
@@ -7213,7 +7213,7 @@
      "SinaiMap": 5.3
     },
     "flights": 44,
-    "sorties": 12,
+    "sorties": 11,
     "landings": 4,
     "landing_grades": {
      "A": 2,
@@ -7230,7 +7230,7 @@
     "kd": 1.53,
     "weapons": {
      "AIM_120C": {
-      "shots": 48,
+      "shots": 49,
       "hits": 17
      },
      "AGM_88": {
