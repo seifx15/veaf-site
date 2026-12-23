@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T00:20:50+00:00",
+ "generated": "2026-12-23T00:21:55+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -72,7 +72,7 @@
    "rank_order": 1,
    "active_days": 10,
    "active_hours": 4.9,
-   "active_sorties": 9,
+   "active_sorties": 8,
    "active_ops": 10,
    "last_active": "2026-12-23",
    "photo": "https://veaf-app.veaf-2ff4d6.workers.dev/photo/P_20260708193733_285?v=1794279024",
@@ -1116,7 +1116,7 @@
      "Caucasus": 1.1
     },
     "flights": 51,
-    "sorties": 23,
+    "sorties": 22,
     "landings": 4,
     "landing_grades": {
      "B": 3,
@@ -3738,7 +3738,7 @@
    "rank_order": 8,
    "active_days": 4,
    "active_hours": 2.7,
-   "active_sorties": 1,
+   "active_sorties": 0,
    "active_ops": 3,
    "last_active": "2026-12-23",
    "photo": "",
@@ -4638,16 +4638,16 @@
      "SinaiMap": 12.9,
      "?": 0.8
     },
-    "flights": 74,
-    "sorties": 25,
+    "flights": 75,
+    "sorties": 24,
     "landings": 0,
     "landing_grades": {},
     "landing_avg": null,
     "traps": 0,
     "aar_fills": 0,
-    "air_kills": 34,
+    "air_kills": 35,
     "ground_kills": 2,
-    "deaths": 42,
+    "deaths": 43,
     "ejections": 0,
     "kd": 0.86,
     "weapons": {
@@ -4656,8 +4656,8 @@
       "hits": 1
      },
      "AIM_120C": {
-      "shots": 73,
-      "hits": 12
+      "shots": 77,
+      "hits": 15
      }
     },
     "first": "2026-10-17",
@@ -5275,7 +5275,7 @@
    "rank_order": 9,
    "active_days": 3,
    "active_hours": 1.5,
-   "active_sorties": 1,
+   "active_sorties": 0,
    "active_ops": 2,
    "last_active": "2026-12-23",
    "photo": "",
@@ -5669,27 +5669,28 @@
     "by_map": {
      "SinaiMap": 4.4
     },
-    "flights": 18,
-    "sorties": 10,
-    "landings": 1,
+    "flights": 19,
+    "sorties": 9,
+    "landings": 2,
     "landing_grades": {
-     "A": 1
+     "A": 1,
+     "F": 1
     },
-    "landing_avg": 90,
+    "landing_avg": 72,
     "traps": 0,
     "aar_fills": 1,
     "air_kills": 5,
     "ground_kills": 2,
-    "deaths": 8,
+    "deaths": 9,
     "ejections": 0,
-    "kd": 0.88,
+    "kd": 0.78,
     "weapons": {
      "AIM_120C": {
-      "shots": 34,
+      "shots": 35,
       "hits": 3
      },
      "AIM_9": {
-      "shots": 4,
+      "shots": 6,
       "hits": 0
      }
     },
@@ -9320,7 +9321,7 @@
      "Caucasus": 3.6,
      "?": 0.9
     },
-    "flights": 73,
+    "flights": 74,
     "sorties": 25,
     "landings": 4,
     "landing_grades": {
