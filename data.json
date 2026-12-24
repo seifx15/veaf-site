@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T21:14:45+00:00",
+ "generated": "2026-12-24T21:15:47+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -73,7 +73,7 @@
    "active_days": 9,
    "active_hours": 5.9,
    "active_sorties": 7,
-   "active_ops": 11,
+   "active_ops": 9,
    "last_active": "2026-12-23",
    "photo": "https://veaf-app.veaf-2ff4d6.workers.dev/photo/P_20260708193733_285?v=1794279024",
    "patches": [],
@@ -1356,7 +1356,7 @@
    "active_days": 2,
    "active_hours": 0.9,
    "active_sorties": 4,
-   "active_ops": 3,
+   "active_ops": 2,
    "last_active": "2026-12-22",
    "photo": "",
    "patches": [],
@@ -3740,7 +3740,7 @@
    "active_days": 4,
    "active_hours": 3.0,
    "active_sorties": 0,
-   "active_ops": 3,
+   "active_ops": 2,
    "last_active": "2026-12-23",
    "photo": "",
    "patches": [],
