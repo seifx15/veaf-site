@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T21:52:32+00:00",
+ "generated": "2026-12-24T21:53:32+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -72,7 +72,7 @@
    "rank_order": 1,
    "active_days": 10,
    "active_hours": 6.2,
-   "active_sorties": 8,
+   "active_sorties": 7,
    "active_ops": 10,
    "last_active": "2026-12-24",
    "photo": "https://veaf-app.veaf-2ff4d6.workers.dev/photo/P_20260708193733_285?v=1794279024",
@@ -1175,12 +1175,12 @@
      "F-16C Viper": 14.8
     },
     "by_map": {
-     "SinaiMap": 12.4,
+     "SinaiMap": 12.5,
      "?": 1.2,
      "Caucasus": 1.1
     },
-    "flights": 77,
-    "sorties": 23,
+    "flights": 78,
+    "sorties": 22,
     "landings": 5,
     "landing_grades": {
      "B": 3,
@@ -1190,15 +1190,15 @@
     "landing_avg": 80,
     "traps": 0,
     "aar_fills": 1,
-    "air_kills": 48,
+    "air_kills": 49,
     "ground_kills": 9,
-    "deaths": 48,
+    "deaths": 49,
     "ejections": 0,
-    "kd": 1.19,
+    "kd": 1.18,
     "weapons": {
      "AIM_120C": {
-      "shots": 112,
-      "hits": 42
+      "shots": 113,
+      "hits": 43
      },
      "HYDRA_70_MK5": {
       "shots": 38,
@@ -3428,7 +3428,7 @@
    "rank_order": 8,
    "active_days": 1,
    "active_hours": 0.3,
-   "active_sorties": 1,
+   "active_sorties": 0,
    "active_ops": 1,
    "last_active": "2026-12-24",
    "photo": "",
@@ -3806,8 +3806,8 @@
     "by_map": {
      "SinaiMap": 0.8
     },
-    "flights": 10,
-    "sorties": 6,
+    "flights": 11,
+    "sorties": 5,
     "landings": 0,
     "landing_grades": {},
     "landing_avg": null,
@@ -3815,12 +3815,12 @@
     "aar_fills": 0,
     "air_kills": 3,
     "ground_kills": 0,
-    "deaths": 8,
+    "deaths": 9,
     "ejections": 0,
-    "kd": 0.38,
+    "kd": 0.33,
     "weapons": {
      "AIM_120C": {
-      "shots": 23,
+      "shots": 26,
       "hits": 3
      }
     },
@@ -5938,7 +5938,7 @@
    },
    "rank_order": 9,
    "active_days": 10,
-   "active_hours": 6.6,
+   "active_hours": 6.7,
    "active_sorties": 22,
    "active_ops": 10,
    "last_active": "2026-12-24",
@@ -6495,7 +6495,7 @@
      "SinaiMap": 12.6,
      "Caucasus": 2.2
     },
-    "flights": 76,
+    "flights": 77,
     "sorties": 41,
     "landings": 7,
     "landing_grades": {
