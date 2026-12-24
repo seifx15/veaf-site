@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T22:25:46+00:00",
+ "generated": "2026-12-24T22:26:48+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -72,7 +72,7 @@
    "rank_order": 1,
    "active_days": 10,
    "active_hours": 6.7,
-   "active_sorties": 7,
+   "active_sorties": 8,
    "active_ops": 10,
    "last_active": "2026-12-24",
    "photo": "https://veaf-app.veaf-2ff4d6.workers.dev/photo/P_20260708193733_285?v=1794279024",
@@ -1180,7 +1180,7 @@
      "Caucasus": 1.1
     },
     "flights": 84,
-    "sorties": 22,
+    "sorties": 23,
     "landings": 5,
     "landing_grades": {
      "B": 3,
@@ -2839,7 +2839,7 @@
      "F-15E Strike Eagle": 0.2
     },
     "by_map": {
-     "SinaiMap": 6.9,
+     "SinaiMap": 7.0,
      "?": 0.8,
      "Caucasus": 0.8
     },
@@ -5938,7 +5938,7 @@
    },
    "rank_order": 9,
    "active_days": 10,
-   "active_hours": 6.8,
+   "active_hours": 6.9,
    "active_sorties": 23,
    "active_ops": 10,
    "last_active": "2026-12-24",
@@ -7206,8 +7206,8 @@
    },
    "rank_order": 10,
    "active_days": 7,
-   "active_hours": 4.8,
-   "active_sorties": 9,
+   "active_hours": 4.9,
+   "active_sorties": 10,
    "active_ops": 9,
    "last_active": "2026-12-24",
    "photo": "",
@@ -7453,7 +7453,7 @@
      "SinaiMap": 5.4
     },
     "flights": 45,
-    "sorties": 11,
+    "sorties": 12,
     "landings": 4,
     "landing_grades": {
      "A": 2,
