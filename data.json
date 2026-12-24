@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T22:13:22+00:00",
+ "generated": "2026-12-24T22:14:23+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -7465,9 +7465,9 @@
     "aar_fills": 0,
     "air_kills": 20,
     "ground_kills": 3,
-    "deaths": 15,
+    "deaths": 16,
     "ejections": 0,
-    "kd": 1.53,
+    "kd": 1.44,
     "weapons": {
      "AIM_120C": {
       "shots": 51,
