@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T22:31:56+00:00",
+ "generated": "2026-12-24T22:32:55+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -1170,16 +1170,16 @@
     }
    ],
    "logbook": {
-    "hours": 15.3,
+    "hours": 15.4,
     "by_aircraft": {
-     "F-16C Viper": 15.3
+     "F-16C Viper": 15.4
     },
     "by_map": {
      "SinaiMap": 13.0,
      "?": 1.2,
      "Caucasus": 1.1
     },
-    "flights": 85,
+    "flights": 86,
     "sorties": 22,
     "landings": 5,
     "landing_grades": {
@@ -2833,18 +2833,18 @@
     }
    ],
    "logbook": {
-    "hours": 8.7,
+    "hours": 8.8,
     "by_aircraft": {
-     "F-16C Viper": 8.4,
+     "F-16C Viper": 8.5,
      "F-15E Strike Eagle": 0.2
     },
     "by_map": {
-     "SinaiMap": 7.0,
+     "SinaiMap": 7.1,
      "?": 0.8,
      "Caucasus": 0.8
     },
     "flights": 50,
-    "sorties": 27,
+    "sorties": 26,
     "landings": 5,
     "landing_grades": {
      "A": 3,
@@ -2854,15 +2854,15 @@
     "landing_avg": 87,
     "traps": 0,
     "aar_fills": 0,
-    "air_kills": 14,
+    "air_kills": 15,
     "ground_kills": 1,
     "deaths": 34,
     "ejections": 0,
-    "kd": 0.44,
+    "kd": 0.47,
     "weapons": {
      "AIM_120C": {
-      "shots": 49,
-      "hits": 14
+      "shots": 51,
+      "hits": 15
      },
      "AIM_9": {
       "shots": 18,
@@ -3807,7 +3807,7 @@
      "SinaiMap": 1.3
     },
     "flights": 18,
-    "sorties": 6,
+    "sorties": 5,
     "landings": 0,
     "landing_grades": {},
     "landing_avg": null,
@@ -3820,7 +3820,7 @@
     "kd": 0.36,
     "weapons": {
      "AIM_120C": {
-      "shots": 39,
+      "shots": 40,
       "hits": 5
      }
     },
@@ -5938,7 +5938,7 @@
    },
    "rank_order": 9,
    "active_days": 10,
-   "active_hours": 6.9,
+   "active_hours": 7.0,
    "active_sorties": 23,
    "active_ops": 10,
    "last_active": "2026-12-24",
@@ -6496,7 +6496,7 @@
      "Caucasus": 2.2
     },
     "flights": 81,
-    "sorties": 42,
+    "sorties": 41,
     "landings": 7,
     "landing_grades": {
      "A": 4,
@@ -6514,7 +6514,7 @@
     "kd": 0.34,
     "weapons": {
      "AIM_120C": {
-      "shots": 89,
+      "shots": 90,
       "hits": 20
      },
      "AIM_9": {
@@ -7453,7 +7453,7 @@
      "SinaiMap": 5.5
     },
     "flights": 46,
-    "sorties": 12,
+    "sorties": 11,
     "landings": 4,
     "landing_grades": {
      "A": 2,
@@ -7463,15 +7463,15 @@
     "landing_avg": 78,
     "traps": 0,
     "aar_fills": 0,
-    "air_kills": 20,
+    "air_kills": 21,
     "ground_kills": 3,
     "deaths": 17,
     "ejections": 0,
-    "kd": 1.35,
+    "kd": 1.41,
     "weapons": {
      "AIM_120C": {
-      "shots": 53,
-      "hits": 17
+      "shots": 54,
+      "hits": 18
      },
      "AGM_88": {
       "shots": 9,
