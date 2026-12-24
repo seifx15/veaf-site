@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T22:51:43+00:00",
+ "generated": "2026-12-24T22:52:44+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -72,7 +72,7 @@
    "rank_order": 1,
    "active_days": 10,
    "active_hours": 7.0,
-   "active_sorties": 8,
+   "active_sorties": 7,
    "active_ops": 10,
    "last_active": "2026-12-24",
    "photo": "https://veaf-app.veaf-2ff4d6.workers.dev/photo/P_20260708193733_285?v=1794279024",
@@ -1175,12 +1175,12 @@
      "F-16C Viper": 15.6
     },
     "by_map": {
-     "SinaiMap": 13.2,
+     "SinaiMap": 13.3,
      "?": 1.2,
      "Caucasus": 1.1
     },
     "flights": 87,
-    "sorties": 23,
+    "sorties": 22,
     "landings": 5,
     "landing_grades": {
      "B": 3,
@@ -1190,23 +1190,23 @@
     "landing_avg": 80,
     "traps": 0,
     "aar_fills": 1,
-    "air_kills": 57,
+    "air_kills": 58,
     "ground_kills": 9,
     "deaths": 57,
     "ejections": 0,
-    "kd": 1.16,
+    "kd": 1.18,
     "weapons": {
      "AIM_120C": {
-      "shots": 135,
-      "hits": 51
+      "shots": 137,
+      "hits": 52
      },
      "HYDRA_70_MK5": {
       "shots": 38,
       "hits": 5
      },
      "AIM_9": {
-      "shots": 35,
-      "hits": 5
+      "shots": 36,
+      "hits": 6
      },
      "AGM_65D": {
       "shots": 6,
@@ -2839,7 +2839,7 @@
      "F-15E Strike Eagle": 0.2
     },
     "by_map": {
-     "SinaiMap": 7.2,
+     "SinaiMap": 7.3,
      "?": 0.8,
      "Caucasus": 0.8
     },
@@ -2854,15 +2854,15 @@
     "landing_avg": 87,
     "traps": 0,
     "aar_fills": 0,
-    "air_kills": 16,
+    "air_kills": 17,
     "ground_kills": 1,
     "deaths": 35,
     "ejections": 0,
-    "kd": 0.49,
+    "kd": 0.51,
     "weapons": {
      "AIM_120C": {
-      "shots": 53,
-      "hits": 16
+      "shots": 54,
+      "hits": 17
      },
      "AIM_9": {
       "shots": 18,
@@ -6492,10 +6492,10 @@
      "F-16C Viper": 15.2
     },
     "by_map": {
-     "SinaiMap": 13.0,
+     "SinaiMap": 13.1,
      "Caucasus": 2.2
     },
-    "flights": 82,
+    "flights": 83,
     "sorties": 41,
     "landings": 7,
     "landing_grades": {
@@ -6518,7 +6518,7 @@
       "hits": 22
      },
      "AIM_9": {
-      "shots": 35,
+      "shots": 36,
       "hits": 3
      },
      "HYDRA_70_MK5": {
@@ -7452,7 +7452,7 @@
     "by_map": {
      "SinaiMap": 5.8
     },
-    "flights": 48,
+    "flights": 49,
     "sorties": 11,
     "landings": 4,
     "landing_grades": {
@@ -7470,7 +7470,7 @@
     "kd": 1.33,
     "weapons": {
      "AIM_120C": {
-      "shots": 60,
+      "shots": 61,
       "hits": 19
      },
      "AGM_88": {
@@ -7478,7 +7478,7 @@
       "hits": 3
      },
      "AIM_9": {
-      "shots": 2,
+      "shots": 3,
       "hits": 0
      }
     },
