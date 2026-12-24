@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T22:53:42+00:00",
+ "generated": "2026-12-24T23:18:52+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -7,11 +7,11 @@
  },
  "totals": {
   "pilots": 94,
-  "missions": 98,
-  "sorties": 315,
+  "missions": 99,
+  "sorties": 320,
   "qualifications": 37,
-  "hours": 242.3,
-  "air_kills": 240,
+  "hours": 246.3,
+  "air_kills": 263,
   "ground_kills": 61
  },
  "pilots": [
@@ -109,18 +109,18 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 53,
-   "score": 3746.0,
-   "average": 70.8,
+   "missions": 54,
+   "score": 3828.0,
+   "average": 71.0,
    "best": 100.0,
-   "air_kills": 63,
+   "air_kills": 75,
    "ground_kills": 19,
    "friendly_kills": 0,
-   "deaths": 18,
-   "hours": 42.5,
-   "last_flown": "2026-12-23",
+   "deaths": 23,
+   "hours": 43.7,
+   "last_flown": "2026-12-24",
    "grades": {
-    "A": 16,
+    "A": 17,
     "B": 14,
     "C": 17,
     "D": 3,
@@ -128,10 +128,10 @@
    },
    "mission_types": {
     "SEAD": 19,
-    "A-A": 16,
+    "A-A": 17,
     "CCIP": 13,
-    "BVR": 10,
-    "FORMATION": 10,
+    "FORMATION": 11,
+    "BVR": 11,
     "CAS": 7,
     "STRAFE": 5,
     "TRAINING": 5,
@@ -164,6 +164,20 @@
      "qualified": true
     },
     {
+     "name": "Missile Kinematics",
+     "type": "A-A",
+     "score": 8.2,
+     "max": 10,
+     "qualified": true
+    },
+    {
+     "name": "Notching",
+     "type": "A-A",
+     "score": 8.2,
+     "max": 10,
+     "qualified": true
+    },
+    {
      "name": "Basic Fighter Maneuver (BFM)",
      "type": "BFM",
      "score": 8.0,
@@ -171,23 +185,9 @@
      "qualified": true
     },
     {
-     "name": "Missile Kinematics",
-     "type": "A-A",
-     "score": 8.0,
-     "max": 10,
-     "qualified": true
-    },
-    {
-     "name": "Notching",
-     "type": "A-A",
-     "score": 8.0,
-     "max": 10,
-     "qualified": true
-    },
-    {
      "name": "Formation",
      "type": "FORMATION",
-     "score": 8.0,
+     "score": 8.2,
      "max": 10,
      "qualified": false
     }
@@ -234,6 +234,25 @@
     }
    ],
    "history": [
+    {
+     "op": "op-2fa28ab0dd0a",
+     "date": "2026-12-24",
+     "name": "BVR practice 3v2 · 21:32Z",
+     "types": [
+      "A-A",
+      "FORMATION",
+      "BVR"
+     ],
+     "training": true,
+     "score": 82.0,
+     "grade": "A",
+     "air_kills": 12,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 5,
+     "minutes": 72,
+     "highlight": "Tracker-confirmed 11 air kills across all slots with an aggressive close-range style; best sessions showed 100% Pk (shots at 9.1 nm and 8.9 nm for a 2-kill round) and two separate 2-kill engagements scoring 10 pts each."
+    },
     {
      "op": "op-8b0aa3a4250a",
      "date": "2026-12-23",
@@ -2127,30 +2146,30 @@
     "F/A-18C Hornet"
    ],
    "bio": "",
-   "missions": 35,
-   "score": 2419.6,
-   "average": 69.0,
+   "missions": 36,
+   "score": 2477.6,
+   "average": 68.7,
    "best": 108.0,
-   "air_kills": 14,
+   "air_kills": 19,
    "ground_kills": 2,
    "friendly_kills": 0,
-   "deaths": 19,
-   "hours": 28.2,
-   "last_flown": "2026-12-23",
+   "deaths": 21,
+   "hours": 28.8,
+   "last_flown": "2026-12-24",
    "grades": {
+    "C": 12,
     "D": 9,
-    "C": 11,
     "A": 8,
     "F": 2,
     "B": 5
    },
    "mission_types": {
-    "A-A": 12,
+    "A-A": 13,
     "SEAD": 9,
     "CCIP": 9,
     "TRAINING": 9,
-    "BVR": 6,
-    "FORMATION": 6,
+    "FORMATION": 7,
+    "BVR": 7,
     "BFM": 4,
     "CAS": 3,
     "STRIKE": 2,
@@ -2182,16 +2201,9 @@
     {
      "name": "Missile Kinematics",
      "type": "A-A",
-     "score": 4.2,
+     "score": 5.8,
      "max": 10,
      "qualified": true
-    },
-    {
-     "name": "Formation",
-     "type": "FORMATION",
-     "score": 10.0,
-     "max": 10,
-     "qualified": false
     },
     {
      "name": "Basic Fighter Maneuver (BFM)",
@@ -2201,9 +2213,16 @@
      "qualified": false
     },
     {
+     "name": "Formation",
+     "type": "FORMATION",
+     "score": 5.8,
+     "max": 10,
+     "qualified": false
+    },
+    {
      "name": "Notching",
      "type": "A-A",
-     "score": 4.2,
+     "score": 5.8,
      "max": 10,
      "qualified": false
     }
@@ -2226,6 +2245,25 @@
     }
    ],
    "history": [
+    {
+     "op": "op-2fa28ab0dd0a",
+     "date": "2026-12-24",
+     "name": "BVR practice 3v2 · 21:32Z",
+     "types": [
+      "A-A",
+      "FORMATION",
+      "BVR"
+     ],
+     "training": true,
+     "score": 58.0,
+     "grade": "C",
+     "air_kills": 5,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 2,
+     "minutes": 36,
+     "highlight": "Tracker-confirmed 5 air kills including a clinically efficient 2-kill Round 16 slot (2 shots, 2 splashes at 34.5 nm and 10 nm, 100% Pk) which is the best single-slot result of the entire session and shows PushMaster can execute when on form."
+    },
     {
      "op": "op-3bfc9bae3919",
      "date": "2026-12-23",
@@ -3451,30 +3489,30 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 17,
-   "score": 1076.0,
-   "average": 65.7,
+   "missions": 18,
+   "score": 1128.0,
+   "average": 64.9,
    "best": 85.0,
-   "air_kills": 3,
+   "air_kills": 6,
    "ground_kills": 0,
    "friendly_kills": 0,
-   "deaths": 4,
-   "hours": 16.3,
-   "last_flown": "2026-11-12",
+   "deaths": 14,
+   "hours": 17.3,
+   "last_flown": "2026-12-24",
    "grades": {
+    "C": 8,
     "D": 4,
-    "C": 7,
     "B": 4,
     "F": 1
    },
    "mission_types": {
     "TRAINING": 6,
+    "A-A": 4,
+    "BVR": 4,
     "BFM": 4,
-    "BVR": 3,
-    "A-A": 3,
+    "FORMATION": 2,
     "CCIP": 1,
     "CAS": 1,
-    "FORMATION": 1,
     "SEAD": 1
    },
    "skills": [
@@ -3507,16 +3545,23 @@
      "qualified": false
     },
     {
+     "name": "Formation",
+     "type": "FORMATION",
+     "score": 5.2,
+     "max": 10,
+     "qualified": false
+    },
+    {
      "name": "Missile Kinematics",
      "type": "A-A",
-     "score": 5.5,
+     "score": 5.2,
      "max": 10,
      "qualified": false
     },
     {
      "name": "Notching",
      "type": "A-A",
-     "score": 5.5,
+     "score": 5.2,
      "max": 10,
      "qualified": false
     }
@@ -3533,6 +3578,25 @@
     }
    ],
    "history": [
+    {
+     "op": "op-2fa28ab0dd0a",
+     "date": "2026-12-24",
+     "name": "BVR practice 3v2 · 21:32Z",
+     "types": [
+      "A-A",
+      "FORMATION",
+      "BVR"
+     ],
+     "training": true,
+     "score": 52.0,
+     "grade": "C",
+     "air_kills": 3,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 10,
+     "minutes": 60,
+     "highlight": "Tracker-confirmed 5 air kills including two close-range splashes at 8.7 nm and 5.6 nm demonstrating improved shot selection when inside parameters; Round 7 kill at 5.6 nm CPA 81 m shows the trigger is there."
+    },
     {
      "op": "op-37766af98ef2",
      "date": "2026-11-12",
@@ -5962,28 +6026,28 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 24,
-   "score": 1238.2,
-   "average": 53.8,
+   "missions": 25,
+   "score": 1280.2,
+   "average": 53.3,
    "best": 100.0,
-   "air_kills": 22,
+   "air_kills": 24,
    "ground_kills": 1,
    "friendly_kills": 0,
-   "deaths": 39,
-   "hours": 21.0,
-   "last_flown": "2026-12-23",
+   "deaths": 44,
+   "hours": 21.6,
+   "last_flown": "2026-12-24",
    "grades": {
-    "D": 9,
+    "D": 10,
     "C": 6,
     "B": 3,
     "A": 1,
     "F": 4
    },
    "mission_types": {
-    "A-A": 13,
-    "BVR": 10,
+    "A-A": 14,
+    "BVR": 11,
     "SEAD": 8,
-    "FORMATION": 6,
+    "FORMATION": 7,
     "CCIP": 4,
     "CAS": 4,
     "STRAFE": 3,
@@ -6003,7 +6067,21 @@
     {
      "name": "Formation",
      "type": "FORMATION",
-     "score": 5.2,
+     "score": 4.2,
+     "max": 10,
+     "qualified": false
+    },
+    {
+     "name": "Missile Kinematics",
+     "type": "A-A",
+     "score": 4.2,
+     "max": 10,
+     "qualified": false
+    },
+    {
+     "name": "Notching",
+     "type": "A-A",
+     "score": 4.2,
      "max": 10,
      "qualified": false
     },
@@ -6011,20 +6089,6 @@
      "name": "Basic Fighter Maneuver (BFM)",
      "type": "BFM",
      "score": 4.0,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "Missile Kinematics",
-     "type": "A-A",
-     "score": 3.8,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "Notching",
-     "type": "A-A",
-     "score": 3.8,
      "max": 10,
      "qualified": false
     }
@@ -6047,6 +6111,25 @@
     }
    ],
    "history": [
+    {
+     "op": "op-2fa28ab0dd0a",
+     "date": "2026-12-24",
+     "name": "BVR practice 3v2 · 21:32Z",
+     "types": [
+      "A-A",
+      "FORMATION",
+      "BVR"
+     ],
+     "training": true,
+     "score": 42.0,
+     "grade": "D",
+     "air_kills": 2,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 5,
+     "minutes": 40,
+     "highlight": "Tracker-confirmed 3 air kills; best performance in Round 15 (Slot 9) - scored a kill at 35.5 nm but with 79 s TOF indicating good timing on a retreating target, then successfully defended a follow-on missile."
+    },
     {
      "op": "op-3bfc9bae3919",
      "date": "2026-12-23",
@@ -7224,25 +7307,25 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 9,
-   "score": 462.0,
-   "average": 51.3,
+   "missions": 10,
+   "score": 506.0,
+   "average": 50.6,
    "best": 70.0,
-   "air_kills": 20,
+   "air_kills": 21,
    "ground_kills": 3,
    "friendly_kills": 0,
-   "deaths": 13,
-   "hours": 5.6,
-   "last_flown": "2026-12-22",
+   "deaths": 16,
+   "hours": 6.2,
+   "last_flown": "2026-12-24",
    "grades": {
-    "D": 4,
+    "D": 5,
     "C": 5
    },
    "mission_types": {
-    "A-A": 6,
+    "A-A": 7,
+    "FORMATION": 4,
     "SEAD": 4,
-    "FORMATION": 3,
-    "BVR": 2,
+    "BVR": 3,
     "BFM": 2,
     "AAR": 1,
     "CAS": 1
@@ -7280,6 +7363,25 @@
    "qualifications": 0,
    "courses": [],
    "history": [
+    {
+     "op": "op-2fa28ab0dd0a",
+     "date": "2026-12-24",
+     "name": "BVR practice 3v2 · 21:32Z",
+     "types": [
+      "A-A",
+      "FORMATION",
+      "BVR"
+     ],
+     "training": true,
+     "score": 44.0,
+     "grade": "D",
+     "air_kills": 1,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 3,
+     "minutes": 37,
+     "highlight": "Tracker-confirmed 2 air kills; Slot 4 kill at 9.1 nm with CPA 199 m (Pk 100% that slot) and Round 14 kill at 9.1 nm demonstrate improving close-range shot selection - shots when inside 10 nm are converting."
+    },
     {
      "op": "op-22651a504463",
      "date": "2026-12-22",
@@ -11843,6 +11945,142 @@
   }
  ],
  "operations": [
+  {
+   "id": "op-2fa28ab0dd0a",
+   "date": "2026-12-24",
+   "name": "BVR practice 3v2 · 21:32Z",
+   "kind": "automatic",
+   "types": [
+    "A-A",
+    "FORMATION",
+    "BVR"
+   ],
+   "personal": true,
+   "training": true,
+   "brief": "",
+   "narrative": "Seventeen A-A BVR arena rounds were flown on the Sinai map between five pilots across approximately 80 minutes, with [EAF] Sword operating as the red aggressor against a rotating blue cell of ToRnAdO, Omar, gmbekhit, and later PushMaster. Sword dominated the early 1v1 engagements (Rounds 1-2) with back-to-back kills from 33-34 nm using a disciplined single-shot/crank/defend profile, while ToRnAdO fired at 18-48 nm and found nothing. Omar and ToRnAdO joined as a pair from Round 3 onwards but their average launch range remained above 20 nm with a low first-shot Pk; Sword defeated 5 inbound missiles in Round 3 alone with an average defeat CPA of 3,540 m, confirming the blue side was not generating genuine kill-chain conditions. The first confirmed blue kill came in Round 4 at H+15 when ToRnAdO fired three shots in quick succession at 21, 16, and 8.7 nm, connecting with the third for Sword's kill at CPA 84 m - classic attrition down the range ladder. Round 7 was the blue high-water mark with Sword scoring a clean 2-kill round (2 shots, 2 splashes at 9.1 and 8.9 nm) against Omar and ToRnAdO simultaneously, demonstrating superior situational awareness when outnumbered 2v1. PushMaster and gmbekhit joined from Round 10 as the blue cell grew to three, but coordination was absent: in Round 13 all three blue pilots died without scoring, primarily because they were each engaging individually at extended range while Sword and PushMaster (now red) prosecuted with energy and discipline. The standout performance of the entire sortie was PushMaster's Round 16 finale - 2 shots, 2 kills, 100% Pk against ToRnAdO at 34.5 nm and gmbekhit at 10 nm, the cleanest result of the day. Formation data paints a consistent picture of a cell that never flew together: Omar's 7 scored formation slots were 100% outside (500 ft+) in every case, ToRnAdO's best managed 6% in the 400-500 ft 'poor' bracket, and PushMaster's worst rejoin was 257 seconds. Over-G has been waived per instructor directive and is not penalised in this debrief. Server lag affected approximately 30-31 seconds of data in several slots - timing-sensitive assessments in those windows have been discounted accordingly.",
+   "lessons": [
+    "SHOT DISCIPLINE: Blue fired a combined 50+ AIM-120Cs this sortie; tracker-confirmed kills totalled 10 blue vs 11 Sword. The majority of wasted shots were launched beyond 20 nm without a crank - at those ranges the target has ample time to defeat the missile. Squadron standard: no shots beyond 15 nm without an immediate post-launch crank and re-commit plan; shots at 'Unknown' targets are prohibited.",
+    "MULTI-SHIP COORDINATION: Rounds 10-13 showed two and three blue aircraft each engaging the same threat sequentially rather than simultaneously deconflicting the target picture. When blue had numerical advantage (3v2) in Round 13, Sword and PushMaster still scored 3 kills to 0 because blue was not sorted. Establish a commit/sort brief before each round: lead calls the target, wingmen take the second contact.",
+    "FORMATION DISCIPLINE: No pilot in the blue cell spent meaningful time inside 500 ft of their lead aircraft in any scored formation period. At no point did any wingman achieve the 80-200 ft 'perfect' bracket. Formation is a pre-combat requirement, not a post-merge luxury - the cell that cannot fly together cannot fight together. Dedicated formation sorties before the next multi-ship BVR exercise are mandatory."
+   ],
+   "card": {},
+   "teams": [],
+   "results": [
+    {
+     "callsign": "Sword",
+     "member": true,
+     "squadron": "EFWS \"THE MASTERS\"",
+     "score": 82.0,
+     "grade": "A",
+     "air_kills": 12,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 5,
+     "minutes": 72,
+     "highlights": [
+      "Tracker-confirmed 11 air kills across all slots with an aggressive close-range style; best sessions showed 100% Pk (shots at 9.1 nm and 8.9 nm for a 2-kill round) and two separate 2-kill engagements scoring 10 pts each.",
+      "Superb defence under 2v1 pressure - defeated 5 inbound missiles with an avg CPA of 1,289 m in Round 14 slot while simultaneously prosecuting offensive shots."
+     ],
+     "improvements": [
+      "Several shots fired beyond 30 nm (avg launch 33.4 nm in Rounds 1-2) with zero probability of kill and no crank follow-up - discipline drops badly at long range; commit to shots inside 15 nm for meaningful Pk.",
+      "Excessive long-range shots burned missiles early, leaving Sword dry or reloading when two blue targets presented in multi-group rounds; prioritise ordnance management."
+     ],
+     "note": "Elite aggressor performance - 11 kills, disciplined shot selection, and consistent 1-shot-1-kill efficiency in close-range engagements set the standard for the squadron."
+    },
+    {
+     "callsign": "Pushmaster",
+     "member": true,
+     "squadron": "262 TFW",
+     "score": 58.0,
+     "grade": "C",
+     "air_kills": 5,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 2,
+     "minutes": 36,
+     "highlights": [
+      "Tracker-confirmed 5 air kills including a clinically efficient 2-kill Round 16 slot (2 shots, 2 splashes at 34.5 nm and 10 nm, 100% Pk) which is the best single-slot result of the entire session and shows PushMaster can execute when on form.",
+      "Formation tracker data for Slot 1 showed 10 join attempts with best rejoin 3 s - fastest wingman rejoin across all pilots this sortie; demonstrates awareness of when to close."
+     ],
+     "improvements": [
+      "Shot discipline is inconsistent: Slot 1 fired 6 missiles averaging 15.8 nm with zero kills (AIM-9 shots at 'Unknown' targets, AIM-120 at 27.8 nm and 15.2 nm both missed); contrast with Slot 7's 2-shot / 2-kill efficiency. The low-Pk profile from Slots 1-2 is the same pattern that produced the D in December 2026 - must eliminate shots at 'Unknown' targets and confirm lock before firing.",
+      "Formation discipline score is 0-4% across all scored slots (Slot 1 dominant formation 'spread', Slot 4 worst rejoin 257 s / avg 135 s) - closing at 3 s best but worst join is unacceptably slow at over 4 minutes. Close on the wing faster and maintain position rather than orbiting at extended spread."
+     ],
+     "note": "Round 16's 2-shot / 2-kill 100% Pk finish shows what this pilot can do at his best - the challenge is replicating that composure from round one instead of wasting missiles at extended range before finally tightening up."
+    },
+    {
+     "callsign": "Mazen Sameh",
+     "member": true,
+     "squadron": "292 TFW \"EGYPT SNIPER\"",
+     "score": 52.0,
+     "grade": "C",
+     "air_kills": 3,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 10,
+     "minutes": 60,
+     "highlights": [
+      "Tracker-confirmed 5 air kills including two close-range splashes at 8.7 nm and 5.6 nm demonstrating improved shot selection when inside parameters; Round 7 kill at 5.6 nm CPA 81 m shows the trigger is there.",
+      "Survived multiple 2v1 engagements and twice out-persisted Sword in extended multi-group rounds, contributing to blue wins in Rounds 3, 4, 6 and 7."
+     ],
+     "improvements": [
+      "Chronic outside-parameter firing: multiple shots at 33-48 nm with zero kills and CPA consistently 1,500-20,000 m - in Round 2 launched at 48 nm and 35 nm, both missed; average launch range across early slots was 26+ nm. Must not fire AIM-120 beyond 25 nm unless kill-chain conditions are met.",
+      "Died 11 times across 16 slots; survival rate is the primary differentiator holding ToRnAdO back - when inside 10 nm the trigger is present but defensive situational awareness (notching, pre-commit defending) is insufficient before that point."
+     ],
+     "note": "Improving kill count (5 confirmed) and better close-range trigger discipline, but chronic long-range shots and 11 deaths in 16 slots are holding back a pilot with clear offensive potential."
+    },
+    {
+     "callsign": "Gmbekhit",
+     "member": true,
+     "squadron": "",
+     "score": 44.0,
+     "grade": "D",
+     "air_kills": 1,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 3,
+     "minutes": 37,
+     "highlights": [
+      "Tracker-confirmed 2 air kills; Slot 4 kill at 9.1 nm with CPA 199 m (Pk 100% that slot) and Round 14 kill at 9.1 nm demonstrate improving close-range shot selection - shots when inside 10 nm are converting.",
+      "Consistently maintained defensive notch/crank discipline under pressure in multi-group rounds 10-16, defeating several inbound missiles and keeping blue alive longer than any other wingman."
+     ],
+     "improvements": [
+      "Still firing well outside parameters: Slot 1 launched at 32.9 nm and 26.5 nm with zero kills; Slot 2 at 41.6 nm for 0 kills; Slot 6 at 40.4 nm for 0 kills - these shots are wasted ordnance and trigger the red crank. Minimum 0 shots beyond 20 nm until Pk at that range improves.",
+      "Zero kills in Rounds 10-11 despite being the numerical advantage on blue side; Sword was picking off both blue aircraft while gmbekhit was still manoeuvring at long range - must close to decisive range faster and prosecute before the adversary re-enters."
+     ],
+     "note": "Two kills and solid defensive awareness but the shot discipline problem (40 nm launches, AIM-9 at Unknown) is exactly the same as December - progress is stalling and the declining trend needs to reverse next sortie."
+    },
+    {
+     "callsign": "Omar",
+     "member": true,
+     "squadron": "292 TFW \"EGYPT SNIPER\"",
+     "score": 42.0,
+     "grade": "D",
+     "air_kills": 2,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 5,
+     "minutes": 40,
+     "highlights": [
+      "Tracker-confirmed 3 air kills; best performance in Round 15 (Slot 9) - scored a kill at 35.5 nm but with 79 s TOF indicating good timing on a retreating target, then successfully defended a follow-on missile.",
+      "Showed improved offence in Round 14 by converting 2-of-2 shots (Pk 50%) with a clean kill on PushMaster at 13.2 nm, CPA 265 m."
+     ],
+     "improvements": [
+      "Shot discipline remains weak: multiple launches at 30+ nm in every round with 0 kills - Slot 1 averaged 23.75 nm but fired at 33.6 nm first; Slot 4 fired five missiles averaging 17.6 nm with zero kills. Priority item: no shots beyond 20 nm unless crank is immediately executed post-launch.",
+      "Formation performance is 100% outside in every scored instance (avgSep 2,683-5,860 ft across all sessions, grade F throughout) - Omar has never achieved even a 'poor' bracket (80-500 ft) while in formation; spacing discipline must be addressed on the ground before next formation flight."
+     ],
+     "note": "Three kills earned but zero formation compliance across every scored slot and persistent shots beyond 20 nm make this a D-range result that mirrors last session's trend - the brief is clear, now execute it."
+    }
+   ],
+   "pilots": 5,
+   "average": 55.6,
+   "air_kills": 23,
+   "ground_kills": 0,
+   "instructor": "Sword",
+   "patches": [],
+   "report": "reports/op-2fa28ab0dd0a.html"
+  },
   {
    "id": "op-8b0aa3a4250a",
    "date": "2026-12-23",
