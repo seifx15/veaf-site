@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T21:15:47+00:00",
+ "generated": "2026-12-24T21:18:52+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -7,11 +7,11 @@
  },
  "totals": {
   "pilots": 94,
-  "missions": 95,
-  "sorties": 302,
+  "missions": 96,
+  "sorties": 309,
   "qualifications": 37,
-  "hours": 233.4,
-  "air_kills": 185,
+  "hours": 239.6,
+  "air_kills": 227,
   "ground_kills": 61
  },
  "pilots": [
@@ -109,29 +109,29 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 50,
-   "score": 3504.0,
-   "average": 70.2,
+   "missions": 51,
+   "score": 3584.0,
+   "average": 70.4,
    "best": 100.0,
-   "air_kills": 37,
+   "air_kills": 51,
    "ground_kills": 19,
    "friendly_kills": 0,
-   "deaths": 13,
-   "hours": 40.3,
-   "last_flown": "2026-12-12",
+   "deaths": 16,
+   "hours": 41.2,
+   "last_flown": "2026-12-22",
    "grades": {
+    "B": 13,
     "C": 17,
     "D": 3,
     "A": 15,
-    "B": 12,
     "F": 3
    },
    "mission_types": {
     "SEAD": 19,
-    "A-A": 13,
+    "A-A": 14,
     "CCIP": 13,
-    "FORMATION": 9,
-    "BVR": 7,
+    "FORMATION": 10,
+    "BVR": 8,
     "CAS": 7,
     "STRAFE": 5,
     "TRAINING": 5,
@@ -166,14 +166,14 @@
     {
      "name": "Missile Kinematics",
      "type": "A-A",
-     "score": 10.0,
+     "score": 8.0,
      "max": 10,
      "qualified": true
     },
     {
      "name": "Notching",
      "type": "A-A",
-     "score": 10.0,
+     "score": 8.0,
      "max": 10,
      "qualified": true
     },
@@ -187,7 +187,7 @@
     {
      "name": "Formation",
      "type": "FORMATION",
-     "score": 10.0,
+     "score": 8.0,
      "max": 10,
      "qualified": false
     }
@@ -226,6 +226,25 @@
     }
    ],
    "history": [
+    {
+     "op": "op-22651a504463",
+     "date": "2026-12-22",
+     "name": "BVR practice 4v6 · 19:42Z",
+     "types": [
+      "A-A",
+      "FORMATION",
+      "BVR"
+     ],
+     "training": true,
+     "score": 80.0,
+     "grade": "B",
+     "air_kills": 14,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 3,
+     "minutes": 57,
+     "highlight": "Solo bandit gauntlet round 20: 4 kills in 9.6 min against 4-ship F-16C ace formation, 4/6 missiles hit (67% Pk), defeated all 6 inbound missiles without taking a hit — the standout performance of the entire session."
+    },
     {
      "op": "op-b3ea8b1ca7e6",
      "date": "2026-12-12",
@@ -1379,19 +1398,19 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 29,
-   "score": 1792.8,
-   "average": 61.1,
+   "missions": 30,
+   "score": 1864.8,
+   "average": 61.5,
    "best": 100.0,
-   "air_kills": 5,
+   "air_kills": 13,
    "ground_kills": 8,
    "friendly_kills": 0,
-   "deaths": 3,
-   "hours": 19.5,
-   "last_flown": "2026-12-07",
+   "deaths": 11,
+   "hours": 20.0,
+   "last_flown": "2026-12-22",
    "grades": {
+    "B": 10,
     "A": 3,
-    "B": 9,
     "F": 3,
     "C": 7,
     "D": 6
@@ -1399,11 +1418,11 @@
    "mission_types": {
     "SEAD": 10,
     "CCIP": 9,
-    "BVR": 5,
-    "A-A": 4,
+    "BVR": 6,
+    "A-A": 5,
+    "FORMATION": 4,
     "CAS": 4,
     "STRAFE": 4,
-    "FORMATION": 3,
     "TRAINING": 3,
     "BFM": 2,
     "STRIKE": 1,
@@ -1436,21 +1455,21 @@
     {
      "name": "Formation",
      "type": "FORMATION",
-     "score": 10.0,
+     "score": 7.2,
      "max": 10,
      "qualified": false
     },
     {
      "name": "Missile Kinematics",
      "type": "A-A",
-     "score": 10.0,
+     "score": 7.2,
      "max": 10,
      "qualified": false
     },
     {
      "name": "Notching",
      "type": "A-A",
-     "score": 10.0,
+     "score": 7.2,
      "max": 10,
      "qualified": false
     },
@@ -1480,6 +1499,25 @@
     }
    ],
    "history": [
+    {
+     "op": "op-22651a504463",
+     "date": "2026-12-22",
+     "name": "BVR practice 4v6 · 19:42Z",
+     "types": [
+      "A-A",
+      "FORMATION",
+      "BVR"
+     ],
+     "training": true,
+     "score": 72.0,
+     "grade": "B",
+     "air_kills": 8,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 8,
+     "minutes": 29,
+     "highlight": "Racked up 7 confirmed AI bandit kills across the solo notching gauntlet from 01:50 onward, culminating in 3 kills in a single sortie (rounds 17–19); best sortie Pk 60% (3/5 missiles hit)."
+    },
     {
      "op": "op-18d54cda8dcf",
      "date": "2026-12-07",
@@ -3774,32 +3812,32 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 43,
-   "score": 2774.0,
-   "average": 64.4,
+   "missions": 44,
+   "score": 2842.0,
+   "average": 64.5,
    "best": 104.0,
-   "air_kills": 30,
+   "air_kills": 37,
    "ground_kills": 3,
    "friendly_kills": 0,
-   "deaths": 30,
-   "hours": 29.0,
-   "last_flown": "2026-12-07",
+   "deaths": 40,
+   "hours": 30.9,
+   "last_flown": "2026-12-22",
    "grades": {
+    "C": 18,
     "A": 5,
     "B": 8,
-    "C": 17,
     "D": 9,
     "F": 4
    },
    "mission_types": {
+    "A-A": 12,
     "CCIP": 11,
-    "A-A": 11,
     "SEAD": 11,
     "BFM": 11,
     "TRAINING": 8,
-    "FORMATION": 5,
+    "FORMATION": 6,
+    "BVR": 5,
     "STRAFE": 5,
-    "BVR": 4,
     "CAS": 4,
     "STRIKE": 2,
     "BSA": 2,
@@ -3830,28 +3868,28 @@
     {
      "name": "Missile Kinematics",
      "type": "A-A",
-     "score": 10.0,
+     "score": 6.8,
      "max": 10,
      "qualified": true
     },
     {
+     "name": "Basic Fighter Maneuver (BFM)",
+     "type": "BFM",
+     "score": 8.2,
+     "max": 10,
+     "qualified": false
+    },
+    {
      "name": "Formation",
      "type": "FORMATION",
-     "score": 10.0,
+     "score": 6.8,
      "max": 10,
      "qualified": false
     },
     {
      "name": "Notching",
      "type": "A-A",
-     "score": 10.0,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "Basic Fighter Maneuver (BFM)",
-     "type": "BFM",
-     "score": 8.2,
+     "score": 6.8,
      "max": 10,
      "qualified": false
     }
@@ -3882,6 +3920,25 @@
     }
    ],
    "history": [
+    {
+     "op": "op-22651a504463",
+     "date": "2026-12-22",
+     "name": "BVR practice 4v6 · 19:42Z",
+     "types": [
+      "A-A",
+      "FORMATION",
+      "BVR"
+     ],
+     "training": true,
+     "score": 68.0,
+     "grade": "C",
+     "air_kills": 7,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 10,
+     "minutes": 114,
+     "highlight": "Best 1v1 performance: patient crank-notch-reattack discipline vs Sword in round 20 bandit event (4 F-16C kills in a single 9.5-min sortie, 4/6 Pk = 67%), defeating 6 inbound missiles without being hit."
+    },
     {
      "op": "op-18d54cda8dcf",
      "date": "2026-12-07",
@@ -5299,32 +5356,32 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 16,
-   "score": 927.0,
-   "average": 57.9,
+   "missions": 17,
+   "score": 979.0,
+   "average": 57.6,
    "best": 80.0,
-   "air_kills": 3,
+   "air_kills": 5,
    "ground_kills": 2,
    "friendly_kills": 0,
-   "deaths": 3,
-   "hours": 12.5,
-   "last_flown": "2026-11-25",
+   "deaths": 7,
+   "hours": 13.2,
+   "last_flown": "2026-12-22",
    "grades": {
+    "C": 5,
     "B": 5,
     "D": 6,
-    "F": 1,
-    "C": 4
+    "F": 1
    },
    "mission_types": {
     "BFM": 5,
     "CCIP": 4,
     "TRAINING": 4,
+    "A-A": 3,
+    "FORMATION": 2,
+    "BVR": 2,
     "STRAFE": 2,
-    "A-A": 2,
     "AAR": 1,
-    "FORMATION": 1,
     "CAS": 1,
-    "BVR": 1,
     "SEAD": 1
    },
    "skills": [
@@ -5343,20 +5400,6 @@
      "qualified": false
     },
     {
-     "name": "Missile Kinematics",
-     "type": "A-A",
-     "score": 7.0,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "Notching",
-     "type": "A-A",
-     "score": 7.0,
-     "max": 10,
-     "qualified": false
-    },
-    {
      "name": "CCIP Tactical Pattern",
      "type": "CCIP",
      "score": 6.5,
@@ -5367,6 +5410,27 @@
      "name": "Communications",
      "type": "GENERAL",
      "score": 6.0,
+     "max": 10,
+     "qualified": false
+    },
+    {
+     "name": "Formation",
+     "type": "FORMATION",
+     "score": 5.2,
+     "max": 10,
+     "qualified": false
+    },
+    {
+     "name": "Missile Kinematics",
+     "type": "A-A",
+     "score": 5.2,
+     "max": 10,
+     "qualified": false
+    },
+    {
+     "name": "Notching",
+     "type": "A-A",
+     "score": 5.2,
      "max": 10,
      "qualified": false
     }
@@ -5391,6 +5455,25 @@
     }
    ],
    "history": [
+    {
+     "op": "op-22651a504463",
+     "date": "2026-12-22",
+     "name": "BVR practice 4v6 · 19:42Z",
+     "types": [
+      "A-A",
+      "FORMATION",
+      "BVR"
+     ],
+     "training": true,
+     "score": 52.0,
+     "grade": "C",
+     "air_kills": 2,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 4,
+     "minutes": 40,
+     "highlight": "Round 24 patience rewarded: 6-shot BVR campaign walking Pk from 48.7 nm down to 6.1 nm before splashing MeGaTron — disciplined shot-ladder demonstrates understanding of WEZ mechanics even if early shots were wasted."
+    },
     {
      "op": "op-2c107a0c6515",
      "date": "2026-11-25",
@@ -5779,28 +5862,28 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 22,
-   "score": 1148.2,
-   "average": 54.7,
+   "missions": 23,
+   "score": 1200.2,
+   "average": 54.6,
    "best": 100.0,
-   "air_kills": 21,
+   "air_kills": 22,
    "ground_kills": 1,
    "friendly_kills": 0,
-   "deaths": 36,
+   "deaths": 37,
    "hours": 20.7,
-   "last_flown": "2026-12-12",
+   "last_flown": "2026-12-22",
    "grades": {
+    "C": 6,
     "B": 3,
     "A": 1,
-    "C": 5,
     "F": 4,
     "D": 8
    },
    "mission_types": {
-    "A-A": 11,
+    "A-A": 12,
+    "BVR": 9,
     "SEAD": 8,
-    "BVR": 8,
-    "FORMATION": 5,
+    "FORMATION": 6,
     "CCIP": 4,
     "CAS": 4,
     "STRAFE": 3,
@@ -5820,21 +5903,21 @@
     {
      "name": "Formation",
      "type": "FORMATION",
-     "score": 10.0,
+     "score": 5.2,
      "max": 10,
      "qualified": false
     },
     {
      "name": "Missile Kinematics",
      "type": "A-A",
-     "score": 10.0,
+     "score": 5.2,
      "max": 10,
      "qualified": false
     },
     {
      "name": "Notching",
      "type": "A-A",
-     "score": 10.0,
+     "score": 5.2,
      "max": 10,
      "qualified": false
     },
@@ -5864,6 +5947,25 @@
     }
    ],
    "history": [
+    {
+     "op": "op-22651a504463",
+     "date": "2026-12-22",
+     "name": "BVR practice 4v6 · 19:42Z",
+     "types": [
+      "A-A",
+      "FORMATION",
+      "BVR"
+     ],
+     "training": true,
+     "score": 52.0,
+     "grade": "C",
+     "air_kills": 1,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 1,
+     "minutes": 2,
+     "highlight": "Scored a kill (HEMA at 5.2 nm, cpa 157 m) while simultaneously defending two inbound missiles — showed awareness and trigger control in a cluttered environment."
+    },
     {
      "op": "op-b3ea8b1ca7e6",
      "date": "2026-12-12",
@@ -7004,54 +7106,54 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 8,
-   "score": 418.0,
-   "average": 52.2,
+   "missions": 9,
+   "score": 462.0,
+   "average": 51.3,
    "best": 70.0,
-   "air_kills": 16,
+   "air_kills": 20,
    "ground_kills": 3,
    "friendly_kills": 0,
-   "deaths": 11,
-   "hours": 5.0,
-   "last_flown": "2026-12-09",
+   "deaths": 13,
+   "hours": 5.6,
+   "last_flown": "2026-12-22",
    "grades": {
-    "D": 3,
+    "D": 4,
     "C": 5
    },
    "mission_types": {
-    "A-A": 5,
+    "A-A": 6,
     "SEAD": 4,
+    "FORMATION": 3,
+    "BVR": 2,
     "BFM": 2,
-    "FORMATION": 2,
-    "BVR": 1,
     "AAR": 1,
     "CAS": 1
    },
    "skills": [
     {
-     "name": "Basic Fighter Maneuver (BFM)",
-     "type": "BFM",
-     "score": 4.2,
-     "max": 10,
-     "qualified": false
-    },
-    {
      "name": "Formation",
      "type": "FORMATION",
-     "score": 4.2,
+     "score": 4.4,
      "max": 10,
      "qualified": false
     },
     {
      "name": "Missile Kinematics",
      "type": "A-A",
-     "score": 4.2,
+     "score": 4.4,
      "max": 10,
      "qualified": false
     },
     {
      "name": "Notching",
      "type": "A-A",
+     "score": 4.4,
+     "max": 10,
+     "qualified": false
+    },
+    {
+     "name": "Basic Fighter Maneuver (BFM)",
+     "type": "BFM",
      "score": 4.2,
      "max": 10,
      "qualified": false
@@ -7060,6 +7162,25 @@
    "qualifications": 0,
    "courses": [],
    "history": [
+    {
+     "op": "op-22651a504463",
+     "date": "2026-12-22",
+     "name": "BVR practice 4v6 · 19:42Z",
+     "types": [
+      "A-A",
+      "FORMATION",
+      "BVR"
+     ],
+     "training": true,
+     "score": 44.0,
+     "grade": "D",
+     "air_kills": 4,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 2,
+     "minutes": 32,
+     "highlight": "Round 5 (Sinai server): disciplined 4/4 Pk = 25% but the one kill at 1.9 nm (cpa 316 m, PVP_F18C_BVR_B-2/XTC) was a close-range threat-neutralisation under pressure — good instinct at merge."
+    },
     {
      "op": "op-255d5dd220d5",
      "date": "2026-12-09",
@@ -8880,32 +9001,32 @@
     "Su-33"
    ],
    "bio": "",
-   "missions": 18,
-   "score": 1017.0,
-   "average": 56.5,
+   "missions": 19,
+   "score": 1072.0,
+   "average": 56.4,
    "best": 100.0,
-   "air_kills": 0,
+   "air_kills": 6,
    "ground_kills": 7,
    "friendly_kills": 0,
-   "deaths": 5,
-   "hours": 14.5,
-   "last_flown": "2026-12-12",
+   "deaths": 15,
+   "hours": 16.1,
+   "last_flown": "2026-12-22",
    "grades": {
+    "C": 10,
     "F": 4,
     "D": 2,
     "A": 2,
-    "C": 9,
     "B": 1
    },
    "mission_types": {
     "SEAD": 12,
-    "FORMATION": 8,
-    "A-A": 8,
+    "A-A": 9,
+    "FORMATION": 9,
     "CCIP": 6,
     "CAS": 6,
+    "BVR": 3,
     "BFM": 3,
     "STRAFE": 3,
-    "BVR": 2,
     "STRIKE": 1,
     "ACM": 1,
     "AAR": 1
@@ -8921,21 +9042,21 @@
     {
      "name": "Formation",
      "type": "FORMATION",
-     "score": 10.0,
+     "score": 5.5,
      "max": 10,
      "qualified": false
     },
     {
      "name": "Missile Kinematics",
      "type": "A-A",
-     "score": 10.0,
+     "score": 5.5,
      "max": 10,
      "qualified": false
     },
     {
      "name": "Notching",
      "type": "A-A",
-     "score": 10.0,
+     "score": 5.5,
      "max": 10,
      "qualified": false
     },
@@ -8973,6 +9094,25 @@
     }
    ],
    "history": [
+    {
+     "op": "op-22651a504463",
+     "date": "2026-12-22",
+     "name": "BVR practice 4v6 · 19:42Z",
+     "types": [
+      "A-A",
+      "FORMATION",
+      "BVR"
+     ],
+     "training": true,
+     "score": 55.0,
+     "grade": "C",
+     "air_kills": 6,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 10,
+     "minutes": 99,
+     "highlight": "Best XTC sortie: PVP_F18C_BVR_B-1 (round 28/30/31/33 chain) — persistent BVR pressure with 3 confirmed kills including the round-33 splash at 44.1 nm (cpa 30 m) showing long-range accuracy when geometry was correct."
+    },
     {
      "op": "op-b3ea8b1ca7e6",
      "date": "2026-12-12",
@@ -11585,6 +11725,184 @@
   }
  ],
  "operations": [
+  {
+   "id": "op-22651a504463",
+   "date": "2026-12-22",
+   "name": "BVR practice 4v6 · 19:42Z",
+   "kind": "automatic",
+   "types": [
+    "A-A",
+    "FORMATION",
+    "BVR"
+   ],
+   "personal": true,
+   "training": true,
+   "brief": "",
+   "narrative": "This was an extended multi-server training session combining BVR notching drills, PvP 1v1/2v2 arenas, and solo AI-bandit gauntlets, running from approximately 00:00 to 04:20 on the Sinai map. Seven pilots participated across two parallel DCS instances. The session opened with HEMA and XTC in the notching arena: HEMA demonstrated clean near-WEZ employment, shooting XTC with a final AIM-120 at 6.1 nm (cpa 64 m) after three cranks and a notch to bleed the first three missiles — a textbook counter-notch sequence. MeGaTron entered the second BVR arena and exchanged kills with HEMA across rounds 2–4, with both pilots showing acceptable shot discipline but recurring over-G. Sword emerged as the session's most effective pilot, peaking in the AI gauntlet (round 20): alone against four ace F-16Cs, he splashed all four in a single 9.6-minute sortie using 4/6 missiles at an average range of 28 nm while defeating every inbound threat — a clinic in multi-bandit BVR management. XTC and MeGaTron fought an extended 1v1 series from 03:13 to 04:00 that produced the most tactically interesting BVR combat of the session, with both pilots demonstrating improving crank-notch-reattack cycles but suffering from poor shot economy at extreme ranges. The critical safety incidents of the session were XTC's friendly-fire kill on Sword at 0.8 nm during round 6, and gmbekhit's two friendly kills on Sword in the second-server BVR rounds — both incidents reflect IFF failure under stress and trigger undiscipline at close range. Golden_Pilot's F-grade landing with aircraft damage and gmbekhit's fuel-exhaustion forced landing highlight that basic airmanship fundamentals need attention alongside the advanced BVR work. Omar appeared briefly with 1.7 min of flight and 28.7 g telemetry spikes that require investigation. Formation discipline remained a gap for all pilots in this session, with no pilot exceeding a 'C' formation score where data was available.",
+   "lessons": [
+    "IFF discipline at close range: two friendly kills this session (XTC and gmbekhit) both occurred below 1 nm — brief all pilots that inside-WEZ employment demands positive target identification; consider a mandatory IFF check radio call before any AIM-9/close-AMRAAM shot.",
+    "Shot economy and range discipline: the session average Pk was approximately 25% partly because pilots are launching at 35–50+ nm against disciplined notchers with no radar support — internalize the BVR rubric (full credit inside 15 nm, half credit 15–25 nm, zero beyond 25 nm) and hold weapons until geometry is correct.",
+    "Energy management and over-G: every pilot except HEMA's early sorties recorded sustained over-G events; several approached or exceeded 10 g; build a habit of checking speed and altitude before initiating hard turns — the F-16 and F/A-18 structural limit is 9 g clean and must not be treated as a suggestion."
+   ],
+   "card": {},
+   "teams": [],
+   "results": [
+    {
+     "callsign": "Sword",
+     "member": true,
+     "squadron": "EFWS \"THE MASTERS\"",
+     "score": 80.0,
+     "grade": "B",
+     "air_kills": 14,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 3,
+     "minutes": 57,
+     "highlights": [
+      "Solo bandit gauntlet round 20: 4 kills in 9.6 min against 4-ship F-16C ace formation, 4/6 missiles hit (67% Pk), defeated all 6 inbound missiles without taking a hit — the standout performance of the entire session.",
+      "Consistent kill efficiency in multi-round PvP: 2-kill rounds multiple times, averaging >50% Pk across the competitive sorties; best single-round Pk 100% (1-shot splashes at 6.6 nm and 3.8 nm)."
+     ],
+     "improvements": [
+      "Over-G sustained events: 6 flags in round 20 sortie alone, maxG 10.8 g in one slot (PvP round 7 slot) — Sword is pulling well past airframe limits in BFM; reinforce 9 g hard limit.",
+      "Long-range shot discipline: several shots at 32–45 nm across BVR rounds with cpa >8 km — these are wasted missiles; hold fire to <20 nm against disciplined notchers."
+     ],
+     "note": "Session MVP by kill efficiency: 15 kills, the only 4-kill AI sortie, and the cleanest BVR geometry in the group — over-G is the one blemish on an otherwise strong sortie card."
+    },
+    {
+     "callsign": "Ibraheem",
+     "member": true,
+     "squadron": "",
+     "score": 72.0,
+     "grade": "B",
+     "air_kills": 8,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 8,
+     "minutes": 29,
+     "highlights": [
+      "Racked up 7 confirmed AI bandit kills across the solo notching gauntlet from 01:50 onward, culminating in 3 kills in a single sortie (rounds 17–19); best sortie Pk 60% (3/5 missiles hit).",
+      "Round 10 textbook BVR: single AMRAAM at 19.2 nm splashed an F-15C (cpa 140 m) while defeating 3 of 4 inbound missiles — clean, disciplined geometry."
+     ],
+     "improvements": [
+      "Wild-shot discipline: fired an AIM-120 at 124 nm at 'Aerial-4-3' in round 10 and another at 143.6 nm in round 11 — both wasted shots with zero Pk; hold fire outside 25 nm unless geometry is perfect.",
+      "Survival rate against ace AI was poor (6 consecutive deaths rounds 11–16, 15–16, 13); review energy management and notch quality — minAGL 10 ft and multiple shots fired at <5 nm indicate late awareness and corner speed issues."
+     ],
+     "note": "Best early-round BVR discipline in the group and a solid 7-kill AI gauntlet, but wild out-of-WEZ shots and six consecutive AI deaths reveal a recurring awareness gap when the threat is 'invisible'."
+    },
+    {
+     "callsign": "Megatron",
+     "member": true,
+     "squadron": "272 TFW",
+     "score": 68.0,
+     "grade": "C",
+     "air_kills": 7,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 10,
+     "minutes": 114,
+     "highlights": [
+      "Best 1v1 performance: patient crank-notch-reattack discipline vs Sword in round 20 bandit event (4 F-16C kills in a single 9.5-min sortie, 4/6 Pk = 67%), defeating 6 inbound missiles without being hit.",
+      "Round 1 BVR (Sinai server): 1-shot splash at 15.7 nm on HEMA (cpa 47 m) while defeating 2 inbounds — clinical shot."
+     ],
+     "improvements": [
+      "Over-G is a systemic problem: 6 sustained over-G events recorded in multiple sorties, maxG peaking at 9.8 g; 41 s timeEnergyPoor in one sortie (down to 220 kt) — stop chasing corners after spending all energy.",
+      "BVR shot discipline outside parameters: multiple launches beyond 35–50 nm with Pk = 0 (cpa >10 km), including one shot at 51 nm that scored cpa 8609 m; wastefulness costs missiles in multi-threat engagements."
+     ],
+     "note": "High kill count built on quantity not quality — the over-G habit and long-range shot waste are systemic issues that must be fixed before the next weapons school event."
+    },
+    {
+     "callsign": "XTC",
+     "member": true,
+     "squadron": "",
+     "score": 55.0,
+     "grade": "C",
+     "air_kills": 6,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 10,
+     "minutes": 99,
+     "highlights": [
+      "Best XTC sortie: PVP_F18C_BVR_B-1 (round 28/30/31/33 chain) — persistent BVR pressure with 3 confirmed kills including the round-33 splash at 44.1 nm (cpa 30 m) showing long-range accuracy when geometry was correct.",
+      "Good defensive notching in round 7 (round 24 Sinai server): defeated 3 of 4 inbound missiles while maintaining offensive posture."
+     ],
+     "improvements": [
+      "SAFETY — Friendly kill: slot PVP_F18C_NOTCHING_R-2 round 6 — fired AIM-120 at 0.8 nm scoring cpa 263 m on Sword (a Blue aircraft); 2 sustained over-G and a -25 threat score penalty. Full trigger-awareness brief required before next live-fire event.",
+      "Shot economy: fired 8 missiles in one sortie (round 33) for 1 kill — 12.5% Pk; multiple shots at 160+ nm at AI/unknown targets are undisciplined and waste ordnance. Average Pk across all XTC slots is the lowest in the group."
+     ],
+     "note": "Three confirmed 1v1 BVR wins and improving fight IQ, but a friendly kill on Sword and the worst overall Pk in the group make this a corrective-action sortie, not a pass."
+    },
+    {
+     "callsign": "Omar",
+     "member": true,
+     "squadron": "292 TFW \"EGYPT SNIPER\"",
+     "score": 52.0,
+     "grade": "C",
+     "air_kills": 1,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 1,
+     "minutes": 2,
+     "highlights": [
+      "Scored a kill (HEMA at 5.2 nm, cpa 157 m) while simultaneously defending two inbound missiles — showed awareness and trigger control in a cluttered environment.",
+      "Shot at 5.2 nm produced a usable cpa; combined with the AIM-120 splash, the 1-of-3 Pk is fair for a pilot still learning BVR."
+     ],
+     "improvements": [
+      "SAFETY — Telemetry maxG 28.7 g with 9 instant-flag events — this is almost certainly a sim/data artefact (possibly aerobatics or extreme manoeuvre), but it generated 3 sustained over-G flags and 8 s timeEnergyPoor with speed as low as 37 kt; the data must be reviewed and correct aircraft handling briefed.",
+      "Only 1.7 min of flight time in this session; Omar needs substantially more event participation to build a meaningful debrief dataset — recommend attending all future PvP evenings."
+     ],
+     "note": "One kill in 1.7 min is a reasonable start, but the 28.7 g telemetry spike and tiny data sample mean meaningful evaluation is impossible — attend more events."
+    },
+    {
+     "callsign": "[U777] Golden_Pilot",
+     "member": true,
+     "squadron": "",
+     "score": 52.0,
+     "grade": "C",
+     "air_kills": 2,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 4,
+     "minutes": 40,
+     "highlights": [
+      "Round 24 patience rewarded: 6-shot BVR campaign walking Pk from 48.7 nm down to 6.1 nm before splashing MeGaTron — disciplined shot-ladder demonstrates understanding of WEZ mechanics even if early shots were wasted.",
+      "Round 38 combined effort: scored 1 kill (FA-18C Hornet at 48.1 nm, cpa 34 m) in adverse 2v1, defending 2 inbounds simultaneously — composure under pressure."
+     ],
+     "improvements": [
+      "Landing quality is a safety concern: single graded landing scored F (grade), sink rate 889 fpm, touched down with damage, speed SD 125 kt on approach — approach profile was completely unstable. Dedicated pattern work required.",
+      "Formation discipline failed: formation_score 48/200 (grade F) across the formation sorties; 68% of time outside 500 ft, only 16% in perfect band (80–200 ft); best streak 20 s. Join attempts averaged 18 s best, 30 s worst — acceptable, but the percentage inside is too low."
+     ],
+     "note": "Patient 6-shot BVR ladder in round 24 showed real tactical thinking, but the F-grade damaged landing and formation-outside-500-ft majority demand a return to basics."
+    },
+    {
+     "callsign": "Gmbekhit",
+     "member": true,
+     "squadron": "",
+     "score": 44.0,
+     "grade": "D",
+     "air_kills": 4,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 2,
+     "minutes": 32,
+     "highlights": [
+      "Round 5 (Sinai server): disciplined 4/4 Pk = 25% but the one kill at 1.9 nm (cpa 316 m, PVP_F18C_BVR_B-2/XTC) was a close-range threat-neutralisation under pressure — good instinct at merge.",
+      "Second extended sortie (12.7 min, PVP_F16_BVR_R-1 round 5): survived to end of round while generating 1 kill and defeating 2 of 2 inbound missiles — best sustained performance of the session."
+     ],
+     "improvements": [
+      "SAFETY — Two friendly kills confirmed by tracker: slot PVP_F16_BVR_R-1 round 3 killed Sword (Aerial-2-8) at 6.7 nm (cpa 15 m), and slot PVP_F16_BVR_R-1 round 3 again (second sortie). Both generated -25 threat score penalties. IFF / deconfliction brief is mandatory before next live event.",
+      "Formation performance was consistently poor across all scored sorties: formation_score 0/200 in two sorties (100% outside 500 ft), 1/200 in the extended sortie — gmbekhit was never in the formation wing position. Avg join time 56–108 s is too slow; target <30 s."
+     ],
+     "note": "Two friendly kills and an F-grade landing in the same session is a double safety fail; the BVR instincts are there but IFF discipline and formation positioning must be fixed before the next live event."
+    }
+   ],
+   "pilots": 7,
+   "average": 60.4,
+   "air_kills": 42,
+   "ground_kills": 0,
+   "instructor": "Sword",
+   "patches": [],
+   "report": ""
+  },
   {
    "id": "op-b3ea8b1ca7e6",
    "date": "2026-12-12",
