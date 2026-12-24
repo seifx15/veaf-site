@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T21:22:53+00:00",
+ "generated": "2026-12-24T21:23:53+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -7,11 +7,11 @@
  },
  "totals": {
   "pilots": 94,
-  "missions": 97,
-  "sorties": 313,
+  "missions": 98,
+  "sorties": 315,
   "qualifications": 37,
-  "hours": 241.9,
-  "air_kills": 236,
+  "hours": 242.3,
+  "air_kills": 240,
   "ground_kills": 61
  },
  "pilots": [
@@ -109,33 +109,33 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 52,
-   "score": 3666.0,
-   "average": 70.6,
+   "missions": 53,
+   "score": 3746.0,
+   "average": 70.8,
    "best": 100.0,
-   "air_kills": 60,
+   "air_kills": 63,
    "ground_kills": 19,
    "friendly_kills": 0,
-   "deaths": 17,
-   "hours": 42.3,
+   "deaths": 18,
+   "hours": 42.5,
    "last_flown": "2026-12-23",
    "grades": {
+    "A": 16,
     "B": 14,
     "C": 17,
     "D": 3,
-    "A": 15,
     "F": 3
    },
    "mission_types": {
     "SEAD": 19,
-    "A-A": 15,
+    "A-A": 16,
     "CCIP": 13,
+    "BVR": 10,
     "FORMATION": 10,
-    "BVR": 9,
     "CAS": 7,
     "STRAFE": 5,
     "TRAINING": 5,
-    "BFM": 3,
+    "BFM": 4,
     "STRIKE": 2,
     "AAR": 2,
     "BSA": 2,
@@ -164,23 +164,23 @@
      "qualified": true
     },
     {
+     "name": "Basic Fighter Maneuver (BFM)",
+     "type": "BFM",
+     "score": 8.0,
+     "max": 10,
+     "qualified": true
+    },
+    {
      "name": "Missile Kinematics",
      "type": "A-A",
-     "score": 8.2,
+     "score": 8.0,
      "max": 10,
      "qualified": true
     },
     {
      "name": "Notching",
      "type": "A-A",
-     "score": 8.2,
-     "max": 10,
-     "qualified": true
-    },
-    {
-     "name": "Basic Fighter Maneuver (BFM)",
-     "type": "BFM",
-     "score": 3.8,
+     "score": 8.0,
      "max": 10,
      "qualified": true
     },
@@ -223,9 +223,36 @@
      "instructors": [
       "Sword"
      ]
+    },
+    {
+     "title": "Egyptian Fighter Weapons School",
+     "code": "EFWS",
+     "status": "in_progress",
+     "instructors": [
+      "Sword"
+     ]
     }
    ],
    "history": [
+    {
+     "op": "op-8b0aa3a4250a",
+     "date": "2026-12-23",
+     "name": "BFM practice 1v1 · 22:54Z",
+     "types": [
+      "BFM",
+      "A-A",
+      "BVR"
+     ],
+     "training": true,
+     "score": 80.0,
+     "grade": "A",
+     "air_kills": 3,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 1,
+     "minutes": 11,
+     "highlight": "Round 16 (slot 3): dominant 220-second engagement with 59.6% offensive time, 41 s gun saddle, 28 hits on Golden_Pilot — best positional work of the session and the clean kill that closed the round."
+    },
     {
      "op": "op-3bfc9bae3919",
      "date": "2026-12-23",
@@ -5392,28 +5419,28 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 18,
-   "score": 1014.0,
-   "average": 56.3,
+   "missions": 19,
+   "score": 1056.0,
+   "average": 55.6,
    "best": 80.0,
-   "air_kills": 5,
+   "air_kills": 6,
    "ground_kills": 2,
    "friendly_kills": 0,
-   "deaths": 12,
-   "hours": 13.6,
+   "deaths": 16,
+   "hours": 13.8,
    "last_flown": "2026-12-23",
    "grades": {
+    "D": 7,
     "F": 2,
     "C": 5,
-    "B": 5,
-    "D": 6
+    "B": 5
    },
    "mission_types": {
-    "BFM": 5,
-    "A-A": 4,
+    "BFM": 6,
+    "A-A": 5,
+    "BVR": 4,
     "CCIP": 4,
     "TRAINING": 4,
-    "BVR": 3,
     "FORMATION": 2,
     "STRAFE": 2,
     "AAR": 1,
@@ -5427,13 +5454,6 @@
      "score": 10.0,
      "max": 10,
      "qualified": true
-    },
-    {
-     "name": "Basic Fighter Maneuver (BFM)",
-     "type": "BFM",
-     "score": 8.0,
-     "max": 10,
-     "qualified": false
     },
     {
      "name": "CCIP Tactical Pattern",
@@ -5457,16 +5477,23 @@
      "qualified": false
     },
     {
+     "name": "Basic Fighter Maneuver (BFM)",
+     "type": "BFM",
+     "score": 4.2,
+     "max": 10,
+     "qualified": false
+    },
+    {
      "name": "Missile Kinematics",
      "type": "A-A",
-     "score": 3.5,
+     "score": 4.2,
      "max": 10,
      "qualified": false
     },
     {
      "name": "Notching",
      "type": "A-A",
-     "score": 3.5,
+     "score": 4.2,
      "max": 10,
      "qualified": false
     }
@@ -5491,6 +5518,25 @@
     }
    ],
    "history": [
+    {
+     "op": "op-8b0aa3a4250a",
+     "date": "2026-12-23",
+     "name": "BFM practice 1v1 · 22:54Z",
+     "types": [
+      "BFM",
+      "A-A",
+      "BVR"
+     ],
+     "training": true,
+     "score": 42.0,
+     "grade": "D",
+     "air_kills": 1,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 4,
+     "minutes": 10,
+     "highlight": "Round 15 (slot 2): scored a gun kill on Sword (PVP_F16_BFM_B-1) with 20 hits in 97 s — demonstrated ability to convert a brief offensive window into a confirmed kill; best outcome of the session."
+    },
     {
      "op": "op-3bfc9bae3919",
      "date": "2026-12-23",
@@ -11797,6 +11843,79 @@
   }
  ],
  "operations": [
+  {
+   "id": "op-8b0aa3a4250a",
+   "date": "2026-12-23",
+   "name": "BFM practice 1v1 · 22:54Z",
+   "kind": "automatic",
+   "types": [
+    "BFM",
+    "A-A",
+    "BVR"
+   ],
+   "personal": true,
+   "training": true,
+   "brief": "",
+   "narrative": "Four consecutive BFM rounds (14–17) were flown between [EAF] Sword and [EAF] Golden_Pilot, both in F-16C Vipers, over the Sinai map. The session was heavily overlaid by approximately 13 minutes of server lag across all slots, which degrades confidence in precise timing data but does not alter the structural G readings or deck bust counts. Round 14 ended in separation with Sword credited a win on withdrawal; both pilots busted the 5,000 ft hard deck and fired their AIM-9s within seconds of the merge at effectively point-blank range (Golden_Pilot at 0.2 nm — inside minimum arming distance). Round 15 produced the session's most technically interesting outcome: Golden_Pilot killed Sword with gun fire after a 97-second fight, demonstrating that when he can get to saddle his gun employment is effective, but Sword immediately avenged the loss in the same round by killing Golden_Pilot's aircraft 15 seconds later, resulting in a mutual exchange. Round 16 was Sword's best performance: a 220-second sustained offensive (59.6% offensive, 41 s saddle, 28 gun hits on target) that ended in a clean kill, with no time spent defensive — this is the standard both pilots should aim for. Round 17 was the shortest and most decisive: Sword merged at 604 kts, converted immediately with gun fire, and secured the kill in 52 seconds while never going defensive. Golden_Pilot's pattern across all four rounds was identical: pre-merge AIM-9 salvoes (all wasted), immediate defensive posture post-merge, repeated deck busts while trying to survive, and energy states below corner velocity for prolonged periods. Sword's main liability was the same deck-busting tendency when chasing below the hard deck, plus a 12.7 G spike in slot 3 that is a named airframe-limit exceedance. Neither pilot showed effective missile employment — 16 total AIM-9 shots produced zero kills, all fired either at extreme short range or without adequate tone. Gun was the weapon of decision in every kill. The aggregate BFM record favours Sword 3 kills to Golden_Pilot's 1 kill across the four rounds, but both pilots must address energy management, deck discipline, and trigger control before this becomes quality BFM rather than a brawl.",
+   "lessons": [
+    "HARD DECK IS NOT OPTIONAL: Golden_Pilot accumulated 9 deck busts and Sword 5 across the session — in a real DACT environment that is 14 safety calls and an immediate knock-it-off. If the fight goes below 5,000 ft AGL, disengage, climb, and re-set. Chasing kills below the deck is how airframes and pilots are lost.",
+    "PRE-MERGE MISSILE SHOTS AT 0.2 NM ARE WASTED ORDNANCE: AIM-9 minimum arming range is several hundred metres; firing at 0.2 nm guarantees a miss and wastes the round. Hold the shot until you have a valid tone, valid aspect, and are within effective lethal envelope (0.5–3 nm depending on geometry). Sixteen shots, zero missile kills this session.",
+    "ENERGY MANAGEMENT DETERMINES POSTURE: Golden_Pilot spent up to 112 s energy-poor in a single engagement (slot 3), which is why he was 100% defensive for the entire round. The fix is not to pull harder — it is to manage the turn, unload when defensive, and rebuild speed before the next conversion attempt. Sword also had 112 s energy-poor in slot 3 despite winning, suggesting both pilots are surviving on positional advantage rather than energy advantage."
+   ],
+   "card": {},
+   "teams": [],
+   "results": [
+    {
+     "callsign": "Sword",
+     "member": true,
+     "squadron": "EFWS \"THE MASTERS\"",
+     "score": 80.0,
+     "grade": "A",
+     "air_kills": 3,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 1,
+     "minutes": 11,
+     "highlights": [
+      "Round 16 (slot 3): dominant 220-second engagement with 59.6% offensive time, 41 s gun saddle, 28 hits on Golden_Pilot — best positional work of the session and the clean kill that closed the round.",
+      "Round 17 (slot 4): controlled, economical 52-second fight (maxG only 8.8, minAGL 3,584 ft, timeEnergyPoor only 5 s) — cleanest airmanship of his entire session."
+     ],
+     "improvements": [
+      "Deck busts are a recurring safety foul across all four slots (5 total deck busts across slots 1-4); Sword repeatedly chased Golden_Pilot below the 5,000 ft hard deck rather than forcing separation and re-engaging from above.",
+      "Gun trigger discipline needs work: slot 1 had 11 trigger pulls / 335 rounds fired with 0 accuracy (only hits came from sustained long bursts, not controlled snapshots); slot 3 accumulated 357 rounds over 17 pulls — spray-and-pray must become deliberate snap-shots from confirmed saddle."
+     ],
+     "note": "Won 3 of 4 rounds with solid positional BFM in slots 3-4, but chronic deck busting and a 12.7 G structural spike show he is trading airframe safety for aggression — discipline the chase, not the trigger."
+    },
+    {
+     "callsign": "[U777] Golden_Pilot",
+     "member": true,
+     "squadron": "",
+     "score": 42.0,
+     "grade": "D",
+     "air_kills": 1,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 4,
+     "minutes": 10,
+     "highlights": [
+      "Round 15 (slot 2): scored a gun kill on Sword (PVP_F16_BFM_B-1) with 20 hits in 97 s — demonstrated ability to convert a brief offensive window into a confirmed kill; best outcome of the session.",
+      "Slots 1 and 2 showed active use of notch and crank (16 s notch / 16 s crank slot 1; 25 s notch / 25 s crank slot 2), indicating awareness of WVR geometry even if execution was inconsistent."
+     ],
+     "improvements": [
+      "Deck bust count is unacceptable: 9 total across four slots (2+1+3+1), including slot 3 where Golden_Pilot busted the 5,000 ft hard deck three times in a single 244-second fight that was 100% defensive with 0 offensive seconds — zero attempts to reverse the situation means the fight was simply survived, not contested.",
+      "Missile employment is entirely undisciplined: 8 AIM-9 shots across four slots, all MISS, including two fired at 0.2 nm in slot 1 (within minimum arming range) and two fired at 10–16 s TOF in slot 3 (snapshots without tone confirmation); maxG hit 10.4 G in slot 3 with 11 gInstantFlags — energy and G management are the root cause of persistent defensive posture."
+     ],
+     "note": "One gun kill cannot mask four rounds of wasted missiles, nine deck busts, and persistent energy-poor defensive posture — the merge plan must change before the airmanship improves."
+    }
+   ],
+   "pilots": 2,
+   "average": 61.0,
+   "air_kills": 4,
+   "ground_kills": 0,
+   "instructor": "Sword",
+   "patches": [],
+   "report": ""
+  },
   {
    "id": "op-3bfc9bae3919",
    "date": "2026-12-23",
