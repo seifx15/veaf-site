@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T21:19:52+00:00",
+ "generated": "2026-12-24T21:21:52+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -7,11 +7,11 @@
  },
  "totals": {
   "pilots": 94,
-  "missions": 96,
-  "sorties": 309,
+  "missions": 97,
+  "sorties": 313,
   "qualifications": 37,
-  "hours": 239.6,
-  "air_kills": 227,
+  "hours": 241.9,
+  "air_kills": 236,
   "ground_kills": 61
  },
  "pilots": [
@@ -109,18 +109,18 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 51,
-   "score": 3584.0,
-   "average": 70.4,
+   "missions": 52,
+   "score": 3666.0,
+   "average": 70.6,
    "best": 100.0,
-   "air_kills": 51,
+   "air_kills": 60,
    "ground_kills": 19,
    "friendly_kills": 0,
-   "deaths": 16,
-   "hours": 41.2,
-   "last_flown": "2026-12-22",
+   "deaths": 17,
+   "hours": 42.3,
+   "last_flown": "2026-12-23",
    "grades": {
-    "B": 13,
+    "B": 14,
     "C": 17,
     "D": 3,
     "A": 15,
@@ -128,10 +128,10 @@
    },
    "mission_types": {
     "SEAD": 19,
-    "A-A": 14,
+    "A-A": 15,
     "CCIP": 13,
     "FORMATION": 10,
-    "BVR": 8,
+    "BVR": 9,
     "CAS": 7,
     "STRAFE": 5,
     "TRAINING": 5,
@@ -166,14 +166,14 @@
     {
      "name": "Missile Kinematics",
      "type": "A-A",
-     "score": 8.0,
+     "score": 8.2,
      "max": 10,
      "qualified": true
     },
     {
      "name": "Notching",
      "type": "A-A",
-     "score": 8.0,
+     "score": 8.2,
      "max": 10,
      "qualified": true
     },
@@ -226,6 +226,24 @@
     }
    ],
    "history": [
+    {
+     "op": "op-3bfc9bae3919",
+     "date": "2026-12-23",
+     "name": "BVR practice 1v1 · 21:44Z",
+     "types": [
+      "A-A",
+      "BVR"
+     ],
+     "training": true,
+     "score": 82.0,
+     "grade": "B",
+     "air_kills": 9,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 1,
+     "minutes": 64,
+     "highlight": "Dominant BVR record: 11 round wins from 13 as blue, tracking consistent improvement from previous missions; best kill was Round 13 — single AIM-120C shot from 38.8 nm for a first-missile splash (CPA 25 m), Pk 100%."
+    },
     {
      "op": "op-22651a504463",
      "date": "2026-12-22",
@@ -2082,30 +2100,30 @@
     "F/A-18C Hornet"
    ],
    "bio": "",
-   "missions": 34,
-   "score": 2377.6,
-   "average": 69.8,
+   "missions": 35,
+   "score": 2419.6,
+   "average": 69.0,
    "best": 108.0,
    "air_kills": 14,
    "ground_kills": 2,
    "friendly_kills": 0,
-   "deaths": 17,
-   "hours": 27.7,
-   "last_flown": "2026-12-12",
+   "deaths": 19,
+   "hours": 28.2,
+   "last_flown": "2026-12-23",
    "grades": {
-    "D": 8,
+    "D": 9,
     "C": 11,
     "A": 8,
     "F": 2,
     "B": 5
    },
    "mission_types": {
-    "A-A": 11,
+    "A-A": 12,
     "SEAD": 9,
     "CCIP": 9,
     "TRAINING": 9,
+    "BVR": 6,
     "FORMATION": 6,
-    "BVR": 5,
     "BFM": 4,
     "CAS": 3,
     "STRIKE": 2,
@@ -2137,7 +2155,7 @@
     {
      "name": "Missile Kinematics",
      "type": "A-A",
-     "score": 10.0,
+     "score": 4.2,
      "max": 10,
      "qualified": true
     },
@@ -2149,16 +2167,16 @@
      "qualified": false
     },
     {
-     "name": "Notching",
-     "type": "A-A",
-     "score": 10.0,
+     "name": "Basic Fighter Maneuver (BFM)",
+     "type": "BFM",
+     "score": 6.2,
      "max": 10,
      "qualified": false
     },
     {
-     "name": "Basic Fighter Maneuver (BFM)",
-     "type": "BFM",
-     "score": 6.2,
+     "name": "Notching",
+     "type": "A-A",
+     "score": 4.2,
      "max": 10,
      "qualified": false
     }
@@ -2181,6 +2199,24 @@
     }
    ],
    "history": [
+    {
+     "op": "op-3bfc9bae3919",
+     "date": "2026-12-23",
+     "name": "BVR practice 1v1 · 21:44Z",
+     "types": [
+      "A-A",
+      "BVR"
+     ],
+     "training": true,
+     "score": 42.0,
+     "grade": "D",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 2,
+     "minutes": 30,
+     "highlight": "Round 2 showed improved shot discipline: second AIM-120 launched from 7.4 nm achieved CPA 265 m (a hit on Sword), demonstrating that when PushMaster waits for parameters his missiles reach lethal geometry."
+    },
     {
      "op": "op-b3ea8b1ca7e6",
      "date": "2026-12-12",
@@ -5356,29 +5392,29 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 17,
-   "score": 979.0,
-   "average": 57.6,
+   "missions": 18,
+   "score": 1014.0,
+   "average": 56.3,
    "best": 80.0,
    "air_kills": 5,
    "ground_kills": 2,
    "friendly_kills": 0,
-   "deaths": 7,
-   "hours": 13.2,
-   "last_flown": "2026-12-22",
+   "deaths": 12,
+   "hours": 13.6,
+   "last_flown": "2026-12-23",
    "grades": {
+    "F": 2,
     "C": 5,
     "B": 5,
-    "D": 6,
-    "F": 1
+    "D": 6
    },
    "mission_types": {
     "BFM": 5,
+    "A-A": 4,
     "CCIP": 4,
     "TRAINING": 4,
-    "A-A": 3,
+    "BVR": 3,
     "FORMATION": 2,
-    "BVR": 2,
     "STRAFE": 2,
     "AAR": 1,
     "CAS": 1,
@@ -5423,14 +5459,14 @@
     {
      "name": "Missile Kinematics",
      "type": "A-A",
-     "score": 5.2,
+     "score": 3.5,
      "max": 10,
      "qualified": false
     },
     {
      "name": "Notching",
      "type": "A-A",
-     "score": 5.2,
+     "score": 3.5,
      "max": 10,
      "qualified": false
     }
@@ -5455,6 +5491,24 @@
     }
    ],
    "history": [
+    {
+     "op": "op-3bfc9bae3919",
+     "date": "2026-12-23",
+     "name": "BVR practice 1v1 · 21:44Z",
+     "types": [
+      "A-A",
+      "BVR"
+     ],
+     "training": true,
+     "score": 35.0,
+     "grade": "F",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 5,
+     "minutes": 26,
+     "highlight": "Round 11 (Slot 3) showed the best defensive performance for Golden_Pilot: 4 inbound defeated out of 5 (CPA avg 2,150 m) with 12 stance changes, demonstrating growing awareness of when to notch and when to re-commit."
+    },
     {
      "op": "op-22651a504463",
      "date": "2026-12-22",
@@ -5862,26 +5916,26 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 23,
-   "score": 1200.2,
-   "average": 54.6,
+   "missions": 24,
+   "score": 1238.2,
+   "average": 53.8,
    "best": 100.0,
    "air_kills": 22,
    "ground_kills": 1,
    "friendly_kills": 0,
-   "deaths": 37,
-   "hours": 20.7,
-   "last_flown": "2026-12-22",
+   "deaths": 39,
+   "hours": 21.0,
+   "last_flown": "2026-12-23",
    "grades": {
+    "D": 9,
     "C": 6,
     "B": 3,
     "A": 1,
-    "F": 4,
-    "D": 8
+    "F": 4
    },
    "mission_types": {
-    "A-A": 12,
-    "BVR": 9,
+    "A-A": 13,
+    "BVR": 10,
     "SEAD": 8,
     "FORMATION": 6,
     "CCIP": 4,
@@ -5908,23 +5962,23 @@
      "qualified": false
     },
     {
+     "name": "Basic Fighter Maneuver (BFM)",
+     "type": "BFM",
+     "score": 4.0,
+     "max": 10,
+     "qualified": false
+    },
+    {
      "name": "Missile Kinematics",
      "type": "A-A",
-     "score": 5.2,
+     "score": 3.8,
      "max": 10,
      "qualified": false
     },
     {
      "name": "Notching",
      "type": "A-A",
-     "score": 5.2,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "Basic Fighter Maneuver (BFM)",
-     "type": "BFM",
-     "score": 4.0,
+     "score": 3.8,
      "max": 10,
      "qualified": false
     }
@@ -5947,6 +6001,24 @@
     }
    ],
    "history": [
+    {
+     "op": "op-3bfc9bae3919",
+     "date": "2026-12-23",
+     "name": "BVR practice 1v1 · 21:44Z",
+     "types": [
+      "A-A",
+      "BVR"
+     ],
+     "training": true,
+     "score": 38.0,
+     "grade": "D",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 2,
+     "minutes": 15,
+     "highlight": "Round 7 defense was the session's best Omar moment: defeated 3 of 4 inbound missiles (CPA 266/6,983/8,793 m defeated) while simultaneously pressing the engagement, demonstrating improving notch awareness against a superior opponent."
+    },
     {
      "op": "op-22651a504463",
      "date": "2026-12-22",
@@ -11725,6 +11797,120 @@
   }
  ],
  "operations": [
+  {
+   "id": "op-3bfc9bae3919",
+   "date": "2026-12-23",
+   "name": "BVR practice 1v1 · 21:44Z",
+   "kind": "automatic",
+   "types": [
+    "A-A",
+    "BVR"
+   ],
+   "personal": true,
+   "training": true,
+   "brief": "",
+   "narrative": "This was an extended 1v1 and 2v1 BVR/ACM training session on SinaiMap spanning 13 recorded rounds over approximately 70 minutes of active combat time, with 13 minutes 4 seconds of server lag throughout — timing-based faults in that window are discounted. Sword held the blue seat for all 13 rounds and went 11W-2L against a rotating cast of red opponents: PushMaster (Rounds 1–3), Omar (Rounds 4–5, 7, 9–10), and Golden_Pilot (Rounds 6, 8, 11–13). Sword's two losses — Round 9 (5-second round, an ejection/spawn timing overlap) and Round 10 (a 2v1 against Omar and Golden_Pilot) — were structurally disadvantaged situations, not tactical failures. The consistent kill mechanism was patience: Sword's decisive shots averaged well inside 10 nm (8.4 nm R1, 7.0 nm R2, 4.9 nm R7, 8.2 nm R9, 2.7 nm R11), while all opponents fired their most critical shots from extreme range where Pk approaches zero. PushMaster's Round 2 included an egregious 52.9 nm AIM-120 shot with a 118-second TOF and CPA of 6,416 m — a textbook example of wasted ordnance that telegraphed intentions and taught Sword exactly where to position. Golden_Pilot's worst shot this session missed by 26 kilometres (CPA 26,426 m). Omar's first slot recorded a 14.4 g pull on transit spawn — the highest G of any pilot on the roster — indicating a habit of aggressive unchecked inputs that must be corrected before structural limits become a sortie-ending problem. Sword's own G-discipline is a serious and recurring concern: 7 sustained over-G events in one slot, with instantaneous peaks of 16.3 g in another — this pilot is winning fights but at the cost of airframe integrity that in a real jet would mean ejection or catastrophic failure. Golden_Pilot's landing in Round 11 (115° crab, 1,296 fpm sink, AoA 98°) was a safety-of-flight event that cannot be repeated. All three red pilots showed improved defensive stance work as the session progressed — Omar's 6 stance changes and 3-of-4 defeat rate in Round 3, and Golden_Pilot's 12 stance changes and 4-of-5 defeat rate in Round 11, suggest the notch brief is being absorbed. The lesson the red side has not yet absorbed is shot timing: until they can hold discipline to inside 15 nm on a manoeuvring target, their missiles will continue to miss by kilometres. Sword's improvement trend (D→F→C→A→B over five missions) is genuine and data-supported, but the G exceedances and landing quality are preventing a clear A grade.",
+   "lessons": [
+    "SHOT DISCIPLINE — RANGE MATTERS MORE THAN COURAGE: Every pilot on red fired multiple shots beyond 25 nm this session and scored zero kills from them. The AIM-120C is a capable missile but against a manoeuvring, defending opponent it needs inside-15 nm geometry with a reasonable aspect angle. PushMaster's 52.9 nm shot, Golden_Pilot's 44.9 nm shot, and Omar's 45 nm shot were not BVR employment — they were radar-guided hope. Brief rule: no shot beyond 20 nm unless target is non-manoeuvring, or you hold a severe beam/altitude advantage. Inside 10 nm, Pk jumps dramatically — Sword proved this 11 times.",
+    "G-DISCIPLINE IS NON-NEGOTIABLE: Sword's 16.3 g instantaneous and Golden_Pilot's 14.4 g transit pull are structural exceedances that in a real F-16 trigger mandatory depot inspection or write-off the jet. The F-16 corner is approximately 450 kt at 9 g sustained, 7.33 g at heavier fuel/loadout. Building a mental G-cue — a physical sensation target, an HUD G-meter scan, or a verbal callout — into every high-AoA turn is mandatory before next sortie. Omar's 14.4 g on spawn is particularly alarming and suggests an unchecked pull habit that must be identified and corrected on the ground.",
+    "RECOVERY IS PART OF THE MISSION: Golden_Pilot's 115° crab, 98° AoA landing and Sword's 328-kt average approach speed with 9,433 fpm max sink on final are evidence that neither pilot has a post-ACM recovery SOP. After every engagement, regardless of the tactical outcome, pilots must transition to a stabilised circuit: downwind at on-speed AoA (13° F-16), 3° glidepath, sink no greater than ~700 fpm at threshold, aligned within ±5°. Brief this as a mandatory crew discipline item — the fight ends when wheels stop, not when the last missile clears."
+   ],
+   "card": {},
+   "teams": [],
+   "results": [
+    {
+     "callsign": "Sword",
+     "member": true,
+     "squadron": "EFWS \"THE MASTERS\"",
+     "score": 82.0,
+     "grade": "B",
+     "air_kills": 9,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 1,
+     "minutes": 64,
+     "highlights": [
+      "Dominant BVR record: 11 round wins from 13 as blue, tracking consistent improvement from previous missions; best kill was Round 13 — single AIM-120C shot from 38.8 nm for a first-missile splash (CPA 25 m), Pk 100%.",
+      "Defensive survivability outstanding — across Rounds 8 and 11 defeated 9 of 10 inbound missiles; avgDefeatCPA across those rounds exceeded 7,500 m, demonstrating disciplined notch and chaff employment."
+     ],
+     "improvements": [
+      "Sustained over-G is a chronic and worsening problem: across all slots this mission Sword recorded 7 sustained over-G events in one slot alone (slot 4), with peak instants of 16.3 g — well beyond the F-16 9 g / 7.33 g sustained structural limit; this will kill the jet in a real aircraft and must stop.",
+      "Landing discipline is poor: the one graded recovery scored only 60/D (re-graded from F) with average approach speed 328 kt, sink max 9,433 fpm, AoA –0.1° vs 13° target, and 'unstable speed / damaged on landing' — circuit and energy management after ACM must be built into post-fight RTB profile."
+     ],
+     "note": "Dominant tactician with an 11-2 record and textbook close-range kill geometry, let down only by chronic over-G exceedances up to 16.3 g and a dangerous post-ACM landing that must be fixed before this pilot can be fully signed off."
+    },
+    {
+     "callsign": "Pushmaster",
+     "member": true,
+     "squadron": "262 TFW",
+     "score": 42.0,
+     "grade": "D",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 2,
+     "minutes": 30,
+     "highlights": [
+      "Round 2 showed improved shot discipline: second AIM-120 launched from 7.4 nm achieved CPA 265 m (a hit on Sword), demonstrating that when PushMaster waits for parameters his missiles reach lethal geometry.",
+      "Defensive stance work in Round 3 showed growth — 6 stance changes, 219 s defending, and all three of Sword's inbound missiles defeated (CPA 479/1898/353 m), indicating improving situational awareness under fire."
+     ],
+     "improvements": [
+      "BVR shot discipline is the primary failure: across Rounds 2 and 3 PushMaster fired 10 AIM-120Cs for 0 kills — worst offenders were a 52.9 nm shot (CPA 6,416 m, tof 118 s, completely outside any effective envelope) and a 34.7 nm departure shot (CPA 12,095 m); shots beyond 25 nm score zero and attract a discipline penalty.",
+      "Over-G must be corrected: 2 sustained over-G events in Round 2 alone with peak 10.1 g at 5,283 ft; a further 3 sustained events in Round 3 peaking 9.3 g — PushMaster is pulling through the limit routinely and needs to build in G-awareness cues."
+     ],
+     "note": "Zero kills on 12 shots fired — the entire deficit traces to launching at 17–53 nm when Sword is defensive and manoeuvreing; until PushMaster learns to hold fire until inside 15 nm he is spending missiles on optimism, not geometry."
+    },
+    {
+     "callsign": "Omar",
+     "member": true,
+     "squadron": "292 TFW \"EGYPT SNIPER\"",
+     "score": 38.0,
+     "grade": "D",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 2,
+     "minutes": 15,
+     "highlights": [
+      "Round 7 defense was the session's best Omar moment: defeated 3 of 4 inbound missiles (CPA 266/6,983/8,793 m defeated) while simultaneously pressing the engagement, demonstrating improving notch awareness against a superior opponent.",
+      "Threat score of 16 pts in Round 7 (Slot 3) — missile hit power infrastructure at low altitude mid-engagement — shows Omar is fighting aggressively and accepting knife-fight ranges (AIM-9 from 3.5 nm), which is tactically courageous if still unrefined."
+     ],
+     "improvements": [
+      "Omar has gone 0-5 against Sword in this session across five rounds fought — the pattern is consistent: fires early (avg launch 15–18 nm, heaviest shot at 45 nm), misses all, then gets killed at close range; he must wait for inside-10 nm geometry before releasing and use the crank to build re-attack geometry after the first shot.",
+      "G-discipline critical concern in first slot: telemetry recorded maxG 14.4 g instant on join (transit arena) — this appears to be an aggressive initial pull and mirrors the structural over-G pattern; first slot also flagged 3 sustained over-G with peak 14.4 g, highest of any pilot this session."
+     ],
+     "note": "Improving defensive awareness (3-of-4 defeated in Round 3) masked by 0-5 round record and a 14.4 g pull on spawn that is the session's single most dangerous airmanship event — fix the G habit first, then work shot timing."
+    },
+    {
+     "callsign": "[U777] Golden_Pilot",
+     "member": true,
+     "squadron": "",
+     "score": 35.0,
+     "grade": "F",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 5,
+     "minutes": 26,
+     "highlights": [
+      "Round 11 (Slot 3) showed the best defensive performance for Golden_Pilot: 4 inbound defeated out of 5 (CPA avg 2,150 m) with 12 stance changes, demonstrating growing awareness of when to notch and when to re-commit.",
+      "Round 8 (Slot 2) was the cleanest airmanship slot: maxG 8.7 g (no exceedances, no instant flags), speed band 554–959 kt all controlled — when not panicking Golden_Pilot can fly the aircraft within limits."
+     ],
+     "improvements": [
+      "Landing in Round 11 (Slot 3) was a safety event: touchdown crab 115.2°, AoA 98.6° (aircraft essentially nose-high/gyrating), pitch 78.4°, roll 76.8°, sink 1,296 fpm (hard landing flag), score 22/F — this landing was essentially a controlled crash and would be a Class A mishap; Golden_Pilot must fly a proper circuit with on-speed AoA 13° and stabilised approach before attempting to land after ACM.",
+      "Shot discipline is worse than any other pilot this session: 15 AIM-120Cs fired across 5 rounds for 0 kills; worst shots include 52.1 nm (CPA 7,283 m) and 44.9 nm (CPA 26,426 m — missile missed by 26 km); launching BVR missiles at 45+ nm against a manoeuvring target wastes ordnance and telegraphs position — Golden_Pilot must not shoot beyond 20 nm without a solid firing solution."
+     ],
+     "note": "15 AIM-120Cs fired for 0 kills and a landing that was effectively a controlled crash (115° crab, 1,296 fpm, AoA 98°) — the defensive notch instinct is there but shot discipline and recovery SOP must be built from scratch before the next weapons event."
+    }
+   ],
+   "pilots": 4,
+   "average": 49.2,
+   "air_kills": 9,
+   "ground_kills": 0,
+   "instructor": "Sword",
+   "patches": [],
+   "report": ""
+  },
   {
    "id": "op-22651a504463",
    "date": "2026-12-22",
