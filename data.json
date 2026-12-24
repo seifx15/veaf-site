@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T22:46:37+00:00",
+ "generated": "2026-12-24T22:47:37+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -1179,7 +1179,7 @@
      "?": 1.2,
      "Caucasus": 1.1
     },
-    "flights": 86,
+    "flights": 87,
     "sorties": 22,
     "landings": 5,
     "landing_grades": {
@@ -2101,8 +2101,8 @@
    },
    "rank_order": 6,
    "active_days": 7,
-   "active_hours": 4.7,
-   "active_sorties": 20,
+   "active_hours": 4.8,
+   "active_sorties": 21,
    "active_ops": 6,
    "last_active": "2026-12-24",
    "photo": "",
@@ -2835,7 +2835,7 @@
    "logbook": {
     "hours": 8.8,
     "by_aircraft": {
-     "F-16C Viper": 8.5,
+     "F-16C Viper": 8.6,
      "F-15E Strike Eagle": 0.2
     },
     "by_map": {
@@ -2844,7 +2844,7 @@
      "Caucasus": 0.8
     },
     "flights": 52,
-    "sorties": 26,
+    "sorties": 27,
     "landings": 5,
     "landing_grades": {
      "A": 3,
@@ -3427,8 +3427,8 @@
    },
    "rank_order": 8,
    "active_days": 1,
-   "active_hours": 0.9,
-   "active_sorties": 0,
+   "active_hours": 1.0,
+   "active_sorties": 1,
    "active_ops": 1,
    "last_active": "2026-12-24",
    "photo": "",
@@ -3807,7 +3807,7 @@
      "SinaiMap": 1.4
     },
     "flights": 20,
-    "sorties": 5,
+    "sorties": 6,
     "landings": 0,
     "landing_grades": {},
     "landing_avg": null,
@@ -7207,7 +7207,7 @@
    "rank_order": 10,
    "active_days": 7,
    "active_hours": 5.1,
-   "active_sorties": 9,
+   "active_sorties": 10,
    "active_ops": 9,
    "last_active": "2026-12-24",
    "photo": "",
@@ -7453,7 +7453,7 @@
      "SinaiMap": 5.7
     },
     "flights": 48,
-    "sorties": 11,
+    "sorties": 12,
     "landings": 4,
     "landing_grades": {
      "A": 2,
