@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T22:12:22+00:00",
+ "generated": "2026-12-24T22:13:22+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -71,7 +71,7 @@
    },
    "rank_order": 1,
    "active_days": 10,
-   "active_hours": 6.4,
+   "active_hours": 6.5,
    "active_sorties": 7,
    "active_ops": 10,
    "last_active": "2026-12-24",
@@ -1170,12 +1170,12 @@
     }
    ],
    "logbook": {
-    "hours": 15.0,
+    "hours": 15.1,
     "by_aircraft": {
-     "F-16C Viper": 15.0
+     "F-16C Viper": 15.1
     },
     "by_map": {
-     "SinaiMap": 12.7,
+     "SinaiMap": 12.8,
      "?": 1.2,
      "Caucasus": 1.1
     },
@@ -1197,7 +1197,7 @@
     "kd": 1.17,
     "weapons": {
      "AIM_120C": {
-      "shots": 120,
+      "shots": 125,
       "hits": 47
      },
      "HYDRA_70_MK5": {
@@ -2102,8 +2102,8 @@
    "rank_order": 6,
    "active_days": 7,
    "active_hours": 4.3,
-   "active_sorties": 21,
-   "active_ops": 5,
+   "active_sorties": 20,
+   "active_ops": 6,
    "last_active": "2026-12-24",
    "photo": "",
    "patches": [],
@@ -2839,12 +2839,12 @@
      "F-15E Strike Eagle": 0.2
     },
     "by_map": {
-     "SinaiMap": 6.7,
+     "SinaiMap": 6.8,
      "?": 0.8,
      "Caucasus": 0.8
     },
     "flights": 46,
-    "sorties": 27,
+    "sorties": 26,
     "landings": 5,
     "landing_grades": {
      "A": 3,
@@ -2861,7 +2861,7 @@
     "kd": 0.43,
     "weapons": {
      "AIM_120C": {
-      "shots": 36,
+      "shots": 38,
       "hits": 13
      },
      "AIM_9": {
@@ -3427,7 +3427,7 @@
    },
    "rank_order": 8,
    "active_days": 1,
-   "active_hours": 0.5,
+   "active_hours": 0.6,
    "active_sorties": 0,
    "active_ops": 1,
    "last_active": "2026-12-24",
@@ -3799,12 +3799,12 @@
     }
    ],
    "logbook": {
-    "hours": 1.0,
+    "hours": 1.1,
     "by_aircraft": {
-     "F-16C Viper": 1.0
+     "F-16C Viper": 1.1
     },
     "by_map": {
-     "SinaiMap": 1.0
+     "SinaiMap": 1.1
     },
     "flights": 14,
     "sorties": 5,
@@ -3820,7 +3820,7 @@
     "kd": 0.42,
     "weapons": {
      "AIM_120C": {
-      "shots": 33,
+      "shots": 34,
       "hits": 5
      }
     },
@@ -7207,8 +7207,8 @@
    "rank_order": 10,
    "active_days": 7,
    "active_hours": 4.7,
-   "active_sorties": 10,
-   "active_ops": 8,
+   "active_sorties": 9,
+   "active_ops": 9,
    "last_active": "2026-12-24",
    "photo": "",
    "patches": [],
@@ -7453,7 +7453,7 @@
      "SinaiMap": 5.3
     },
     "flights": 43,
-    "sorties": 12,
+    "sorties": 11,
     "landings": 4,
     "landing_grades": {
      "A": 2,
@@ -7470,7 +7470,7 @@
     "kd": 1.53,
     "weapons": {
      "AIM_120C": {
-      "shots": 48,
+      "shots": 51,
       "hits": 17
      },
      "AGM_88": {
