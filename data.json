@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T21:59:57+00:00",
+ "generated": "2026-12-25T22:01:02+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -22116,13 +22116,15 @@
      "size": 4,
      "pilots": [
       "Sword",
-      "Saqr"
+      "Saqr",
+      "Gmbekhit"
      ]
     }
    ],
    "signed": [
     "Sword",
-    "Saqr"
+    "Saqr",
+    "Gmbekhit"
    ],
    "reserves": []
   }
