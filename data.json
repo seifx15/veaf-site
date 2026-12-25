@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T22:01:02+00:00",
+ "generated": "2026-12-25T22:04:09+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -22072,7 +22072,34 @@
    "brief": "Against a Patriot and Avengar",
    "card": {
     "mission_date": "2026-12-25",
-    "mission_time": "22:15"
+    "mission_time": "22:15",
+    "dep_rwy": "11",
+    "arr_rwy": "29",
+    "laser": "1688",
+    "joker": "1000",
+    "bingo": "2000",
+    "datalink": "010-024",
+    "loadout": "CATM-9M (1, 9) · EMPTY (2, 4, 6, 8) · AGM-88C (3, 7) · HTS pod (5L) · LITENING (5R)",
+    "freqs": [
+     {
+      "label": "CHECK-IN",
+      "mhz": ""
+     },
+     {
+      "label": "TACTICAL",
+      "mhz": ""
+     }
+    ],
+    "headings": [
+     {
+      "label": "PUSH",
+      "deg": ""
+     },
+     {
+      "label": "EGRESS",
+      "deg": ""
+     }
+    ]
    },
    "teams": [
     {
@@ -22081,9 +22108,9 @@
      "size": 4,
      "pilots": [
       "Sword",
-      "Omar",
+      "Gmbekhit",
       "Pushmaster",
-      "Gmbekhit"
+      "Omar"
      ]
     }
    ],
