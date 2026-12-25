@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T22:58:57+00:00",
+ "generated": "2026-12-25T23:04:08+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -1194,7 +1194,7 @@
      "F-16C Viper": 16.0
     },
     "by_map": {
-     "SinaiMap": 13.6,
+     "SinaiMap": 13.7,
      "?": 1.2,
      "Caucasus": 1.1
     },
@@ -2120,7 +2120,7 @@
    },
    "rank_order": 6,
    "active_days": 8,
-   "active_hours": 5.2,
+   "active_hours": 5.3,
    "active_sorties": 20,
    "active_ops": 7,
    "last_active": "2026-12-25",
@@ -2871,13 +2871,13 @@
     }
    ],
    "logbook": {
-    "hours": 9.3,
+    "hours": 9.4,
     "by_aircraft": {
-     "F-16C Viper": 9.0,
+     "F-16C Viper": 9.1,
      "F-15E Strike Eagle": 0.2
     },
     "by_map": {
-     "SinaiMap": 7.6,
+     "SinaiMap": 7.7,
      "?": 0.8,
      "Caucasus": 0.8
     },
@@ -6002,7 +6002,7 @@
    },
    "rank_order": 9,
    "active_days": 10,
-   "active_hours": 5.8,
+   "active_hours": 5.9,
    "active_sorties": 21,
    "active_ops": 9,
    "last_active": "2026-12-25",
@@ -6570,12 +6570,12 @@
     }
    ],
    "logbook": {
-    "hours": 15.5,
+    "hours": 15.6,
     "by_aircraft": {
-     "F-16C Viper": 15.5
+     "F-16C Viper": 15.6
     },
     "by_map": {
-     "SinaiMap": 13.3,
+     "SinaiMap": 13.4,
      "Caucasus": 2.2
     },
     "flights": 84,
@@ -7547,12 +7547,12 @@
     }
    ],
    "logbook": {
-    "hours": 6.1,
+    "hours": 6.2,
     "by_aircraft": {
-     "F-16C Viper": 6.1
+     "F-16C Viper": 6.2
     },
     "by_map": {
-     "SinaiMap": 6.1
+     "SinaiMap": 6.2
     },
     "flights": 50,
     "sorties": 11,
