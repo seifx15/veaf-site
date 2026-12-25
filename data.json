@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T22:04:09+00:00",
+ "generated": "2026-12-25T22:09:21+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -22082,12 +22082,12 @@
     "loadout": "CATM-9M (1, 9) · EMPTY (2, 4, 6, 8) · AGM-88C (3, 7) · HTS pod (5L) · LITENING (5R)",
     "freqs": [
      {
-      "label": "CHECK-IN",
-      "mhz": ""
+      "label": "GIANKLIS",
+      "mhz": "126.00"
      },
      {
       "label": "TACTICAL",
-      "mhz": ""
+      "mhz": "127.50"
      }
     ],
     "headings": [
