@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T17:36:02+00:00",
+ "generated": "2026-12-25T21:59:02+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -22060,6 +22060,37 @@
   }
  ],
  "upcoming": [
+  {
+   "id": "op-8057e2b8ebc8",
+   "op_id": "OP_8057e2b8ebc8",
+   "open": true,
+   "kneeboard": [],
+   "date": "2026-12-25",
+   "name": "DEAD Practice",
+   "types": [],
+   "patches": [],
+   "brief": "Against a Patriot and Avengar",
+   "card": {
+    "mission_date": "2026-12-25",
+    "mission_time": "22:15"
+   },
+   "teams": [
+    {
+     "name": "Viper",
+     "task": "TRAINING",
+     "size": 4,
+     "pilots": [
+      "Sword",
+      "Omar"
+     ]
+    }
+   ],
+   "signed": [
+    "Sword",
+    "Omar"
+   ],
+   "reserves": []
+  },
   {
    "id": "op-329a98f9fe68",
    "op_id": "OP_329a98f9fe68",
