@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T22:49:28+00:00",
+ "generated": "2026-12-25T22:54:41+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -71,7 +71,7 @@
    },
    "rank_order": 1,
    "active_days": 10,
-   "active_hours": 6.2,
+   "active_hours": 6.3,
    "active_sorties": 7,
    "active_ops": 10,
    "last_active": "2026-12-25",
@@ -1189,9 +1189,9 @@
     }
    ],
    "logbook": {
-    "hours": 15.8,
+    "hours": 15.9,
     "by_aircraft": {
-     "F-16C Viper": 15.8
+     "F-16C Viper": 15.9
     },
     "by_map": {
      "SinaiMap": 13.5,
@@ -2120,7 +2120,7 @@
    },
    "rank_order": 6,
    "active_days": 8,
-   "active_hours": 5.0,
+   "active_hours": 5.1,
    "active_sorties": 20,
    "active_ops": 7,
    "last_active": "2026-12-25",
@@ -2871,13 +2871,13 @@
     }
    ],
    "logbook": {
-    "hours": 9.1,
+    "hours": 9.2,
     "by_aircraft": {
-     "F-16C Viper": 8.8,
+     "F-16C Viper": 8.9,
      "F-15E Strike Eagle": 0.2
     },
     "by_map": {
-     "SinaiMap": 7.4,
+     "SinaiMap": 7.5,
      "?": 0.8,
      "Caucasus": 0.8
     },
@@ -6002,7 +6002,7 @@
    },
    "rank_order": 9,
    "active_days": 10,
-   "active_hours": 5.6,
+   "active_hours": 5.7,
    "active_sorties": 21,
    "active_ops": 9,
    "last_active": "2026-12-25",
@@ -6570,12 +6570,12 @@
     }
    ],
    "logbook": {
-    "hours": 15.3,
+    "hours": 15.4,
     "by_aircraft": {
-     "F-16C Viper": 15.3
+     "F-16C Viper": 15.4
     },
     "by_map": {
-     "SinaiMap": 13.1,
+     "SinaiMap": 13.2,
      "Caucasus": 2.2
     },
     "flights": 84,
@@ -7289,7 +7289,7 @@
    },
    "rank_order": 10,
    "active_days": 7,
-   "active_hours": 4.0,
+   "active_hours": 4.1,
    "active_sorties": 6,
    "active_ops": 8,
    "last_active": "2026-12-25",
@@ -7547,12 +7547,12 @@
     }
    ],
    "logbook": {
-    "hours": 6.0,
+    "hours": 6.1,
     "by_aircraft": {
-     "F-16C Viper": 6.0
+     "F-16C Viper": 6.1
     },
     "by_map": {
-     "SinaiMap": 6.0
+     "SinaiMap": 6.1
     },
     "flights": 50,
     "sorties": 11,
