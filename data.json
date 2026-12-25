@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T23:50:28+00:00",
+ "generated": "2026-12-25T23:56:30+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -7,12 +7,12 @@
  },
  "totals": {
   "pilots": 94,
-  "missions": 99,
-  "sorties": 320,
+  "missions": 100,
+  "sorties": 324,
   "qualifications": 37,
-  "hours": 246.3,
-  "air_kills": 263,
-  "ground_kills": 61
+  "hours": 248.8,
+  "air_kills": 266,
+  "ground_kills": 67
  },
  "pilots": [
   {
@@ -109,28 +109,28 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 54,
-   "score": 3828.0,
-   "average": 71.0,
+   "missions": 55,
+   "score": 3910.0,
+   "average": 71.2,
    "best": 100.0,
    "air_kills": 75,
-   "ground_kills": 19,
+   "ground_kills": 21,
    "friendly_kills": 0,
    "deaths": 23,
-   "hours": 43.7,
-   "last_flown": "2026-12-24",
+   "hours": 44.3,
+   "last_flown": "2026-12-25",
    "grades": {
-    "A": 17,
+    "A": 18,
     "B": 14,
     "C": 17,
     "D": 3,
     "F": 3
    },
    "mission_types": {
-    "SEAD": 19,
-    "A-A": 17,
+    "SEAD": 20,
+    "A-A": 18,
     "CCIP": 13,
-    "FORMATION": 11,
+    "FORMATION": 12,
     "BVR": 11,
     "CAS": 7,
     "STRAFE": 5,
@@ -234,6 +234,25 @@
     }
    ],
    "history": [
+    {
+     "op": "op-8057e2b8ebc8",
+     "date": "2026-12-25",
+     "name": "DEAD Practice",
+     "types": [
+      "A-A",
+      "FORMATION",
+      "SEAD"
+     ],
+     "training": true,
+     "score": 82.0,
+     "grade": "A",
+     "air_kills": 0,
+     "ground_kills": 2,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 39,
+     "highlight": "AGM-88 employment was textbook: 2/2 hits at avg 12.35 nm, mean miss 0.0 m, Roland ADS killed at 00:42:13 — 100% hit rate under Patriot WEZ conditions."
+    },
     {
      "op": "op-2fa28ab0dd0a",
      "date": "2026-12-24",
@@ -2150,29 +2169,29 @@
     "F/A-18C Hornet"
    ],
    "bio": "",
-   "missions": 36,
-   "score": 2477.6,
-   "average": 68.7,
+   "missions": 37,
+   "score": 2552.6,
+   "average": 68.8,
    "best": 108.0,
-   "air_kills": 19,
-   "ground_kills": 2,
+   "air_kills": 21,
+   "ground_kills": 4,
    "friendly_kills": 0,
    "deaths": 21,
-   "hours": 28.8,
-   "last_flown": "2026-12-24",
+   "hours": 29.4,
+   "last_flown": "2026-12-25",
    "grades": {
+    "B": 6,
     "C": 12,
     "D": 9,
     "A": 8,
-    "F": 2,
-    "B": 5
+    "F": 2
    },
    "mission_types": {
-    "A-A": 13,
-    "SEAD": 9,
+    "A-A": 14,
+    "SEAD": 10,
     "CCIP": 9,
     "TRAINING": 9,
-    "FORMATION": 7,
+    "FORMATION": 8,
     "BVR": 7,
     "BFM": 4,
     "CAS": 3,
@@ -2205,9 +2224,23 @@
     {
      "name": "Missile Kinematics",
      "type": "A-A",
-     "score": 5.8,
+     "score": 7.5,
      "max": 10,
      "qualified": true
+    },
+    {
+     "name": "Formation",
+     "type": "FORMATION",
+     "score": 7.5,
+     "max": 10,
+     "qualified": false
+    },
+    {
+     "name": "Notching",
+     "type": "A-A",
+     "score": 7.5,
+     "max": 10,
+     "qualified": false
     },
     {
      "name": "Basic Fighter Maneuver (BFM)",
@@ -2215,24 +2248,16 @@
      "score": 6.2,
      "max": 10,
      "qualified": false
-    },
-    {
-     "name": "Formation",
-     "type": "FORMATION",
-     "score": 5.8,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "Notching",
-     "type": "A-A",
-     "score": 5.8,
-     "max": 10,
-     "qualified": false
     }
    ],
    "qualifications": 4,
    "courses": [
+    {
+     "title": "Surface Attack Tactics",
+     "code": "SAT-1",
+     "status": "in_progress",
+     "instructors": []
+    },
     {
      "title": "Beyond Visual Range",
      "code": "BVR-1",
@@ -2240,15 +2265,28 @@
      "instructors": [
       "Mazen Sameh"
      ]
-    },
-    {
-     "title": "Surface Attack Tactics",
-     "code": "SAT-1",
-     "status": "in_progress",
-     "instructors": []
     }
    ],
    "history": [
+    {
+     "op": "op-8057e2b8ebc8",
+     "date": "2026-12-25",
+     "name": "DEAD Practice",
+     "types": [
+      "A-A",
+      "FORMATION",
+      "SEAD"
+     ],
+     "training": true,
+     "score": 75.0,
+     "grade": "B",
+     "air_kills": 2,
+     "ground_kills": 2,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 39,
+     "highlight": "BVR engagement was lethal and efficient: 2/2 AIM-120C kills (LEAD_BANDIT_F15_1_2 at CPA 11 m, 22.4 nm launch; LEAD_BANDIT_F15_1_1 at CPA 74 m, 23.1 nm launch) — 100% Pk, avg launch 22.75 nm, both splashes within 6 seconds."
+    },
     {
      "op": "op-2fa28ab0dd0a",
      "date": "2026-12-24",
@@ -6034,28 +6072,28 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 25,
-   "score": 1280.2,
-   "average": 53.3,
+   "missions": 26,
+   "score": 1355.2,
+   "average": 54.2,
    "best": 100.0,
-   "air_kills": 24,
-   "ground_kills": 1,
+   "air_kills": 25,
+   "ground_kills": 3,
    "friendly_kills": 0,
    "deaths": 44,
-   "hours": 21.6,
-   "last_flown": "2026-12-24",
+   "hours": 22.3,
+   "last_flown": "2026-12-25",
    "grades": {
+    "B": 4,
     "D": 10,
     "C": 6,
-    "B": 3,
     "A": 1,
     "F": 4
    },
    "mission_types": {
-    "A-A": 14,
+    "A-A": 15,
     "BVR": 11,
-    "SEAD": 8,
-    "FORMATION": 7,
+    "SEAD": 9,
+    "FORMATION": 8,
     "CCIP": 4,
     "CAS": 4,
     "STRAFE": 3,
@@ -6075,21 +6113,21 @@
     {
      "name": "Formation",
      "type": "FORMATION",
-     "score": 4.2,
+     "score": 7.5,
      "max": 10,
      "qualified": false
     },
     {
      "name": "Missile Kinematics",
      "type": "A-A",
-     "score": 4.2,
+     "score": 7.5,
      "max": 10,
      "qualified": false
     },
     {
      "name": "Notching",
      "type": "A-A",
-     "score": 4.2,
+     "score": 7.5,
      "max": 10,
      "qualified": false
     },
@@ -6104,21 +6142,40 @@
    "qualifications": 0,
    "courses": [
     {
+     "title": "Surface Attack Tactics",
+     "code": "SAT-1",
+     "status": "in_progress",
+     "instructors": []
+    },
+    {
      "title": "Beyond Visual Range",
      "code": "BVR-1",
      "status": "ready",
      "instructors": [
       "Mazen Sameh"
      ]
-    },
-    {
-     "title": "Surface Attack Tactics",
-     "code": "SAT-1",
-     "status": "in_progress",
-     "instructors": []
     }
    ],
    "history": [
+    {
+     "op": "op-8057e2b8ebc8",
+     "date": "2026-12-25",
+     "name": "DEAD Practice",
+     "types": [
+      "A-A",
+      "FORMATION",
+      "SEAD"
+     ],
+     "training": true,
+     "score": 75.0,
+     "grade": "B",
+     "air_kills": 1,
+     "ground_kills": 2,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 39,
+     "highlight": "Best defensive BVR pilot this sortie: 2/2 inbound AIM-120Cs defeated (CPA 3,497 m and 7,291 m), both while simultaneously prosecuting own shots — genuine multi-task ability under pressure."
+    },
     {
      "op": "op-2fa28ab0dd0a",
      "date": "2026-12-24",
@@ -7319,24 +7376,24 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 10,
-   "score": 506.0,
-   "average": 50.6,
+   "missions": 11,
+   "score": 548.0,
+   "average": 49.8,
    "best": 70.0,
    "air_kills": 21,
    "ground_kills": 3,
    "friendly_kills": 0,
    "deaths": 16,
-   "hours": 6.2,
-   "last_flown": "2026-12-24",
+   "hours": 6.8,
+   "last_flown": "2026-12-25",
    "grades": {
-    "D": 5,
+    "D": 6,
     "C": 5
    },
    "mission_types": {
-    "A-A": 7,
-    "FORMATION": 4,
-    "SEAD": 4,
+    "A-A": 8,
+    "FORMATION": 5,
+    "SEAD": 5,
     "BVR": 3,
     "BFM": 2,
     "AAR": 1,
@@ -7344,29 +7401,29 @@
    },
    "skills": [
     {
+     "name": "Basic Fighter Maneuver (BFM)",
+     "type": "BFM",
+     "score": 4.2,
+     "max": 10,
+     "qualified": false
+    },
+    {
      "name": "Formation",
      "type": "FORMATION",
-     "score": 4.4,
+     "score": 4.2,
      "max": 10,
      "qualified": false
     },
     {
      "name": "Missile Kinematics",
      "type": "A-A",
-     "score": 4.4,
+     "score": 4.2,
      "max": 10,
      "qualified": false
     },
     {
      "name": "Notching",
      "type": "A-A",
-     "score": 4.4,
-     "max": 10,
-     "qualified": false
-    },
-    {
-     "name": "Basic Fighter Maneuver (BFM)",
-     "type": "BFM",
      "score": 4.2,
      "max": 10,
      "qualified": false
@@ -7375,6 +7432,25 @@
    "qualifications": 0,
    "courses": [],
    "history": [
+    {
+     "op": "op-8057e2b8ebc8",
+     "date": "2026-12-25",
+     "name": "DEAD Practice",
+     "types": [
+      "A-A",
+      "FORMATION",
+      "SEAD"
+     ],
+     "training": true,
+     "score": 42.0,
+     "grade": "D",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 40,
+     "highlight": "Loaded with 2× AGM-88C and 2× AIM-120C, flew 578 s inside the Patriot WEZ (minimum range to site 8.8 nm — the most threatening position of any flight member), reached the battle area, and survived — a baseline of situational courage."
+    },
     {
      "op": "op-2fa28ab0dd0a",
      "date": "2026-12-24",
@@ -11957,6 +12033,171 @@
   }
  ],
  "operations": [
+  {
+   "id": "op-8057e2b8ebc8",
+   "date": "2026-12-25",
+   "name": "DEAD Practice",
+   "kind": "manual",
+   "types": [
+    "A-A",
+    "FORMATION",
+    "SEAD"
+   ],
+   "personal": false,
+   "training": true,
+   "brief": "Against a Patriot and Avengar",
+   "narrative": "Viper flight launched from Jiyanklis on a combined SEAD/BVR training sortie against a Patriot battery with Roland escort, followed by a 4v4 BVR engagement against trained F-15C bandits. The SEAD phase at approximately 00:41:35 was well-coordinated: Sword, PushMaster, and Omar each fired 2× AGM-88C within a 5-second window, achieving 5/6 weapon impacts with Sword and PushMaster achieving 0.0 m mean miss and Omar posting 4.9 m mean miss. The Roland ADS escorts were killed by Sword and Omar within seconds; PushMaster prosecuted the high-value Patriot STR confirmed dead at 00:42:53. Gmbekhit flew into the WEZ (minimum range 8.8 nm, deepest ingress of the flight) but returned all ordnance unexpended — a significant mission failure that must be addressed before the next SEAD sortie. The BVR arena opened at 00:49:22 with 4× F-15C bandits spawning at 60 nm. PushMaster executed the cleanest BVR intercept of the sortie, splashing two F-15Cs in 6 seconds at 22–23 nm with 100% Pk. Omar killed a third bandit but missed his first shot (CPA 50 m at 23.1 nm — likely a poor-geometry launch); one bandit was not killed by any friendly. Gmbekhit fired no shots during the BVR phase. Sword flew disciplined defensive BVR geometry with 9 stance changes and defeated 1 inbound missile. Omar defeated 2 inbound missiles while still manoeuvring — the most demanding task of the engagement — but generated 3 sustained over-G events including a 9.0 G instant flag that is a real-world grounding event. Formation discipline from PushMaster as wingman was the worst airmanship finding below the over-G: 66% of tracked time outside position, avgJoin 316 s, worst rejoin 947 s. Landings were universally below standard on approach stability: all four pilots flew AoA well off on-speed (target 13°, actual range 2.0°–10.6°), and three of four had unstable approaches with speed deviations and high sink rates; tracker 8.6.4 re-grading improved recorded scores but the underlying technique issues remain. Gmbekhit's taxi-in overspeed (5 s at 31 kt) and Omar's fuel state on landing (730 kg) round out the airmanship picture. Server lag of 60–66 s affected all pilots; no timing-based faults have been attributed to that window.",
+   "lessons": [
+    "SEAD employment requires every wingman to release on tasked targets — Gmbekhit's failure to fire left two fewer HARM impacts against a 'max range' Patriot preset; in a contested environment this risks mission failure and fratricidal exposure for shooters who did fire.",
+    "G discipline is non-negotiable: Omar's 9.02 G peak with 3 sustained exceedances during a BVR maneuvre is a structural risk and a sortie-ending write-up event. Identify the manoeuvre that generated it (00:53:38, 5,483 ft, AA arena) and practise lead-turn geometry that keeps G below 9.0.",
+    "Formation rejoin discipline must be treated as a weapons-school standard, not a courtesy: PushMaster's worst rejoin of 947 s (nearly 16 minutes separated from lead) is tactically unacceptable in a threat environment — wingman must be able to rejoin to fighting wing within 60 s of a break and within 30 s in benign conditions."
+   ],
+   "card": {
+    "mission_date": "2026-12-25",
+    "mission_time": "22:15",
+    "dep_rwy": "11",
+    "arr_rwy": "29",
+    "laser": "1688",
+    "joker": "1000",
+    "bingo": "2000",
+    "datalink": "010-024",
+    "loadout": "AIM-120C (1, 9) · EMPTY (2, 4, 6, 8) · AGM-88C (3, 7) · HTS pod (5L) · LITENING (5R)",
+    "freqs": [
+     {
+      "label": "GIANKLIS",
+      "mhz": "126.00"
+     },
+     {
+      "label": "TACTICAL",
+      "mhz": "127.50"
+     },
+     {
+      "label": "C SPEED",
+      "mhz": "350"
+     }
+    ],
+    "headings": [
+     {
+      "label": "PATRIOT",
+      "deg": "202"
+     },
+     {
+      "label": "ROLAND SR",
+      "deg": "205"
+     },
+     {
+      "label": "ROLAND AS",
+      "deg": "201"
+     }
+    ]
+   },
+   "teams": [
+    {
+     "name": "Viper",
+     "task": "TRAINING",
+     "size": 4,
+     "pilots": [
+      "Sword",
+      "Gmbekhit",
+      "Pushmaster",
+      "Omar"
+     ]
+    }
+   ],
+   "results": [
+    {
+     "callsign": "Sword",
+     "member": true,
+     "squadron": "EFWS \"THE MASTERS\"",
+     "score": 82.0,
+     "grade": "A",
+     "air_kills": 0,
+     "ground_kills": 2,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 39,
+     "highlights": [
+      "AGM-88 employment was textbook: 2/2 hits at avg 12.35 nm, mean miss 0.0 m, Roland ADS killed at 00:42:13 — 100% hit rate under Patriot WEZ conditions.",
+      "Defensive BVR geometry was controlled and deliberate: 9 stance changes (hot→crank→notch→cold→notch→crank→hot→crank→defending), defeated 1 inbound AIM-120C with CPA 7,414 m — no losses taken."
+     ],
+     "improvements": [
+      "Landing AoA was 6.0° vs on-speed target of 13.0° — well below optimal; touchdown at 677 m (acceptable zone) but late, speed standard not held on final (note tracker 8.6.4 re-grade applied, old score B now A).",
+      "No formation data recorded (formation_s = 0) — Sword flew as notional lead throughout with no wingman tracking against self; lead must still maintain positional awareness to enable wingman geometry."
+     ],
+     "note": "Composed SEAD lead and clean BVR defender — 100% HARM accuracy and a defeated missile, let down only by below-on-speed landing technique."
+    },
+    {
+     "callsign": "Pushmaster",
+     "member": true,
+     "squadron": "262 TFW",
+     "score": 75.0,
+     "grade": "B",
+     "air_kills": 2,
+     "ground_kills": 2,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 39,
+     "highlights": [
+      "BVR engagement was lethal and efficient: 2/2 AIM-120C kills (LEAD_BANDIT_F15_1_2 at CPA 11 m, 22.4 nm launch; LEAD_BANDIT_F15_1_1 at CPA 74 m, 23.1 nm launch) — 100% Pk, avg launch 22.75 nm, both splashes within 6 seconds.",
+      "SEAD execution solid: 2/2 AGM-88 hits on Patriot str at avg 10.45 nm, mean miss 0.0 m; Patriot STR confirmed killed at 00:42:53."
+     ],
+     "improvements": [
+      "Formation discipline was an F throughout: score 37/100, 66% of tracked time outside position (avg sep 1,526 ft vs 400 ft average bracket); worst rejoin took 947 s — nearly 16 minutes to get back into position after a break. Best rejoin was 43 s and is achievable; apply it every time.",
+      "Landing grade (pre-regrade) was F (score 55): speed SD 8.2 kt on final, sink peak 1,752 fpm below 500 ft AGL, glide deviation 1.7°, AoA 3.2° vs 13.0° target — unstable approach, not recovered before threshold."
+     ],
+     "note": "Best killer of the day (2 F-15C + Patriot STR, 100% Pk) but formation discipline was an F throughout — fix the wingman position or the kills don't count in a real package."
+    },
+    {
+     "callsign": "Omar",
+     "member": true,
+     "squadron": "292 TFW \"EGYPT SNIPER\"",
+     "score": 75.0,
+     "grade": "B",
+     "air_kills": 1,
+     "ground_kills": 2,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 39,
+     "highlights": [
+      "Best defensive BVR pilot this sortie: 2/2 inbound AIM-120Cs defeated (CPA 3,497 m and 7,291 m), both while simultaneously prosecuting own shots — genuine multi-task ability under pressure.",
+      "SEAD contribution delivered: Roland ADS killed at 00:42:10, 2/2 AGM-88 impacted (1 direct hit, 1 at 9.8 m miss on first round), mean miss 4.9 m — functional result though accuracy slightly below Sword/PushMaster."
+     ],
+     "improvements": [
+      "3 sustained over-G events recorded, peak 9.02 G with 1 instant-flag at 9.0 G (00:53:38 during AA engagement at 5,483 ft): this is a structural exceedance on the F-16C and a mandatory maintenance write-up in any real-world context. G discipline must improve immediately.",
+      "Landing was unstable: AoA 10.6° vs 13.0° target, speed SD 18.3 kt on final, glide deviation 2.0°, sink peak 1,433 fpm below 500 ft, touchdown at 631 m — late and fast. Fuel state on landing was 730 kg (approximately 15 minutes reserve) — acceptable but tighter than ideal given the SEAD profile and no divert options assessed."
+     ],
+     "note": "Good defensive BVR and a solid SEAD contribution, undermined by three structural over-G events that would ground the aircraft in reality — master the G limiter before the next weapons sortie."
+    },
+    {
+     "callsign": "Gmbekhit",
+     "member": true,
+     "squadron": "",
+     "score": 42.0,
+     "grade": "D",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 40,
+     "highlights": [
+      "Loaded with 2× AGM-88C and 2× AIM-120C, flew 578 s inside the Patriot WEZ (minimum range to site 8.8 nm — the most threatening position of any flight member), reached the battle area, and survived — a baseline of situational courage.",
+      "Landing centred well (centre_m 0.9), no bounces, stopped with 54 m remaining — aircraft recovered safely despite very high approach sink rate."
+     ],
+     "improvements": [
+      "Zero weapons released this sortie: 2× AGM-88C and 2× AIM-120C all returned to base unexpended — the primary mission objective (suppress Patriot/Avenger) was not executed. Flight members Sword, PushMaster, and Omar all fired; Gmbekhit did not engage at any point.",
+      "MaxG 7.99 — the highest clean-pull value in the flight and uncomfortably close to the F-16C structural limit; combined with taxi overspeed (peak 31.0 kt, 5 s over limit on taxi-in) this paints a picture of poor throttle/stick discipline that must be corrected."
+     ],
+     "note": "Flew into the most dangerous position of the SEAD, pulled nearly 8 G, burned the most fuel, and fired nothing — zero contribution to the mission task; this sortie must be re-flown."
+    }
+   ],
+   "pilots": 4,
+   "average": 68.5,
+   "air_kills": 3,
+   "ground_kills": 6,
+   "instructor": "Sword",
+   "patches": [],
+   "report": ""
+  },
   {
    "id": "op-2fa28ab0dd0a",
    "date": "2026-12-24",
