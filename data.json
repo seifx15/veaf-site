@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T22:15:40+00:00",
+ "generated": "2026-12-25T22:33:54+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -22064,7 +22064,9 @@
    "id": "op-8057e2b8ebc8",
    "op_id": "OP_8057e2b8ebc8",
    "open": false,
-   "kneeboard": [],
+   "kneeboard": [
+    "kneeboard/op-8057e2b8ebc8/7d4d1e4dd8-01.jpg"
+   ],
    "date": "2026-12-25",
    "name": "DEAD Practice",
    "types": [],
@@ -22079,7 +22081,7 @@
     "joker": "1000",
     "bingo": "2000",
     "datalink": "010-024",
-    "loadout": "CATM-9M (1, 9) · EMPTY (2, 4, 6, 8) · AGM-88C (3, 7) · HTS pod (5L) · LITENING (5R)",
+    "loadout": "AIM-120C (1, 9) · EMPTY (2, 4, 6, 8) · AGM-88C (3, 7) · HTS pod (5L) · LITENING (5R)",
     "freqs": [
      {
       "label": "GIANKLIS",
@@ -22088,16 +22090,24 @@
      {
       "label": "TACTICAL",
       "mhz": "127.50"
+     },
+     {
+      "label": "C SPEED",
+      "mhz": "350"
      }
     ],
     "headings": [
      {
-      "label": "PUSH",
-      "deg": ""
+      "label": "PATRIOT",
+      "deg": "202"
      },
      {
-      "label": "EGRESS",
-      "deg": ""
+      "label": "ROLAND SR",
+      "deg": "205"
+     },
+     {
+      "label": "ROLAND AS",
+      "deg": "201"
      }
     ]
    },
