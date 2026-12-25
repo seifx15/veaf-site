@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T23:04:08+00:00",
+ "generated": "2026-12-25T23:07:20+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -70,11 +70,11 @@
     "insignia": "⚔︎☆☆𖤍"
    },
    "rank_order": 1,
-   "active_days": 10,
-   "active_hours": 6.4,
+   "active_days": 9,
+   "active_hours": 6.0,
    "active_sorties": 7,
    "active_ops": 10,
-   "last_active": "2026-12-25",
+   "last_active": "2026-12-24",
    "photo": "https://veaf-app.veaf-2ff4d6.workers.dev/photo/P_20260708193733_285?v=1794279024",
    "patches": [],
    "squadron": "EFWS \"THE MASTERS\"",
@@ -1189,12 +1189,12 @@
     }
    ],
    "logbook": {
-    "hours": 16.0,
+    "hours": 15.7,
     "by_aircraft": {
-     "F-16C Viper": 16.0
+     "F-16C Viper": 15.7
     },
     "by_map": {
-     "SinaiMap": 13.7,
+     "SinaiMap": 13.3,
      "?": 1.2,
      "Caucasus": 1.1
     },
@@ -2871,13 +2871,13 @@
     }
    ],
    "logbook": {
-    "hours": 9.4,
+    "hours": 9.0,
     "by_aircraft": {
-     "F-16C Viper": 9.1,
+     "F-16C Viper": 8.7,
      "F-15E Strike Eagle": 0.2
     },
     "by_map": {
-     "SinaiMap": 7.7,
+     "SinaiMap": 7.3,
      "?": 0.8,
      "Caucasus": 0.8
     },
@@ -6570,12 +6570,12 @@
     }
    ],
    "logbook": {
-    "hours": 15.6,
+    "hours": 15.3,
     "by_aircraft": {
-     "F-16C Viper": 15.6
+     "F-16C Viper": 15.3
     },
     "by_map": {
-     "SinaiMap": 13.4,
+     "SinaiMap": 13.1,
      "Caucasus": 2.2
     },
     "flights": 84,
@@ -7288,11 +7288,11 @@
     "insignia": "𓅪☆"
    },
    "rank_order": 10,
-   "active_days": 7,
-   "active_hours": 4.2,
+   "active_days": 6,
+   "active_hours": 3.8,
    "active_sorties": 6,
    "active_ops": 8,
-   "last_active": "2026-12-25",
+   "last_active": "2026-12-24",
    "photo": "",
    "patches": [],
    "squadron": "",
@@ -7547,12 +7547,12 @@
     }
    ],
    "logbook": {
-    "hours": 6.2,
+    "hours": 5.8,
     "by_aircraft": {
-     "F-16C Viper": 6.2
+     "F-16C Viper": 5.8
     },
     "by_map": {
-     "SinaiMap": 6.2
+     "SinaiMap": 5.8
     },
     "flights": 50,
     "sorties": 11,
