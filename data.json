@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T02:54:42+00:00",
+ "generated": "2026-12-26T03:22:12+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -22334,7 +22334,9 @@
      "name": "Viper",
      "task": "TRAINING",
      "size": 4,
-     "pilots": []
+     "pilots": [
+      "Sword"
+     ]
     },
     {
      "name": "Cobra",
@@ -22343,7 +22345,9 @@
      "pilots": []
     }
    ],
-   "signed": [],
+   "signed": [
+    "Sword"
+   ],
    "reserves": []
   },
   {
