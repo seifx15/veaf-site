@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T17:02:17+00:00",
+ "generated": "2026-12-26T19:30:09+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -22316,7 +22316,7 @@
   {
    "id": "op-01f0313fba84",
    "op_id": "OP_01f0313fba84",
-   "open": true,
+   "open": false,
    "kneeboard": [],
    "date": "2026-12-26",
    "name": "CAS Wheel | Night",
@@ -22355,7 +22355,7 @@
   {
    "id": "op-329a98f9fe68",
    "op_id": "OP_329a98f9fe68",
-   "open": true,
+   "open": false,
    "kneeboard": [],
    "date": "2026-12-26",
    "name": "Student Saturdays",
