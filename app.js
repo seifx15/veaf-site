@@ -634,7 +634,7 @@
       '</th><th scope="col" class="n opt">' + esc(t("c_ground")) + '</th><th scope="col" class="opt2">' + esc(t("c_report")) + "</th></tr></thead><tbody>" + os.map(function (o) {
         return '<tr><td class="mono">' + esc(o.date) + '</td><td class="who"><a href="#op-' + esc(o.id) + '">' + esc(o.name) + '</a></td><td class="opt">' + typeTags(o) + '</td><td class="n">' + fmt(o.pilots) +
           '</td><td class="n">' + fmt(o.average, 1) + '</td><td class="n opt">' + fmt(o.air_kills) + '</td><td class="n opt">' + fmt(o.ground_kills) + '</td><td class="opt2">' +
-          (o.report ? '<a href="' + esc(o.report) + '" target="_blank" rel="noopener">' + esc(t("open_report")) + "</a>" : "–") + "</td></tr>";
+          (o.report ? '<a href="' + esc(o.report) + '">' + esc(t("open_report")) + "</a>" : "–") + "</td></tr>";
       }).join("") + "</tbody></table></div>";
   }
   function cardGrid(c) {
@@ -660,7 +660,7 @@
     var html = '<section class="band tight"><div class="wrap">' + back + '<span class="eyebrow">' + esc(planned ? t("upcoming_h") : t("debriefed_h")) + "</span><h1 class=\"op-h\">" + esc(o.name) + "</h1>" + (o.mission_warning ? '<p class="mission-warning">&#9888; ' + esc(o.mission_warning) + "</p>" : "") +
       '<p class="op-meta"><span class="mono">' + esc(o.date) + (c.mission_time ? " · " + esc(c.mission_time) + "Z" : "") + "</span> " + typeTags(o) +
       (o.instructor ? ' <span class="muted">· ' + esc(t("debriefed_by")) + " " + esc(o.instructor) + "</span>" : "") + "</p>" +
-      (o.report ? '<p><a class="btn primary" href="' + esc(o.report) + '" target="_blank" rel="noopener">' + esc(t("open_full_report")) + "</a></p>" : "");
+      (o.report ? '<p><a class="btn primary" href="' + esc(o.report) + '">' + esc(t("open_full_report")) + "</a></p>" : "");
     if (o.brief) html += '<h2 class="h-sm">' + esc(t("brief_h")) + '</h2><div class="prose">' + esc(o.brief).replace(/\n/g, "<br>") + "</div>";
     var grid = cardGrid(c);
     if (grid) html += '<h2 class="h-sm">' + esc(t("card_h")) + "</h2>" + grid;
