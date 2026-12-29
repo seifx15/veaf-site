@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T16:56:43+00:00",
+ "generated": "2026-12-29T18:30:11+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -22361,7 +22361,7 @@
   {
    "id": "op-2091affe6851",
    "op_id": "OP_2091affe6851",
-   "open": true,
+   "open": false,
    "kneeboard": [],
    "date": "2026-12-29",
    "name": "Egyptian Airforce VS Persian Airforce",
