@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T03:30:21+00:00",
+ "generated": "2026-12-29T00:26:10+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -22312,7 +22312,41 @@
    "report": ""
   }
  ],
- "upcoming": [],
+ "upcoming": [
+  {
+   "id": "op-2091affe6851",
+   "op_id": "OP_2091affe6851",
+   "open": true,
+   "kneeboard": [],
+   "date": "2026-12-29",
+   "name": "Egyptian Airforce VS Persian Airforce",
+   "types": [
+    "COMPETITIVE"
+   ],
+   "patches": [],
+   "brief": "",
+   "card": {
+    "mission_date": "2026-12-29",
+    "mission_time": "18:30"
+   },
+   "teams": [
+    {
+     "name": "Viper",
+     "task": "Cobra",
+     "size": 4,
+     "pilots": [
+      "Omar",
+      "Sword"
+     ]
+    }
+   ],
+   "signed": [
+    "Omar",
+    "Sword"
+   ],
+   "reserves": []
+  }
+ ],
  "scrims": [
   {
    "date": "2026-12-20",
