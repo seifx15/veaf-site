@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T22:16:17+00:00",
+ "generated": "2026-12-29T22:18:03+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -7,11 +7,11 @@
  },
  "totals": {
   "pilots": 95,
-  "missions": 100,
-  "sorties": 324,
+  "missions": 101,
+  "sorties": 329,
   "qualifications": 37,
-  "hours": 248.8,
-  "air_kills": 266,
+  "hours": 253.8,
+  "air_kills": 270,
   "ground_kills": 67
  },
  "pilots": [
@@ -109,18 +109,18 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 55,
-   "score": 3910.0,
-   "average": 71.2,
+   "missions": 56,
+   "score": 4010.0,
+   "average": 71.7,
    "best": 100.0,
-   "air_kills": 75,
+   "air_kills": 76,
    "ground_kills": 21,
    "friendly_kills": 0,
    "deaths": 23,
-   "hours": 44.3,
-   "last_flown": "2026-12-25",
+   "hours": 45.3,
+   "last_flown": "2026-12-29",
    "grades": {
-    "A": 18,
+    "A": 19,
     "B": 14,
     "C": 17,
     "D": 3,
@@ -139,6 +139,7 @@
     "STRIKE": 2,
     "AAR": 2,
     "BSA": 2,
+    "COMPETITIVE": 1,
     "ACM": 1
    },
    "skills": [
@@ -234,6 +235,23 @@
     }
    ],
    "history": [
+    {
+     "op": "op-2091affe6851",
+     "date": "2026-12-29",
+     "name": "Egyptian Airforce VS Persian Airforce",
+     "types": [
+      "COMPETITIVE"
+     ],
+     "training": false,
+     "score": 100.0,
+     "grade": "A",
+     "air_kills": 1,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 60,
+     "highlight": ""
+    },
     {
      "op": "op-8057e2b8ebc8",
      "date": "2026-12-25",
@@ -3985,19 +4003,19 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 44,
-   "score": 2842.0,
-   "average": 64.5,
+   "missions": 45,
+   "score": 2942.0,
+   "average": 65.3,
    "best": 104.0,
-   "air_kills": 37,
+   "air_kills": 38,
    "ground_kills": 3,
    "friendly_kills": 0,
    "deaths": 40,
-   "hours": 30.9,
-   "last_flown": "2026-12-22",
+   "hours": 31.9,
+   "last_flown": "2026-12-29",
    "grades": {
+    "A": 6,
     "C": 18,
-    "A": 5,
     "B": 8,
     "D": 9,
     "F": 4
@@ -4014,6 +4032,7 @@
     "CAS": 4,
     "STRIKE": 2,
     "BSA": 2,
+    "COMPETITIVE": 1,
     "ACM": 1
    },
    "skills": [
@@ -4093,6 +4112,23 @@
     }
    ],
    "history": [
+    {
+     "op": "op-2091affe6851",
+     "date": "2026-12-29",
+     "name": "Egyptian Airforce VS Persian Airforce",
+     "types": [
+      "COMPETITIVE"
+     ],
+     "training": false,
+     "score": 100.0,
+     "grade": "A",
+     "air_kills": 1,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 60,
+     "highlight": ""
+    },
     {
      "op": "op-22651a504463",
      "date": "2026-12-22",
@@ -5529,17 +5565,18 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 19,
-   "score": 1056.0,
-   "average": 55.6,
-   "best": 80.0,
-   "air_kills": 6,
+   "missions": 20,
+   "score": 1156.0,
+   "average": 57.8,
+   "best": 100.0,
+   "air_kills": 8,
    "ground_kills": 2,
    "friendly_kills": 0,
    "deaths": 16,
-   "hours": 13.8,
-   "last_flown": "2026-12-23",
+   "hours": 14.8,
+   "last_flown": "2026-12-29",
    "grades": {
+    "A": 1,
     "D": 7,
     "F": 2,
     "C": 5,
@@ -5553,6 +5590,7 @@
     "TRAINING": 4,
     "FORMATION": 2,
     "STRAFE": 2,
+    "COMPETITIVE": 1,
     "AAR": 1,
     "CAS": 1,
     "SEAD": 1
@@ -5628,6 +5666,23 @@
     }
    ],
    "history": [
+    {
+     "op": "op-2091affe6851",
+     "date": "2026-12-29",
+     "name": "Egyptian Airforce VS Persian Airforce",
+     "types": [
+      "COMPETITIVE"
+     ],
+     "training": false,
+     "score": 100.0,
+     "grade": "A",
+     "air_kills": 2,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 60,
+     "highlight": ""
+    },
     {
      "op": "op-8b0aa3a4250a",
      "date": "2026-12-23",
@@ -6072,21 +6127,21 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 26,
-   "score": 1355.2,
-   "average": 54.2,
+   "missions": 27,
+   "score": 1455.2,
+   "average": 56.0,
    "best": 100.0,
    "air_kills": 25,
    "ground_kills": 3,
    "friendly_kills": 0,
    "deaths": 44,
-   "hours": 22.3,
-   "last_flown": "2026-12-25",
+   "hours": 23.3,
+   "last_flown": "2026-12-29",
    "grades": {
+    "A": 2,
     "B": 4,
     "D": 10,
     "C": 6,
-    "A": 1,
     "F": 4
    },
    "mission_types": {
@@ -6099,6 +6154,7 @@
     "STRAFE": 3,
     "BFM": 2,
     "AAR": 2,
+    "COMPETITIVE": 1,
     "STRIKE": 1,
     "ACM": 1
    },
@@ -6157,6 +6213,23 @@
     }
    ],
    "history": [
+    {
+     "op": "op-2091affe6851",
+     "date": "2026-12-29",
+     "name": "Egyptian Airforce VS Persian Airforce",
+     "types": [
+      "COMPETITIVE"
+     ],
+     "training": false,
+     "score": 100.0,
+     "grade": "A",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 60,
+     "highlight": ""
+    },
     {
      "op": "op-8057e2b8ebc8",
      "date": "2026-12-25",
@@ -9309,21 +9382,21 @@
     "Su-33"
    ],
    "bio": "",
-   "missions": 19,
-   "score": 1072.0,
-   "average": 56.4,
+   "missions": 20,
+   "score": 1172.0,
+   "average": 58.6,
    "best": 100.0,
    "air_kills": 6,
    "ground_kills": 7,
    "friendly_kills": 0,
    "deaths": 15,
-   "hours": 16.1,
-   "last_flown": "2026-12-22",
+   "hours": 17.1,
+   "last_flown": "2026-12-29",
    "grades": {
+    "A": 3,
     "C": 10,
     "F": 4,
     "D": 2,
-    "A": 2,
     "B": 1
    },
    "mission_types": {
@@ -9335,6 +9408,7 @@
     "BVR": 3,
     "BFM": 3,
     "STRAFE": 3,
+    "COMPETITIVE": 1,
     "STRIKE": 1,
     "ACM": 1,
     "AAR": 1
@@ -9402,6 +9476,23 @@
     }
    ],
    "history": [
+    {
+     "op": "op-2091affe6851",
+     "date": "2026-12-29",
+     "name": "Egyptian Airforce VS Persian Airforce",
+     "types": [
+      "COMPETITIVE"
+     ],
+     "training": false,
+     "score": 100.0,
+     "grade": "A",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 60,
+     "highlight": ""
+    },
     {
      "op": "op-22651a504463",
      "date": "2026-12-22",
@@ -12078,6 +12169,121 @@
   }
  ],
  "operations": [
+  {
+   "id": "op-2091affe6851",
+   "date": "2026-12-29",
+   "name": "Egyptian Airforce VS Persian Airforce",
+   "kind": "manual",
+   "types": [
+    "COMPETITIVE"
+   ],
+   "personal": false,
+   "training": false,
+   "brief": "",
+   "narrative": "",
+   "lessons": [],
+   "card": {
+    "mission_date": "2026-12-29",
+    "mission_time": "18:30"
+   },
+   "teams": [
+    {
+     "name": "Viper",
+     "task": "Cobra",
+     "size": 4,
+     "pilots": [
+      "Omar",
+      "Sword",
+      "XTC",
+      "Megatron"
+     ]
+    }
+   ],
+   "results": [
+    {
+     "callsign": "Omar",
+     "member": true,
+     "squadron": "292 TFW \"EGYPT SNIPER\"",
+     "score": 100.0,
+     "grade": "A",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 60,
+     "highlights": [],
+     "improvements": [],
+     "note": ""
+    },
+    {
+     "callsign": "Sword",
+     "member": true,
+     "squadron": "EFWS \"THE MASTERS\"",
+     "score": 100.0,
+     "grade": "A",
+     "air_kills": 1,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 60,
+     "highlights": [],
+     "improvements": [],
+     "note": ""
+    },
+    {
+     "callsign": "XTC",
+     "member": true,
+     "squadron": "",
+     "score": 100.0,
+     "grade": "A",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 60,
+     "highlights": [],
+     "improvements": [],
+     "note": ""
+    },
+    {
+     "callsign": "Megatron",
+     "member": true,
+     "squadron": "272 TFW",
+     "score": 100.0,
+     "grade": "A",
+     "air_kills": 1,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 60,
+     "highlights": [],
+     "improvements": [],
+     "note": ""
+    },
+    {
+     "callsign": "[U777] Golden_Pilot",
+     "member": true,
+     "squadron": "",
+     "score": 100.0,
+     "grade": "A",
+     "air_kills": 2,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 60,
+     "highlights": [],
+     "improvements": [],
+     "note": ""
+    }
+   ],
+   "pilots": 5,
+   "average": 100.0,
+   "air_kills": 4,
+   "ground_kills": 0,
+   "instructor": "Sword",
+   "patches": [],
+   "report": "reports/op-2091affe6851.html"
+  },
   {
    "id": "op-8057e2b8ebc8",
    "date": "2026-12-25",
