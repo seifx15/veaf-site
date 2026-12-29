@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T22:19:02+00:00",
+ "generated": "2026-12-29T22:20:03+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -22563,33 +22563,7 @@
    "report": ""
   }
  ],
- "upcoming": [
-  {
-   "id": "op-59f71f22d0e4",
-   "op_id": "OP_59f71f22d0e4",
-   "open": false,
-   "kneeboard": [],
-   "date": "2026-12-29",
-   "name": "BFM Practice",
-   "types": [],
-   "patches": [],
-   "brief": "",
-   "card": {
-    "mission_date": "2026-12-29",
-    "mission_time": "19:30"
-   },
-   "teams": [
-    {
-     "name": "Viper",
-     "task": "TRAINING",
-     "size": 4,
-     "pilots": []
-    }
-   ],
-   "signed": [],
-   "reserves": []
-  }
- ],
+ "upcoming": [],
  "scrims": [
   {
    "date": "2026-12-20",
