@@ -250,6 +250,11 @@
 
   /* ------------------------------------------------------------- helpers */
   function t(k) { return (T[LANG] && T[LANG][k]) || T.en[k] || k; }
+  function gradeKey(g) {        // 9.5: Q1/Q2/Q3 from the EAF standard; older debriefs keep A-F
+    var s = String(g || "-").toUpperCase();
+    return /^Q[123]$/.test(s) ? s : s.charAt(0);
+  }
+
   function esc(s) {
     return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
@@ -687,7 +692,7 @@
         '</th><th scope="col">' + esc(t("c_grade")) + '</th><th scope="col" class="n">' + esc(t("c_score")) + '</th><th scope="col" class="n">' + esc(t("c_air")) + '</th><th scope="col" class="n">' + esc(t("c_ground")) +
         '</th><th scope="col" class="n opt">' + esc(t("c_ff")) + '</th><th scope="col" class="n opt">' + esc(t("c_deaths")) + '</th><th scope="col" class="n opt">' + esc(t("c_minutes")) + '</th><th scope="col" class="opt2">' +
         esc(t("c_notes")) + "</th></tr></thead><tbody>" + (o.results || []).map(function (r) {
-          var g = String(r.grade || "-").charAt(0).toUpperCase();
+          var g = gradeKey(r.grade);
           var notes = [r.note].concat(r.highlights || []).filter(Boolean).slice(0, 2).map(esc).join("<br>");
           return '<tr><td class="who">' + (r.member ? pilotLink(r.callsign) : esc(r.callsign)) + '</td><td class="opt">' + esc(r.squadron || "–") + '</td><td><span class="grade ' + esc(g) + '">' + esc(r.grade || "–") +
             '</span></td><td class="n">' + fmt(r.score, 1) + '</td><td class="n">' + fmt(r.air_kills) + '</td><td class="n">' + fmt(r.ground_kills) + '</td><td class="n opt">' + fmt(r.friendly_kills) +
@@ -726,7 +731,7 @@
       .map(function (x) { return "<div><b>" + fmt(p[x[0]], x[2]) + "</b><span>" + esc(t(x[1])) + "</span></div>"; }).join("") + "</div>";
     var gr = p.grades || {}, gt = 0;
     "ABCDF".split("").forEach(function (g) { gt += gr[g] || 0; });
-    var grades = gt ? '<div class="gradebar">' + "ABCDF".split("").filter(function (g) { return gr[g]; }).map(function (g) {
+    var grades = gt ? '<div class="gradebar">' + ["Q1", "Q2", "Q3", "A", "B", "C", "D", "F"].filter(function (g) { return gr[g]; }).map(function (g) {
       return '<i class="g' + g + '" style="flex:' + gr[g] + '" title="' + g + ": " + gr[g] + '">' + g + " " + gr[g] + "</i>";
     }).join("") + "</div>" : '<p class="muted">' + esc(t("no_history")) + "</p>";
     var kinds = Object.keys(p.mission_types || {});
@@ -744,7 +749,7 @@
     var hist = (p.history || []).length ? '<div class="table-wrap"><table class="res"><thead><tr><th scope="col">' + esc(t("c_date")) + '</th><th scope="col">' + esc(t("c_mission")) + '</th><th scope="col" class="opt">' +
       esc(t("c_type")) + '</th><th scope="col">' + esc(t("c_grade")) + '</th><th scope="col" class="n">' + esc(t("c_score")) + '</th><th scope="col" class="n">' + esc(t("c_air")) +
       '</th><th scope="col" class="n">' + esc(t("c_ground")) + '</th><th scope="col" class="n opt">' + esc(t("c_minutes")) + "</th></tr></thead><tbody>" + p.history.map(function (h) {
-        var g = String(h.grade || "-").charAt(0).toUpperCase();
+        var g = gradeKey(h.grade);
         return '<tr><td class="mono">' + esc(h.date) + '</td><td class="who"><a href="#op-' + esc(h.op) + '">' + esc(h.name) + "</a>" + (h.highlight ? '<span class="rk">' + esc(h.highlight) + "</span>" : "") +
           '</td><td class="opt">' + typeTags(h) + '</td><td><span class="grade ' + esc(g) + '">' + esc(h.grade || "–") + '</span></td><td class="n">' + fmt(h.score, 1) + '</td><td class="n">' + fmt(h.air_kills) +
           '</td><td class="n">' + fmt(h.ground_kills) + '</td><td class="n opt">' + fmt(h.minutes) + "</td></tr>";

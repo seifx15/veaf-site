@@ -287,7 +287,7 @@ tr.top3 .pos { color: var(--dayglo); }
 .meter i { display: block; height: 100%; background: var(--sand); border-radius: 3px; }
 .q { font: 600 0.68rem/1 var(--f-mono); color: var(--dayglo-ink); background: var(--good); padding: 3px 6px; border-radius: 3px; margin-inline-start: 8px; letter-spacing: 0.06em; vertical-align: 2px; }
 .grade { display: inline-block; min-width: 2.2ch; text-align: center; font: 600 0.85rem/1 var(--f-mono); padding: 4px 6px; border-radius: 3px; background: var(--panel-2); }
-.grade.A { color: var(--good); } .grade.B { color: var(--sand); } .grade.C, .grade.D, .grade.F { color: var(--bad); }
+.grade.A, .grade.Q1 { color: var(--good); } .grade.B, .grade.Q2 { color: var(--sand); } .grade.C, .grade.D, .grade.F, .grade.Q3 { color: var(--bad); }
 .tag { font: 500 0.72rem/1 var(--f-mono); color: var(--muted); border: 1px solid var(--line); padding: 3px 6px; border-radius: 3px; margin-inline-end: 4px; }
 .back { display: inline-flex; gap: 6px; text-decoration: none; color: var(--muted); margin-bottom: 18px; font-size: 0.92rem; }
 .back:hover { color: var(--text); }
@@ -429,6 +429,7 @@ td.note { white-space: normal; font-size: 0.85rem; color: #cfc9bf; min-width: 22
 .gradebar i { font: 600 0.78rem/1 var(--f-mono); font-style: normal; padding: 8px 6px; text-align: center; color: #0e1318; min-width: 3.5ch; }
 .gradebar .gA { background: var(--good); } .gradebar .gB { background: var(--sand); } .gradebar .gC { background: #e0a46b; }
 .gradebar .gD, .gradebar .gF { background: var(--bad); }
+.gradebar .gQ1 { background: var(--good); } .gradebar .gQ2 { background: var(--sand); } .gradebar .gQ3 { background: var(--bad); }
 .kinds { display: flex; flex-wrap: wrap; gap: 6px; }
 .q.big { font-size: 0.8rem; padding: 5px 8px; margin: 0; }
 .courses { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }

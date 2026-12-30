@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T11:20:20+00:00",
+ "generated": "2026-12-30T20:10:43+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -1239,11 +1239,11 @@
     "sorties": 23,
     "landings": 6,
     "landing_grades": {
-     "B": 3,
-     "A": 2,
-     "D": 1
+     "U": 3,
+     "Q": 2,
+     "Q-": 1
     },
-    "landing_avg": 83,
+    "landing_avg": 63,
     "traps": 0,
     "aar_fills": 1,
     "air_kills": 58,
@@ -2960,11 +2960,12 @@
     "sorties": 27,
     "landings": 6,
     "landing_grades": {
-     "A": 4,
-     "B": 1,
-     "C": 1
+     "C": 1,
+     "Q-": 1,
+     "Q": 3,
+     "U": 1
     },
-    "landing_avg": 88,
+    "landing_avg": 71,
     "traps": 0,
     "aar_fills": 0,
     "air_kills": 19,
@@ -5530,11 +5531,11 @@
     "sorties": 20,
     "landings": 5,
     "landing_grades": {
-     "A": 3,
-     "B": 1,
-     "F": 1
+     "Q-": 1,
+     "Q": 2,
+     "U": 2
     },
-    "landing_avg": 84,
+    "landing_avg": 69,
     "traps": 0,
     "aar_fills": 6,
     "air_kills": 3,
@@ -6067,10 +6068,10 @@
     "sorties": 9,
     "landings": 3,
     "landing_grades": {
-     "A": 1,
-     "F": 2
+     "Q-": 1,
+     "U": 2
     },
-    "landing_avg": 55,
+    "landing_avg": 54,
     "traps": 0,
     "aar_fills": 1,
     "air_kills": 6,
@@ -6781,12 +6782,11 @@
     "sorties": 42,
     "landings": 8,
     "landing_grades": {
-     "A": 5,
-     "C": 1,
-     "D": 1,
-     "B": 1
+     "Q-": 2,
+     "U": 3,
+     "Q": 3
     },
-    "landing_avg": 85,
+    "landing_avg": 65,
     "traps": 0,
     "aar_fills": 3,
     "air_kills": 21,
@@ -7797,11 +7797,11 @@
     "sorties": 12,
     "landings": 5,
     "landing_grades": {
-     "A": 3,
-     "C": 1,
-     "F": 1
+     "Q": 3,
+     "U": 1,
+     "Q-": 1
     },
-    "landing_avg": 80,
+    "landing_avg": 72,
     "traps": 0,
     "aar_fills": 0,
     "air_kills": 21,
@@ -9960,10 +9960,11 @@
     "sorties": 25,
     "landings": 4,
     "landing_grades": {
-     "D": 2,
-     "F": 2
+     "U": 2,
+     "Q-": 1,
+     "Q": 1
     },
-    "landing_avg": 45,
+    "landing_avg": 63,
     "traps": 0,
     "aar_fills": 0,
     "air_kills": 8,
