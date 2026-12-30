@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T02:44:03+00:00",
+ "generated": "2026-12-30T02:45:14+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -22831,7 +22831,9 @@
      "name": "Viper",
      "task": "TRAINING",
      "size": 4,
-     "pilots": []
+     "pilots": [
+      "Sword"
+     ]
     },
     {
      "name": "Cobra",
@@ -22840,45 +22842,24 @@
      "pilots": []
     }
    ],
-   "signed": [],
+   "signed": [
+    "Sword"
+   ],
    "reserves": []
   },
   {
-   "id": "op-5e7ff02394cb",
-   "op_id": "OP_5e7ff02394cb",
-   "open": false,
+   "id": "op-5ae2a2b1f4a7",
+   "op_id": "OP_5ae2a2b1f4a7",
+   "open": true,
    "kneeboard": [],
-   "date": "2027-01-2",
-   "name": "Student Saturdays",
-   "types": [
-    "FORMATION"
-   ],
+   "date": "2027-01-02",
+   "name": "Student Saturday",
+   "types": [],
    "patches": [],
    "brief": "",
    "card": {
-    "mission_date": "2027-01-2",
-    "mission_time": "21:00",
-    "laser": "1688",
-    "freqs": [
-     {
-      "label": "CHECK-IN",
-      "mhz": ""
-     },
-     {
-      "label": "TACTICAL",
-      "mhz": ""
-     }
-    ],
-    "headings": [
-     {
-      "label": "PUSH",
-      "deg": ""
-     },
-     {
-      "label": "EGRESS",
-      "deg": ""
-     }
-    ]
+    "mission_date": "2027-01-02",
+    "mission_time": "21:00"
    },
    "teams": [
     {
