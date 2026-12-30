@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T20:10:43+00:00",
+ "generated": "2026-12-30T21:00:54+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -22785,7 +22785,7 @@
   {
    "id": "op-5654c71a2eb1",
    "op_id": "OP_5654c71a2eb1",
-   "open": true,
+   "open": false,
    "kneeboard": [],
    "date": "2026-12-30",
    "name": "Surface Attack Tactics | Buddy Lasing",
