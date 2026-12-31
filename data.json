@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T00:00:57+00:00",
+ "generated": "2026-12-31T00:22:25+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -7,10 +7,10 @@
  },
  "totals": {
   "pilots": 95,
-  "missions": 102,
-  "sorties": 335,
+  "missions": 103,
+  "sorties": 340,
   "qualifications": 37,
-  "hours": 283.8,
+  "hours": 292.2,
   "air_kills": 270,
   "ground_kills": 67
  },
@@ -109,17 +109,18 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 56,
-   "score": 4010.0,
-   "average": 71.7,
+   "missions": 57,
+   "score": 4110.0,
+   "average": 72.2,
    "best": 100.0,
    "air_kills": 76,
    "ground_kills": 21,
    "friendly_kills": 0,
    "deaths": 23,
-   "hours": 45.3,
-   "last_flown": "2026-12-29",
+   "hours": 47.3,
+   "last_flown": "2026-12-31",
    "grades": {
+    "Q1": 1,
     "A": 19,
     "B": 14,
     "C": 17,
@@ -133,8 +134,8 @@
     "FORMATION": 12,
     "BVR": 11,
     "CAS": 7,
+    "TRAINING": 6,
     "STRAFE": 5,
-    "TRAINING": 5,
     "BFM": 4,
     "STRIKE": 2,
     "AAR": 2,
@@ -235,6 +236,21 @@
     }
    ],
    "history": [
+    {
+     "op": "op-f0e06e8e436f",
+     "date": "2026-12-31",
+     "name": "BVR Training",
+     "types": [],
+     "training": true,
+     "score": 100.0,
+     "grade": "Q1",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 120,
+     "highlight": ""
+    },
     {
      "op": "op-2091affe6851",
      "date": "2026-12-29",
@@ -2202,17 +2218,18 @@
     "F/A-18C Hornet"
    ],
    "bio": "",
-   "missions": 37,
-   "score": 2552.6,
-   "average": 68.8,
+   "missions": 38,
+   "score": 2602.6,
+   "average": 68.3,
    "best": 108.0,
    "air_kills": 21,
    "ground_kills": 4,
    "friendly_kills": 0,
    "deaths": 21,
-   "hours": 29.4,
-   "last_flown": "2026-12-25",
+   "hours": 29.8,
+   "last_flown": "2026-12-31",
    "grades": {
+    "Q3": 1,
     "B": 6,
     "C": 12,
     "D": 9,
@@ -2221,9 +2238,9 @@
    },
    "mission_types": {
     "A-A": 14,
+    "TRAINING": 10,
     "SEAD": 10,
     "CCIP": 9,
-    "TRAINING": 9,
     "FORMATION": 8,
     "BVR": 7,
     "BFM": 4,
@@ -2301,6 +2318,21 @@
     }
    ],
    "history": [
+    {
+     "op": "op-f0e06e8e436f",
+     "date": "2026-12-31",
+     "name": "BVR Training",
+     "types": [],
+     "training": true,
+     "score": 50.0,
+     "grade": "Q3",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 20,
+     "highlight": ""
+    },
     {
      "op": "op-8057e2b8ebc8",
      "date": "2026-12-25",
@@ -4019,17 +4051,18 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 46,
-   "score": 3042.0,
-   "average": 66.0,
+   "missions": 47,
+   "score": 3142.0,
+   "average": 66.8,
    "best": 104.0,
    "air_kills": 38,
    "ground_kills": 3,
    "friendly_kills": 0,
    "deaths": 40,
-   "hours": 36.9,
-   "last_flown": "2026-12-29",
+   "hours": 38.9,
+   "last_flown": "2026-12-31",
    "grades": {
+    "Q1": 1,
     "A": 7,
     "C": 18,
     "B": 8,
@@ -4041,7 +4074,7 @@
     "CCIP": 11,
     "SEAD": 11,
     "BFM": 11,
-    "TRAINING": 9,
+    "TRAINING": 10,
     "FORMATION": 6,
     "BVR": 5,
     "STRAFE": 5,
@@ -4128,6 +4161,21 @@
     }
    ],
    "history": [
+    {
+     "op": "op-f0e06e8e436f",
+     "date": "2026-12-31",
+     "name": "BVR Training",
+     "types": [],
+     "training": true,
+     "score": 100.0,
+     "grade": "Q1",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 120,
+     "highlight": ""
+    },
     {
      "op": "op-59f71f22d0e4",
      "date": "2026-12-29",
@@ -5596,17 +5644,18 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 21,
-   "score": 1256.0,
-   "average": 59.8,
+   "missions": 22,
+   "score": 1346.0,
+   "average": 61.2,
    "best": 100.0,
    "air_kills": 8,
    "ground_kills": 2,
    "friendly_kills": 0,
    "deaths": 16,
-   "hours": 19.8,
-   "last_flown": "2026-12-29",
+   "hours": 21.8,
+   "last_flown": "2026-12-31",
    "grades": {
+    "Q1": 1,
     "A": 2,
     "D": 7,
     "F": 2,
@@ -5614,8 +5663,8 @@
     "B": 5
    },
    "mission_types": {
+    "TRAINING": 6,
     "BFM": 6,
-    "TRAINING": 5,
     "A-A": 5,
     "BVR": 4,
     "CCIP": 4,
@@ -5697,6 +5746,21 @@
     }
    ],
    "history": [
+    {
+     "op": "op-f0e06e8e436f",
+     "date": "2026-12-31",
+     "name": "BVR Training",
+     "types": [],
+     "training": true,
+     "score": 90.0,
+     "grade": "Q1",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 120,
+     "highlight": ""
+    },
     {
      "op": "op-59f71f22d0e4",
      "date": "2026-12-29",
@@ -6173,17 +6237,18 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 28,
-   "score": 1555.2,
-   "average": 57.6,
+   "missions": 29,
+   "score": 1655.2,
+   "average": 59.1,
    "best": 100.0,
    "air_kills": 25,
    "ground_kills": 3,
    "friendly_kills": 0,
    "deaths": 44,
-   "hours": 28.3,
-   "last_flown": "2026-12-29",
+   "hours": 30.3,
+   "last_flown": "2026-12-31",
    "grades": {
+    "Q1": 1,
     "A": 3,
     "B": 4,
     "D": 10,
@@ -6198,9 +6263,9 @@
     "CCIP": 4,
     "CAS": 4,
     "STRAFE": 3,
+    "TRAINING": 2,
     "BFM": 2,
     "AAR": 2,
-    "TRAINING": 1,
     "COMPETITIVE": 1,
     "STRIKE": 1,
     "ACM": 1
@@ -6260,6 +6325,21 @@
     }
    ],
    "history": [
+    {
+     "op": "op-f0e06e8e436f",
+     "date": "2026-12-31",
+     "name": "BVR Training",
+     "types": [],
+     "training": true,
+     "score": 100.0,
+     "grade": "Q1",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 120,
+     "highlight": ""
+    },
     {
      "op": "op-59f71f22d0e4",
      "date": "2026-12-29",
@@ -12264,6 +12344,114 @@
   }
  ],
  "operations": [
+  {
+   "id": "op-f0e06e8e436f",
+   "date": "2026-12-31",
+   "name": "BVR Training",
+   "kind": "manual",
+   "types": [],
+   "personal": false,
+   "training": true,
+   "brief": "",
+   "narrative": "",
+   "lessons": [],
+   "card": {
+    "mission_date": "2026-12-31",
+    "mission_time": "19:30"
+   },
+   "teams": [
+    {
+     "name": "Viper",
+     "task": "TRAINING",
+     "size": 4,
+     "pilots": []
+    }
+   ],
+   "results": [
+    {
+     "callsign": "Sword",
+     "member": true,
+     "squadron": "EFWS \"THE MASTERS\"",
+     "score": 100.0,
+     "grade": "Q1",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 120,
+     "highlights": [],
+     "improvements": [],
+     "note": ""
+    },
+    {
+     "callsign": "Omar",
+     "member": true,
+     "squadron": "292 TFW \"EGYPT SNIPER\"",
+     "score": 100.0,
+     "grade": "Q1",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 120,
+     "highlights": [],
+     "improvements": [],
+     "note": ""
+    },
+    {
+     "callsign": "Megatron",
+     "member": true,
+     "squadron": "272 TFW",
+     "score": 100.0,
+     "grade": "Q1",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 120,
+     "highlights": [],
+     "improvements": [],
+     "note": ""
+    },
+    {
+     "callsign": "[U777] Golden_Pilot",
+     "member": true,
+     "squadron": "",
+     "score": 90.0,
+     "grade": "Q1",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 120,
+     "highlights": [],
+     "improvements": [],
+     "note": ""
+    },
+    {
+     "callsign": "Pushmaster",
+     "member": true,
+     "squadron": "262 TFW",
+     "score": 50.0,
+     "grade": "Q3",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 20,
+     "highlights": [],
+     "improvements": [],
+     "note": ""
+    }
+   ],
+   "pilots": 5,
+   "average": 88.0,
+   "air_kills": 0,
+   "ground_kills": 0,
+   "instructor": "Sword",
+   "patches": [],
+   "report": "reports/op-f0e06e8e436f.html"
+  },
   {
    "id": "op-59f71f22d0e4",
    "date": "2026-12-29",
