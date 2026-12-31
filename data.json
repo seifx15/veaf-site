@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T22:38:59+00:00",
+ "generated": "2026-12-31T00:00:57+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -22782,41 +22782,6 @@
   }
  ],
  "upcoming": [
-  {
-   "id": "op-5654c71a2eb1",
-   "op_id": "OP_5654c71a2eb1",
-   "open": false,
-   "kneeboard": [],
-   "date": "2026-12-30",
-   "name": "Surface Attack Tactics | Buddy Lasing",
-   "types": [],
-   "patches": [],
-   "brief": "",
-   "card": {
-    "mission_date": "2026-12-30",
-    "mission_time": "21:00"
-   },
-   "teams": [
-    {
-     "name": "Viper",
-     "task": "TRAINING",
-     "size": 4,
-     "pilots": [
-      "Sword"
-     ]
-    },
-    {
-     "name": "Cobra",
-     "task": "TRAINING",
-     "size": 4,
-     "pilots": []
-    }
-   ],
-   "signed": [
-    "Sword"
-   ],
-   "reserves": []
-  },
   {
    "id": "op-5b21ab348572",
    "op_id": "OP_5b21ab348572",
