@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T20:30:58+00:00",
+ "generated": "2027-01-01T00:00:58+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -22970,43 +22970,6 @@
   }
  ],
  "upcoming": [
-  {
-   "id": "op-5b21ab348572",
-   "op_id": "OP_5b21ab348572",
-   "open": false,
-   "kneeboard": [],
-   "date": "2026-12-31",
-   "name": "BVR Practice",
-   "types": [],
-   "patches": [],
-   "brief": "",
-   "card": {
-    "mission_date": "2026-12-31",
-    "mission_time": "20:30"
-   },
-   "teams": [
-    {
-     "name": "Viper",
-     "task": "TRAINING",
-     "size": 4,
-     "pilots": [
-      "Sword",
-      "Omar"
-     ]
-    },
-    {
-     "name": "Cobra",
-     "task": "TRAINING",
-     "size": 4,
-     "pilots": []
-    }
-   ],
-   "signed": [
-    "Sword",
-    "Omar"
-   ],
-   "reserves": []
-  },
   {
    "id": "op-5ae2a2b1f4a7",
    "op_id": "OP_5ae2a2b1f4a7",
