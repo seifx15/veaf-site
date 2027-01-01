@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T00:00:58+00:00",
+ "generated": "2027-01-01T00:37:41+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -7,10 +7,10 @@
  },
  "totals": {
   "pilots": 95,
-  "missions": 103,
-  "sorties": 340,
+  "missions": 104,
+  "sorties": 343,
   "qualifications": 37,
-  "hours": 292.2,
+  "hours": 301.2,
   "air_kills": 270,
   "ground_kills": 67
  },
@@ -1519,17 +1519,18 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 31,
-   "score": 1964.8,
-   "average": 62.8,
+   "missions": 32,
+   "score": 2064.8,
+   "average": 64.0,
    "best": 100.0,
    "air_kills": 13,
    "ground_kills": 8,
    "friendly_kills": 0,
    "deaths": 11,
-   "hours": 25.0,
-   "last_flown": "2026-12-29",
+   "hours": 28.0,
+   "last_flown": "2027-01-01",
    "grades": {
+    "Q2": 1,
     "A": 4,
     "B": 10,
     "F": 3,
@@ -1540,8 +1541,8 @@
     "SEAD": 10,
     "CCIP": 9,
     "BVR": 6,
+    "TRAINING": 5,
     "A-A": 5,
-    "TRAINING": 4,
     "FORMATION": 4,
     "CAS": 4,
     "STRAFE": 4,
@@ -1620,6 +1621,21 @@
     }
    ],
    "history": [
+    {
+     "op": "op-4910bf83d393",
+     "date": "2027-01-01",
+     "name": "BVR Practice",
+     "types": [],
+     "training": true,
+     "score": 100.0,
+     "grade": "Q2",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 180,
+     "highlight": ""
+    },
     {
      "op": "op-59f71f22d0e4",
      "date": "2026-12-29",
@@ -6237,17 +6253,18 @@
     "F-16C Viper"
    ],
    "bio": "",
-   "missions": 29,
-   "score": 1655.2,
-   "average": 59.1,
+   "missions": 30,
+   "score": 1755.2,
+   "average": 60.5,
    "best": 100.0,
    "air_kills": 25,
    "ground_kills": 3,
    "friendly_kills": 0,
    "deaths": 44,
-   "hours": 30.3,
-   "last_flown": "2026-12-31",
+   "hours": 33.3,
+   "last_flown": "2027-01-01",
    "grades": {
+    "Q2": 1,
     "Q1": 1,
     "A": 3,
     "B": 4,
@@ -6262,8 +6279,8 @@
     "FORMATION": 8,
     "CCIP": 4,
     "CAS": 4,
+    "TRAINING": 3,
     "STRAFE": 3,
-    "TRAINING": 2,
     "BFM": 2,
     "AAR": 2,
     "COMPETITIVE": 1,
@@ -6325,6 +6342,21 @@
     }
    ],
    "history": [
+    {
+     "op": "op-4910bf83d393",
+     "date": "2027-01-01",
+     "name": "BVR Practice",
+     "types": [],
+     "training": true,
+     "score": 100.0,
+     "grade": "Q2",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 180,
+     "highlight": ""
+    },
     {
      "op": "op-f0e06e8e436f",
      "date": "2026-12-31",
@@ -9540,17 +9572,18 @@
     "Su-33"
    ],
    "bio": "",
-   "missions": 21,
-   "score": 1272.0,
-   "average": 60.6,
+   "missions": 22,
+   "score": 1372.0,
+   "average": 62.4,
    "best": 100.0,
    "air_kills": 6,
    "ground_kills": 7,
    "friendly_kills": 0,
    "deaths": 15,
-   "hours": 22.1,
-   "last_flown": "2026-12-29",
+   "hours": 25.1,
+   "last_flown": "2027-01-01",
    "grades": {
+    "Q2": 1,
     "A": 4,
     "C": 10,
     "F": 4,
@@ -9566,7 +9599,7 @@
     "BVR": 3,
     "BFM": 3,
     "STRAFE": 3,
-    "TRAINING": 1,
+    "TRAINING": 2,
     "COMPETITIVE": 1,
     "STRIKE": 1,
     "ACM": 1,
@@ -9635,6 +9668,21 @@
     }
    ],
    "history": [
+    {
+     "op": "op-4910bf83d393",
+     "date": "2027-01-01",
+     "name": "BVR Practice",
+     "types": [],
+     "training": true,
+     "score": 100.0,
+     "grade": "Q2",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 180,
+     "highlight": ""
+    },
     {
      "op": "op-59f71f22d0e4",
      "date": "2026-12-29",
@@ -12344,6 +12392,84 @@
   }
  ],
  "operations": [
+  {
+   "id": "op-4910bf83d393",
+   "date": "2027-01-01",
+   "name": "BVR Practice",
+   "kind": "manual",
+   "types": [],
+   "personal": false,
+   "training": true,
+   "brief": "",
+   "narrative": "",
+   "lessons": [],
+   "card": {
+    "mission_date": "2027-01-01",
+    "mission_time": "19:30"
+   },
+   "teams": [
+    {
+     "name": "Viper",
+     "task": "TRAINING",
+     "size": 4,
+     "pilots": []
+    }
+   ],
+   "results": [
+    {
+     "callsign": "Ibraheem",
+     "member": true,
+     "squadron": "",
+     "score": 100.0,
+     "grade": "Q2",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 180,
+     "highlights": [],
+     "improvements": [],
+     "note": ""
+    },
+    {
+     "callsign": "XTC",
+     "member": true,
+     "squadron": "",
+     "score": 100.0,
+     "grade": "Q2",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 180,
+     "highlights": [],
+     "improvements": [],
+     "note": ""
+    },
+    {
+     "callsign": "Omar",
+     "member": true,
+     "squadron": "292 TFW \"EGYPT SNIPER\"",
+     "score": 100.0,
+     "grade": "Q2",
+     "air_kills": 0,
+     "ground_kills": 0,
+     "friendly_kills": 0,
+     "deaths": 0,
+     "minutes": 180,
+     "highlights": [],
+     "improvements": [],
+     "note": ""
+    }
+   ],
+   "pilots": 3,
+   "average": 100.0,
+   "air_kills": 0,
+   "ground_kills": 0,
+   "instructor": "Sword",
+   "patches": [],
+   "report": "reports/op-4910bf83d393.html"
+  },
   {
    "id": "op-f0e06e8e436f",
    "date": "2026-12-31",
