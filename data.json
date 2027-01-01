@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T01:15:39+00:00",
+ "generated": "2027-01-01T01:20:07+00:00",
  "squadron": {
   "name": "Virtual Egyptian Air Force",
   "motto": "الشرف - الواجب - الوطن",
@@ -23130,6 +23130,41 @@
    "signed": [
     "Sword",
     "TOGG"
+   ],
+   "reserves": []
+  },
+  {
+   "id": "op-e588f299a549",
+   "op_id": "OP_e588f299a549",
+   "open": true,
+   "kneeboard": [],
+   "date": "2027-01-04",
+   "name": "Tactical Pattern",
+   "types": [],
+   "patches": [],
+   "brief": "Recording to send video to a real pilots.",
+   "card": {
+    "mission_date": "2027-01-04",
+    "mission_time": "21:00"
+   },
+   "teams": [
+    {
+     "name": "Viper",
+     "task": "",
+     "size": 4,
+     "pilots": [
+      "Sword"
+     ]
+    },
+    {
+     "name": "Cobra",
+     "task": "",
+     "size": 4,
+     "pilots": []
+    }
+   ],
+   "signed": [
+    "Sword"
    ],
    "reserves": []
   },
